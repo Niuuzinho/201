@@ -1,0 +1,112 @@
+[
+ {
+  "q": "A passagem de documentos para o arquivo permanente chama-se:",
+  "opts": [
+   "Transferência",
+   "Recolhimento",
+   "Eliminação",
+   "Arranjo"
+  ],
+  "a": 1,
+  "exp": "Transferência: corrente para intermediário. Recolhimento: para o permanente."
+ },
+ {
+  "q": "O instrumento que define prazos de guarda e destinação dos documentos é:",
+  "opts": [
+   "Plano de classificação",
+   "Tabela de Temporalidade e Destinação (TTD)",
+   "Inventário",
+   "Protocolo"
+  ],
+  "a": 1,
+  "exp": "A TTD resulta da avaliação e registra prazos de guarda e destinação final."
+ },
+ {
+  "q": "Documentos de valor permanente:",
+  "opts": [
+   "Podem ser eliminados após microfilmagem",
+   "Nunca são eliminados",
+   "Ficam no arquivo corrente",
+   "São eliminados após 5 anos"
+  ],
+  "a": 1,
+  "exp": "Permanentes são guardados para sempre, inclusive depois de microfilmados."
+ },
+ {
+  "q": "O valor secundário de um documento é:",
+  "opts": [
+   "Administrativo",
+   "Fiscal",
+   "Histórico e informativo",
+   "Legal"
+  ],
+  "a": 2,
+  "exp": "Primário interessa a quem produziu; secundário interessa à sociedade (histórico)."
+ },
+ {
+  "q": "O método alfabético de arquivamento é:",
+  "opts": [
+   "Indireto",
+   "Direto",
+   "Numérico",
+   "Cronológico"
+  ],
+  "a": 1,
+  "exp": "Alfabético e geográfico são diretos: dispensam índice para a busca."
+ },
+ {
+  "q": "O princípio arquivístico que impede misturar documentos de origens diferentes é o da:",
+  "opts": [
+   "Organicidade",
+   "Proveniência",
+   "Unicidade",
+   "Cumulatividade"
+  ],
+  "a": 1,
+  "exp": "Proveniência (respeito aos fundos): documentos de um produtor não se misturam com os de outro."
+ },
+ {
+  "q": "A Lei 8.159/1991 trata:",
+  "opts": [
+   "Da LAI",
+   "Da política nacional de arquivos públicos e privados",
+   "Da digitalização",
+   "Do microfilme"
+  ],
+  "a": 1,
+  "exp": "A Lei 8.159 dispõe sobre a política nacional de arquivos públicos e privados."
+ },
+ {
+  "q": "Os documentos do arquivo corrente são usados:",
+  "opts": [
+   "Raramente",
+   "Com frequência",
+   "Nunca",
+   "Só por historiadores"
+  ],
+  "a": 1,
+  "exp": "No corrente o uso é frequente e os documentos ficam perto de quem os produziu."
+ },
+ {
+  "q": "O microfilme tem:",
+  "opts": [
+   "Valor apenas informativo",
+   "Valor legal de documento original",
+   "Valor só se for permanente",
+   "Nenhum valor probatório"
+  ],
+  "a": 1,
+  "exp": "Lei 5.433/1968: o microfilme tem valor legal. O original pode ser eliminado, exceto os permanentes."
+ },
+ {
+  "q": "O número que identifica de forma única um processo no governo federal é o:",
+  "opts": [
+   "NUP",
+   "CNPJ",
+   "TTD",
+   "GED"
+  ],
+  "a": 0,
+  "exp": "NUP: Número Único de Protocolo."
+ }
+]

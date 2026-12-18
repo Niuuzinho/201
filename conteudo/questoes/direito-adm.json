@@ -1,0 +1,134 @@
+[
+ {
+  "q": "A UFBA, quanto à natureza jurídica, é:",
+  "opts": [
+   "Empresa pública",
+   "Órgão da administração direta",
+   "Autarquia federal",
+   "Sociedade de economia mista"
+  ],
+  "a": 2,
+  "exp": "Universidades federais como a UFBA são autarquias: pessoas jurídicas de direito público criadas por lei."
+ },
+ {
+  "q": "O agente age dentro da sua competência, mas para atingir um fim diferente do previsto em lei. Isso é:",
+  "opts": [
+   "Excesso de poder",
+   "Desvio de finalidade",
+   "Poder discricionário",
+   "Autotutela"
+  ],
+  "a": 1,
+  "exp": "Desvio de finalidade: competência certa, fim errado. Excesso: agir além da competência."
+ },
+ {
+  "q": "Qual modalidade de licitação NÃO existe mais na Lei 14.133?",
+  "opts": [
+   "Pregão",
+   "Diálogo competitivo",
+   "Tomada de preços",
+   "Leilão"
+  ],
+  "a": 2,
+  "exp": "Tomada de preços e convite foram extintos. É vedado criar novas modalidades."
+ },
+ {
+  "q": "No pregão, o critério de julgamento é:",
+  "opts": [
+   "Melhor técnica",
+   "Menor preço ou maior desconto",
+   "Maior lance",
+   "Técnica e preço"
+  ],
+  "a": 1,
+  "exp": "O pregão serve para bens e serviços comuns e julga por menor preço ou maior desconto."
+ },
+ {
+  "q": "A responsabilidade civil do Estado por danos causados por seus agentes é, em regra:",
+  "opts": [
+   "Subjetiva",
+   "Objetiva",
+   "Inexistente",
+   "Só criminal"
+  ],
+  "a": 1,
+  "exp": "É objetiva (risco administrativo). O Estado depois cobra do agente se houve dolo ou culpa."
+ },
+ {
+  "q": "A prerrogativa que permite à Administração agir sem ir ao Judiciário é a:",
+  "opts": [
+   "Coercibilidade",
+   "Autoexecutoriedade",
+   "Discricionariedade",
+   "Hierarquia"
+  ],
+  "a": 1,
+  "exp": "Autoexecutoriedade: executar a decisão diretamente, sem autorização judicial prévia."
+ },
+ {
+  "q": "A venda de bens públicos por licitação é feita na modalidade:",
+  "opts": [
+   "Pregão",
+   "Concorrência",
+   "Leilão",
+   "Concurso"
+  ],
+  "a": 2,
+  "exp": "O leilão serve para alienar bens, com critério de maior lance."
+ },
+ {
+  "q": "Na Lei 14.133, como regra, a habilitação ocorre:",
+  "opts": [
+   "Antes do julgamento",
+   "Depois do julgamento",
+   "Só depois da homologação",
+   "Junto com a divulgação do edital"
+  ],
+  "a": 1,
+  "exp": "A fase de julgamento vem antes da habilitação (que pode ser invertida por decisão motivada)."
+ },
+ {
+  "q": "Qual entidade é pessoa jurídica de direito privado, constituída sempre como S.A.?",
+  "opts": [
+   "Autarquia",
+   "Empresa pública",
+   "Sociedade de economia mista",
+   "Fundação pública"
+  ],
+  "a": 2,
+  "exp": "A sociedade de economia mista tem forma de S.A. e maioria do capital votante público."
+ },
+ {
+  "q": "A contratação de artista consagrado, sem licitação, é caso de:",
+  "opts": [
+   "Dispensa",
+   "Inexigibilidade",
+   "Pregão",
+   "Leilão"
+  ],
+  "a": 1,
+  "exp": "Inexigibilidade: a competição é inviável (artista consagrado, fornecedor exclusivo, notória especialização)."
+ },
+ {
+  "q": "Os atributos do poder de polícia são:",
+  "opts": [
+   "Hierarquia, disciplina e regulamento",
+   "Discricionariedade, autoexecutoriedade e coercibilidade",
+   "Legalidade, moralidade e publicidade",
+   "Motivo, objeto e finalidade"
+  ],
+  "a": 1,
+  "exp": "Discricionariedade (em regra), autoexecutoriedade e coercibilidade."
+ },
+ {
+  "q": "São sanções previstas na Lei 14.133, EXCETO:",
+  "opts": [
+   "Advertência",
+   "Multa",
+   "Impedimento de licitar",
+   "Prisão administrativa"
+  ],
+  "a": 3,
+  "exp": "As sanções são advertência, multa, impedimento de licitar e declaração de inidoneidade."
+ }
+]

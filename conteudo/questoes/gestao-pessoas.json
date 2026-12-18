@@ -1,0 +1,90 @@
+[
+ {
+  "q": "Para Herzberg, o salário é um fator:",
+  "opts": [
+   "Motivacional",
+   "Higiênico",
+   "De autorrealização",
+   "De afiliação"
+  ],
+  "a": 1,
+  "exp": "Fatores higiênicos (salário, ambiente) só evitam insatisfação. Os motivacionais geram satisfação."
+ },
+ {
+  "q": "A Teoria Y de McGregor parte do pressuposto de que as pessoas:",
+  "opts": [
+   "Evitam o trabalho",
+   "Precisam de controle rígido",
+   "Se motivam e assumem responsabilidade",
+   "Só trabalham por dinheiro"
+  ],
+  "a": 2,
+  "exp": "Teoria X: pessoas evitam trabalho. Teoria Y: pessoas se motivam e buscam responsabilidade."
+ },
+ {
+  "q": "Recrutamento e seleção pertencem a qual processo de gestão de pessoas?",
+  "opts": [
+   "Agregar",
+   "Aplicar",
+   "Manter",
+   "Monitorar"
+  ],
+  "a": 0,
+  "exp": "Agregar = trazer pessoas para a organização (recrutar e selecionar)."
+ },
+ {
+  "q": "Na liderança situacional, o estilo do líder varia conforme:",
+  "opts": [
+   "O tamanho da equipe",
+   "A maturidade do liderado",
+   "O orçamento",
+   "O cargo do líder"
+  ],
+  "a": 1,
+  "exp": "Hersey-Blanchard: determinar, persuadir, compartilhar ou delegar, conforme a maturidade."
+ },
+ {
+  "q": "Para Maslow, a necessidade de autorrealização está:",
+  "opts": [
+   "Na base da pirâmide",
+   "No topo da pirâmide",
+   "Entre segurança e fisiologia",
+   "Fora da pirâmide"
+  ],
+  "a": 1,
+  "exp": "A autorrealização é o topo; fisiológicas na base, depois segurança, sociais, estima e autorrealização."
+ },
+ {
+  "q": "Treinamento e desenvolvimento pertencem a qual processo, segundo Chiavenato?",
+  "opts": [
+   "Agregar",
+   "Recompensar",
+   "Desenvolver",
+   "Monitorar"
+  ],
+  "a": 2,
+  "exp": "Desenvolver: treinamento, capacitação e desenvolvimento das pessoas."
+ },
+ {
+  "q": "A liderança que troca recompensas por desempenho é a:",
+  "opts": [
+   "Transformacional",
+   "Transacional",
+   "Liberal",
+   "Carismática"
+  ],
+  "a": 1,
+  "exp": "A transacional troca recompensa por resultado; a transformacional inspira mudança de valores."
+ },
+ {
+  "q": "Para McClelland, as necessidades motivadoras são:",
+  "opts": [
+   "Higiênicas e motivacionais",
+   "Realização, poder e afiliação",
+   "Fisiológicas e de segurança",
+   "Existência e crescimento"
+  ],
+  "a": 1,
+  "exp": "McClelland: realização, poder e afiliação."
+ }
+]

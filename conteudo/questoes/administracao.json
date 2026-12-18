@@ -1,0 +1,101 @@
+[
+ {
+  "q": "No ciclo PDCA, a letra C corresponde a:",
+  "opts": [
+   "Controlar",
+   "Corrigir",
+   "Verificar (Check)",
+   "Comunicar"
+  ],
+  "a": 2,
+  "exp": "Plan, Do, Check, Act: planejar, executar, verificar e agir corretivamente."
+ },
+ {
+  "q": "A estrutura organizacional com dupla subordinação (chefe da função e chefe do projeto) é a:",
+  "opts": [
+   "Linear",
+   "Matricial",
+   "Linha-staff",
+   "Em rede"
+  ],
+  "a": 1,
+  "exp": "Na matricial, o funcionário responde à área funcional e ao projeto ao mesmo tempo."
+ },
+ {
+  "q": "O planejamento tático é feito:",
+  "opts": [
+   "Pela cúpula, a longo prazo",
+   "Pela gerência, a médio prazo",
+   "Pela execução, a curto prazo",
+   "Por consultores externos"
+  ],
+  "a": 1,
+  "exp": "Estratégico: cúpula, longo prazo. Tático: gerência, médio prazo. Operacional: execução, curto prazo."
+ },
+ {
+  "q": "A ferramenta 5W2H serve principalmente para:",
+  "opts": [
+   "Mapear causas de um problema",
+   "Montar um plano de ação",
+   "Priorizar problemas pelo 80/20",
+   "Organizar o ambiente de trabalho"
+  ],
+  "a": 1,
+  "exp": "5W2H detalha o que, por que, onde, quando, quem, como e quanto custa: é um plano de ação."
+ },
+ {
+  "q": "A departamentalização por clientela agrupa as atividades:",
+  "opts": [
+   "Pela área de atividade",
+   "Pelo tipo de cliente atendido",
+   "Pelo local",
+   "Pelas etapas do processo"
+  ],
+  "a": 1,
+  "exp": "Por clientela: um departamento para cada tipo de cliente (ex.: aluno, servidor)."
+ },
+ {
+  "q": "Na ferramenta 5S, \"Seiso\" significa:",
+  "opts": [
+   "Descarte",
+   "Organização",
+   "Limpeza",
+   "Disciplina"
+  ],
+  "a": 2,
+  "exp": "Seiri (descarte), Seiton (organização), Seiso (limpeza), Seiketsu (padronização), Shitsuke (disciplina)."
+ },
+ {
+  "q": "O diagrama que organiza as causas de um problema em \"espinha de peixe\" é o de:",
+  "opts": [
+   "Pareto",
+   "Gantt",
+   "Ishikawa",
+   "PERT"
+  ],
+  "a": 2,
+  "exp": "Ishikawa (causa e efeito) organiza causas em categorias, como método e máquina."
+ },
+ {
+  "q": "Em gestão de projetos, o gráfico de Gantt serve para:",
+  "opts": [
+   "Mostrar causas de problemas",
+   "Visualizar o cronograma",
+   "Calcular o estoque",
+   "Mapear riscos"
+  ],
+  "a": 1,
+  "exp": "Gantt é um cronograma visual de atividades ao longo do tempo."
+ },
+ {
+  "q": "A teoria da burocracia, com impessoalidade, hierarquia e formalismo, é de:",
+  "opts": [
+   "Taylor",
+   "Fayol",
+   "Weber",
+   "Mayo"
+  ],
+  "a": 2,
+  "exp": "Weber descreveu a burocracia. Taylor: administração científica. Fayol: administração clássica."
+ }
+]

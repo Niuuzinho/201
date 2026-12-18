@@ -1,0 +1,90 @@
+[
+ {
+  "q": "Na curva ABC, os itens da classe A são:",
+  "opts": [
+   "Muitos itens de pouco valor",
+   "Poucos itens que concentram a maior parte do valor",
+   "Itens sem substituto",
+   "Itens perecíveis"
+  ],
+  "a": 1,
+  "exp": "Classe A: cerca de 20% dos itens e 80% do valor. Classe C: muitos itens de pouco valor."
+ },
+ {
+  "q": "O ponto de pedido é calculado por:",
+  "opts": [
+   "Estoque máximo − estoque mínimo",
+   "Consumo médio × tempo de reposição + estoque mínimo",
+   "Consumo ÷ estoque médio",
+   "Estoque mínimo × 2"
+  ],
+  "a": 1,
+  "exp": "Quando o estoque cai a esse nível, faz-se o pedido de compra."
+ },
+ {
+  "q": "PEPS significa:",
+  "opts": [
+   "Primeiro que entra, primeiro que sai",
+   "Primeiro que entra, por último que sai",
+   "Preço de estoque por saída",
+   "Pedido emergencial por solicitação"
+  ],
+  "a": 0,
+  "exp": "PEPS: o material mais antigo sai primeiro. UEPS: o último que entra sai primeiro."
+ },
+ {
+  "q": "No recebimento definitivo de material, verifica-se:",
+  "opts": [
+   "Apenas a quantidade",
+   "Qualidade e especificação, com o aceite",
+   "Somente a nota fiscal",
+   "O preço de mercado"
+  ],
+  "a": 1,
+  "exp": "Provisório: quantidade e aspecto. Definitivo: qualidade, especificação e aceite."
+ },
+ {
+  "q": "O giro de estoque é calculado por:",
+  "opts": [
+   "Consumo ÷ estoque médio",
+   "Estoque médio ÷ consumo",
+   "Estoque máximo − mínimo",
+   "Consumo × prazo"
+  ],
+  "a": 0,
+  "exp": "Giro = consumo ÷ estoque médio. Quanto maior, menos tempo o material fica parado."
+ },
+ {
+  "q": "No governo federal, o cadastro unificado de fornecedores é o:",
+  "opts": [
+   "SIAPE",
+   "SICAF",
+   "SEI",
+   "SIAFI"
+  ],
+  "a": 1,
+  "exp": "SICAF: Sistema de Cadastramento Unificado de Fornecedores."
+ },
+ {
+  "q": "Na curva ABC, os itens de classe C são:",
+  "opts": [
+   "Poucos e de alto valor",
+   "Muitos e de pouco valor",
+   "Os mais críticos",
+   "Os perecíveis"
+  ],
+  "a": 1,
+  "exp": "Classe C: grande quantidade de itens que representam pouco valor."
+ },
+ {
+  "q": "A conferência qualitativa verifica:",
+  "opts": [
+   "Quantidade de volumes",
+   "Se o material está conforme a especificação do pedido",
+   "O preço da nota",
+   "O endereço de entrega"
+  ],
+  "a": 1,
+  "exp": "A conferência qualitativa confere qualidade e especificação; a quantitativa, a quantidade."
+ }
+]

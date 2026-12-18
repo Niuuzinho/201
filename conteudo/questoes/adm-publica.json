@@ -1,0 +1,156 @@
+[
+ {
+  "q": "A validade de um concurso público, segundo a CF/88, é de:",
+  "opts": [
+   "Até 1 ano, improrrogável",
+   "Até 2 anos, prorrogável uma vez por igual período",
+   "Até 4 anos",
+   "Até 2 anos, prorrogável duas vezes"
+  ],
+  "a": 1,
+  "exp": "CF, art. 37, III: até 2 anos, prorrogável uma vez por igual período."
+ },
+ {
+  "q": "O servidor nomeado por concurso adquire estabilidade após:",
+  "opts": [
+   "2 anos de exercício",
+   "3 anos de efetivo exercício e avaliação especial de desempenho",
+   "5 anos de exercício",
+   "A posse"
+  ],
+  "a": 1,
+  "exp": "CF, art. 41: 3 anos de efetivo exercício, com avaliação especial de desempenho."
+ },
+ {
+  "q": "Pela Lei 8.112, o prazo para a posse é de:",
+  "opts": [
+   "15 dias da posse",
+   "30 dias da publicação do ato de nomeação",
+   "60 dias da homologação",
+   "10 dias da nomeação"
+  ],
+  "a": 1,
+  "exp": "Posse em até 30 dias da publicação da nomeação; exercício em até 15 dias da posse."
+ },
+ {
+  "q": "Pela LAI, o órgão deve responder ao pedido de informação em até:",
+  "opts": [
+   "10 dias",
+   "20 dias, prorrogáveis por mais 10",
+   "30 dias, prorrogáveis por mais 30",
+   "5 dias úteis"
+  ],
+  "a": 1,
+  "exp": "Resposta imediata ou em até 20 dias, prorrogáveis por mais 10, com justificativa."
+ },
+ {
+  "q": "Depois da reforma de 2021, a improbidade administrativa exige:",
+  "opts": [
+   "Culpa ou dolo",
+   "Apenas culpa grave",
+   "Dolo",
+   "Prejuízo acima de 100 salários"
+  ],
+  "a": 2,
+  "exp": "A Lei 14.230/2021 passou a exigir dolo em todas as modalidades de improbidade."
+ },
+ {
+  "q": "Pela Lei 9.784, NÃO pode ser objeto de delegação:",
+  "opts": [
+   "Assinatura de ofícios",
+   "Decisão de recursos administrativos",
+   "Instrução de processos",
+   "Atendimento ao público"
+  ],
+  "a": 1,
+  "exp": "Não se delegam: atos normativos, decisão de recursos e matérias de competência exclusiva."
+ },
+ {
+  "q": "O ato que concede ao servidor a mudança de cargo por limitação física compatível chama-se:",
+  "opts": [
+   "Reversão",
+   "Readaptação",
+   "Recondução",
+   "Aproveitamento"
+  ],
+  "a": 1,
+  "exp": "Readaptação: investidura em cargo compatível com limitação física ou mental."
+ },
+ {
+  "q": "Quanto ao prazo, as penas de suspensão prescrevem em:",
+  "opts": [
+   "180 dias",
+   "2 anos",
+   "5 anos",
+   "8 anos"
+  ],
+  "a": 1,
+  "exp": "Lei 8.112: 5 anos (demissão), 2 anos (suspensão) e 180 dias (advertência)."
+ },
+ {
+  "q": "Na LGPD, o agente que decide sobre o tratamento dos dados pessoais é o:",
+  "opts": [
+   "Operador",
+   "Titular",
+   "Controlador",
+   "Encarregado"
+  ],
+  "a": 2,
+  "exp": "O controlador toma as decisões; o operador trata em nome dele; o encarregado faz a comunicação."
+ },
+ {
+  "q": "A única penalidade que a Comissão de Ética pode aplicar é a:",
+  "opts": [
+   "Suspensão",
+   "Advertência",
+   "Censura",
+   "Demissão"
+  ],
+  "a": 2,
+  "exp": "Pelo Decreto 1.171, a comissão de ética aplica apenas a censura."
+ },
+ {
+  "q": "Pela LAI, uma informação classificada como secreta tem sigilo de:",
+  "opts": [
+   "5 anos",
+   "15 anos",
+   "25 anos",
+   "100 anos"
+  ],
+  "a": 1,
+  "exp": "Reservada 5 anos, secreta 15 anos, ultrassecreta 25 anos."
+ },
+ {
+  "q": "A Agenda Ambiental na Administração Pública (A3P) é um programa do:",
+  "opts": [
+   "Ministério da Educação",
+   "Ministério do Meio Ambiente",
+   "TCU",
+   "CONARQ"
+  ],
+  "a": 1,
+  "exp": "A A3P é do Ministério do Meio Ambiente e orienta práticas sustentáveis nos órgãos públicos."
+ },
+ {
+  "q": "Qual destas funções só pode ser ocupada por servidor efetivo?",
+  "opts": [
+   "Cargo em comissão",
+   "Função de confiança",
+   "Contrato temporário",
+   "Mandato eletivo"
+  ],
+  "a": 1,
+  "exp": "Função de confiança: só servidor efetivo. Cargo em comissão: livre nomeação."
+ },
+ {
+  "q": "No processo administrativo federal, o prazo para recorrer é de:",
+  "opts": [
+   "5 dias",
+   "10 dias",
+   "20 dias",
+   "30 dias"
+  ],
+  "a": 1,
+  "exp": "Lei 9.784: recurso em 10 dias; a autoridade pode reconsiderar em 5 dias."
+ }
+]

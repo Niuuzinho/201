@@ -1,0 +1,145 @@
+[
+ {
+  "q": "Em \"___ muitas pessoas na fila\", qual forma está de acordo com a norma culta?",
+  "opts": [
+   "Haviam",
+   "Havia",
+   "Houveram",
+   "Haverão"
+  ],
+  "a": 1,
+  "exp": "No sentido de existir, \"haver\" é impessoal e fica sempre no singular."
+ },
+ {
+  "q": "Em qual frase a crase está correta?",
+  "opts": [
+   "Fui à pé até o prédio.",
+   "Refiro-me à você.",
+   "A reunião começa às 14h.",
+   "Ele começou à chover."
+  ],
+  "a": 2,
+  "exp": "Há crase na indicação de horas. Não há antes de masculino, de pronome pessoal nem de verbo."
+ },
+ {
+  "q": "Em \"Embora estivesse cansado, terminou o relatório\", a conjunção \"embora\" expressa:",
+  "opts": [
+   "Causa",
+   "Concessão",
+   "Conclusão",
+   "Condição"
+  ],
+  "a": 1,
+  "exp": "Embora, ainda que e mesmo que são conjunções concessivas."
+ },
+ {
+  "q": "Na Redação Oficial, o fecho para autoridade de hierarquia superior é:",
+  "opts": [
+   "Atenciosamente",
+   "Cordialmente",
+   "Respeitosamente",
+   "Saudações"
+  ],
+  "a": 2,
+  "exp": "\"Respeitosamente\" para superiores; \"Atenciosamente\" para mesma hierarquia ou inferior."
+ },
+ {
+  "q": "O pronome de tratamento usado para reitores de universidade é:",
+  "opts": [
+   "Vossa Excelência",
+   "Vossa Senhoria",
+   "Vossa Magnificência",
+   "Vossa Eminência"
+  ],
+  "a": 2,
+  "exp": "Reitores recebem \"Vossa Magnificência\", com o vocativo \"Magnífico Reitor\"."
+ },
+ {
+  "q": "Qual alternativa está correta quanto à concordância?",
+  "opts": [
+   "Fazem dois anos que ele saiu.",
+   "Faz dois anos que ele saiu.",
+   "Fazem-se dois anos que ele saiu.",
+   "Foi feito dois anos que ele saiu."
+  ],
+  "a": 1,
+  "exp": "\"Fazer\" indicando tempo decorrido é impessoal e fica no singular."
+ },
+ {
+  "q": "Em \"Assisti ao filme ontem\", o verbo assistir tem o sentido de:",
+  "opts": [
+   "Ajudar",
+   "Ver",
+   "Morar",
+   "Estar presente sem ver"
+  ],
+  "a": 1,
+  "exp": "Assistir no sentido de ver pede a preposição \"a\". No sentido de ajudar, não pede preposição."
+ },
+ {
+  "q": "Qual a classificação do \"se\" em \"Vendem-se casas\"?",
+  "opts": [
+   "Índice de indeterminação do sujeito",
+   "Pronome apassivador",
+   "Pronome reflexivo",
+   "Conjunção condicional"
+  ],
+  "a": 1,
+  "exp": "É a passiva sintética: o verbo concorda com o sujeito (\"casas\"), por isso \"vendem-se\"."
+ },
+ {
+  "q": "Assinale a frase em que o pronome oblíquo está bem colocado:",
+  "opts": [
+   "Me disse a verdade.",
+   "Não disse-me nada.",
+   "Nada me disse.",
+   "Disse-me-ia a verdade, ontem."
+  ],
+  "a": 2,
+  "exp": "A palavra negativa ou indefinida (nada) atrai o pronome: próclise. Não se começa frase com oblíquo átono."
+ },
+ {
+  "q": "A palavra \"porque\" está corretamente empregada em:",
+  "opts": [
+   "Não sei porque ele faltou.",
+   "Por que você faltou?",
+   "Ele faltou por que estava doente.",
+   "Gostaria de saber o por que."
+  ],
+  "a": 1,
+  "exp": "\"Por que\" (separado) abre pergunta. \"Porque\" explica; \"o porquê\" é substantivo."
+ },
+ {
+  "q": "Os termos \"eminente\" e \"iminente\" são:",
+  "opts": [
+   "Sinônimos",
+   "Antônimos",
+   "Parônimos",
+   "Homógrafos"
+  ],
+  "a": 2,
+  "exp": "Parônimos: parecidos na forma, diferentes no sentido. Eminente = notável; iminente = prestes a acontecer."
+ },
+ {
+  "q": "Na redação oficial, o verbo que acompanha \"Vossa Excelência\" fica:",
+  "opts": [
+   "Na 2ª pessoa",
+   "Na 3ª pessoa",
+   "Na 1ª pessoa",
+   "Em qualquer pessoa"
+  ],
+  "a": 1,
+  "exp": "Pronomes de tratamento levam verbo e possessivo na 3ª pessoa."
+ },
+ {
+  "q": "Qual destas palavras recebe acento por ser proparoxítona?",
+  "opts": [
+   "Fácil",
+   "Música",
+   "Armazém",
+   "Café"
+  ],
+  "a": 1,
+  "exp": "Música é proparoxítona (mú-si-ca). Fácil é paroxítona em l; armazém e café são oxítonas."
+ }
+]

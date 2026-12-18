@@ -1,0 +1,90 @@
+[
+ {
+  "q": "No atendimento, \"discrição\" significa:",
+  "opts": [
+   "Rapidez",
+   "Sigilo e reserva sobre o que se ouve",
+   "Ir direto ao ponto",
+   "Paciência com o cidadão"
+  ],
+  "a": 1,
+  "exp": "Discrição é reserva. Rapidez é presteza; ir direto ao ponto é objetividade."
+ },
+ {
+  "q": "Empatia é:",
+  "opts": [
+   "Ter afinidade com alguém",
+   "Colocar-se no lugar do outro",
+   "Concordar com o cidadão",
+   "Falar sem jargões"
+  ],
+  "a": 1,
+  "exp": "Empatia é se colocar no lugar do outro. Simpatia é afinidade."
+ },
+ {
+  "q": "Na comunicação, \"ruído\" é:",
+  "opts": [
+   "O canal usado",
+   "Tudo que atrapalha a mensagem",
+   "A resposta do receptor",
+   "O código da mensagem"
+  ],
+  "a": 1,
+  "exp": "Ruído é qualquer interferência: barulho, jargão, distração, emoções."
+ },
+ {
+  "q": "Pela Lei 10.048/2000, idosos têm atendimento prioritário a partir de:",
+  "opts": [
+   "55 anos",
+   "60 anos",
+   "65 anos",
+   "70 anos"
+  ],
+  "a": 1,
+  "exp": "Idosos com 60 anos ou mais estão entre os públicos com atendimento prioritário."
+ },
+ {
+  "q": "Atendimento ao público com \"presteza\" significa:",
+  "opts": [
+   "Sigilo",
+   "Disposição e rapidez em ajudar",
+   "Educação",
+   "Paciência"
+  ],
+  "a": 1,
+  "exp": "Presteza é rapidez e disposição para atender; sigilo é discrição."
+ },
+ {
+  "q": "A diferença entre equipe e grupo está em que a equipe tem:",
+  "opts": [
+   "Mais pessoas",
+   "Objetivo comum e responsabilidade compartilhada",
+   "Um chefe",
+   "Horários iguais"
+  ],
+  "a": 1,
+  "exp": "Equipe: objetivo comum, interdependência e responsabilidade compartilhada."
+ },
+ {
+  "q": "A Lei 13.460/2017 institui:",
+  "opts": [
+   "Normas de licitação",
+   "O Código de Defesa do Usuário do Serviço Público",
+   "A LGPD",
+   "O regime dos servidores"
+  ],
+  "a": 1,
+  "exp": "Ela trata dos direitos do usuário, da Carta de Serviços e das ouvidorias."
+ },
+ {
+  "q": "A barreira que consiste em passar apenas parte da informação ao receptor é a:",
+  "opts": [
+   "Ruído físico",
+   "Filtragem",
+   "Feedback",
+   "Código"
+  ],
+  "a": 1,
+  "exp": "Filtragem: o emissor seleciona o que vai transmitir, distorcendo a mensagem."
+ }
+]

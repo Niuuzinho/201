@@ -1,0 +1,145 @@
+[
+ {
+  "q": "O campo \"Cco\" de um e-mail serve para:",
+  "opts": [
+   "Enviar cópia que todos os destinatários veem",
+   "Enviar cópia oculta",
+   "Encaminhar com anexos",
+   "Confirmar leitura"
+  ],
+  "a": 1,
+  "exp": "Cco é cópia oculta: os outros destinatários não veem quem está nesse campo."
+ },
+ {
+  "q": "No Excel, o que acontece com a referência $A$1 ao copiar a fórmula para outra célula?",
+  "opts": [
+   "Muda a coluna",
+   "Muda a linha",
+   "Não muda",
+   "Vira #REF!"
+  ],
+  "a": 2,
+  "exp": "O cifrão trava coluna e linha. $A$1 é referência absoluta."
+ },
+ {
+  "q": "Qual praga se espalha sozinha pela rede, sem precisar ser executada pelo usuário?",
+  "opts": [
+   "Vírus",
+   "Worm",
+   "Cavalo de Troia",
+   "Adware"
+  ],
+  "a": 1,
+  "exp": "O worm se propaga sozinho. O vírus precisa que o arquivo infectado seja executado."
+ },
+ {
+  "q": "O backup incremental copia:",
+  "opts": [
+   "Todos os arquivos",
+   "O que mudou desde o último backup completo",
+   "O que mudou desde o último backup de qualquer tipo",
+   "Só arquivos do sistema"
+  ],
+  "a": 2,
+  "exp": "Incremental: desde o último backup de qualquer tipo. Diferencial: desde o último completo."
+ },
+ {
+  "q": "O atalho Win+L no Windows:",
+  "opts": [
+   "Abre o Explorador de Arquivos",
+   "Bloqueia o computador",
+   "Mostra a área de trabalho",
+   "Abre o Gerenciador de Tarefas"
+  ],
+  "a": 1,
+  "exp": "Win+L bloqueia a tela. Win+E abre o Explorador e Win+D mostra a área de trabalho."
+ },
+ {
+  "q": "No Excel, qual função conta apenas as células que contêm números?",
+  "opts": [
+   "=CONT.VALORES",
+   "=CONT.NÚM",
+   "=SOMA",
+   "=CONT.SE"
+  ],
+  "a": 1,
+  "exp": "CONT.NÚM conta números. CONT.VALORES conta qualquer célula não vazia."
+ },
+ {
+  "q": "O protocolo de e-mail que mantém as mensagens no servidor e sincroniza vários aparelhos é o:",
+  "opts": [
+   "SMTP",
+   "POP3",
+   "IMAP",
+   "FTP"
+  ],
+  "a": 2,
+  "exp": "IMAP sincroniza e mantém no servidor. POP3 baixa e, em geral, tira do servidor. SMTP envia."
+ },
+ {
+  "q": "Um programa que criptografa os arquivos e exige pagamento para liberá-los é um:",
+  "opts": [
+   "Spyware",
+   "Worm",
+   "Ransomware",
+   "Adware"
+  ],
+  "a": 2,
+  "exp": "Ransomware sequestra os dados por criptografia e pede resgate."
+ },
+ {
+  "q": "Qual dispositivo liga redes diferentes e distribui a conexão com a internet?",
+  "opts": [
+   "Switch",
+   "Hub",
+   "Roteador",
+   "Placa de som"
+  ],
+  "a": 2,
+  "exp": "O roteador liga redes. O switch liga computadores dentro da mesma rede local."
+ },
+ {
+  "q": "Para apagar um arquivo sem enviá-lo à Lixeira, usa-se:",
+  "opts": [
+   "Ctrl+Delete",
+   "Shift+Delete",
+   "Alt+Delete",
+   "Ctrl+Z"
+  ],
+  "a": 1,
+  "exp": "Shift+Delete exclui direto, sem passar pela Lixeira."
+ },
+ {
+  "q": "O backup que copia só o que mudou desde o último backup COMPLETO é o:",
+  "opts": [
+   "Incremental",
+   "Diferencial",
+   "Diário",
+   "Espelhado"
+  ],
+  "a": 1,
+  "exp": "Diferencial: desde o último completo. Incremental: desde o último de qualquer tipo."
+ },
+ {
+  "q": "A tentativa de enganar o usuário com um site falso para roubar dados é o:",
+  "opts": [
+   "Phishing",
+   "DDoS",
+   "Backdoor",
+   "Rootkit"
+  ],
+  "a": 0,
+  "exp": "Phishing imita e-mails e sites reais para capturar dados da vítima."
+ },
+ {
+  "q": "Na computação em nuvem, o modelo SaaS corresponde a:",
+  "opts": [
+   "Infraestrutura alugada",
+   "Plataforma para desenvolver",
+   "Software pronto, usado pela internet",
+   "Rede local privada"
+  ],
+  "a": 2,
+  "exp": "SaaS = software como serviço (ex.: e-mail e Office pela internet)."
+ }
+]
