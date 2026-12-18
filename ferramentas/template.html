@@ -344,6 +344,28 @@ textarea.box { width: 100%; min-height: 90px; font-family: var(--f-mono); font-s
 .status pre { margin: 6px 0 0; white-space: pre-wrap; font-family: var(--f-mono); font-size: 12px; color: var(--muted); max-height: 160px; overflow: auto; }
 .btnrow { display: flex; flex-wrap: wrap; gap: 8px; }
 .btn.danger { background: var(--bad-soft); color: var(--bad); }
+/* Questões, cartões e resumão */
+.opt.sel { border-color: var(--accent); background: var(--accent-soft); }
+.linkbtn { border: 0; background: none; padding: 0; color: var(--accent); font: inherit; font-weight: 700; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; text-align: left; }
+.qfilter { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.qfilter select { padding: 8px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); color: var(--ink); font: inherit; font-size: 13.5px; max-width: 100%; }
+.fc { min-height: 230px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 28px 22px; border-radius: 18px; background: var(--paper); border: 1px solid var(--line); box-shadow: var(--shadow); cursor: pointer; font-family: var(--f-read); font-size: calc(var(--read-size) * 1.12); line-height: 1.55; }
+.fc.back { background: var(--accent-soft); }
+.fc small { display: block; margin-bottom: 12px; font-family: var(--f-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.cardbtns { justify-content: center; align-items: center; }
+.rsm { padding: 14px 0; border-bottom: 1px solid var(--line); display: flex; flex-direction: column; gap: 8px; }
+.rsm:last-of-type { border-bottom: 0; }
+.rsm h3 { margin: 0; font-size: 16px; }
+.rsm .read blockquote { margin: 0; }
+.simq { display: flex; flex-direction: column; gap: 8px; }
+.bytab { display: flex; flex-wrap: wrap; gap: 10px 16px; }
+.bytab div { display: flex; gap: 8px; align-items: center; }
+.weights { width: 100%; border-collapse: collapse; font-size: 14px; }
+.weights th, .weights td { padding: 8px 10px; text-align: left; border-bottom: 1px solid var(--line); }
+.weights td:last-child, .weights th:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+.vespera { display: flex; flex-wrap: wrap; gap: 8px; }
+.vespera button { display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--sheet); cursor: pointer; font-size: 13.5px; font-weight: 600; }
+.vespera i { width: 10px; height: 10px; border-radius: 3px; background: var(--tab); }
 @keyframes spin { to { transform: rotate(360deg); } }
 .spin { display: inline-block; animation: spin 1s linear infinite; }
 
@@ -395,7 +417,7 @@ textarea.box { width: 100%; min-height: 90px; font-family: var(--f-mono); font-s
     </label>
     <div class="navgroup">
       <button class="navitem homebtn" id="navHome" type="button"><span class="dot" style="--tab: var(--ink)"></span><span class="nm">Visão geral</span><span class="ct" id="navHomeCt"></span></button>
-      <button class="navitem" id="navSim" type="button"><span class="dot" style="--tab: var(--accent)"></span><span class="nm">Simulado misto</span><span class="ct">20 questões</span></button>
+      <button class="navitem" id="navSim" type="button"><span class="dot" style="--tab: var(--accent)"></span><span class="nm">Simulado misto</span><span class="ct">prova e rápido</span></button>
       <button class="navitem" id="navCfg" type="button"><span class="dot" style="--tab: var(--muted)"></span><span class="nm">Configurações</span><span class="ct"><i class="dot-badge inline" id="cfgDot2" hidden></i><span id="appVer"></span></span></button>
     </div>
     <div class="navgroup" id="navComum"><h3>Conhecimentos comuns</h3></div>
@@ -416,6 +438,12 @@ textarea.box { width: 100%; min-height: 90px; font-family: var(--f-mono); font-s
 const DATA = /*__DATA__*/null;
 const BY = Object.fromEntries(DATA.map(m => [m.id, m]));
 const TOTAL = DATA.reduce((s, m) => s + m.topics.length, 0);
+// cada questão e cada cartão ganha um id estável (vem do texto), assim o progresso não se perde se a ordem mudar
+const hs = s => { let h = 5381; for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) | 0; return (h >>> 0).toString(36); };
+DATA.forEach(m => { m.quiz.forEach(q => { q.id = m.id + '-' + hs(q.q); }); (m.cards || []).forEach(c => { c.id = m.id + '-c' + hs(c.f); }); });
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const PERM = {};  // ordem embaralhada das alternativas de cada questão, fixa enquanto o app está aberto
+const permOf = q => PERM[q.id] || (PERM[q.id] = shuffle(q.opts.map((_, i) => i)));
 
 const store = {
   get(k, d) { try { const v = localStorage.getItem('c201.' + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
@@ -424,13 +452,13 @@ const store = {
     if (SYNCED.includes(k)) { try { localStorage.setItem('c201.updatedAt', String(Date.now())); } catch (e) {} scheduleCloud(); }
   }
 };
-const SYNCED = ['done', 'last', 'lastSeen', 'quiz', 'fav'];
+const SYNCED = ['done', 'last', 'lastSeen', 'q2', 'fav'];
 let cloudRef = null, writing = false, again = false, wt = null, applying = false;
 let done = new Set(store.get('done', []));
 let last = store.get('last', {});        // { materiaId: topicIndex }
 let lastSeen = store.get('lastSeen', null); // { m, t }
 let fs = store.get('fs', 1.0625);
-let quizState = store.get('quiz', {}); // respostas do teste, por matéria
+let quizState = store.get('q2', {}); // respostas das questões: { idDaQuestão: alternativa escolhida }
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -463,7 +491,7 @@ const ACCENTS = [
   { id: 'rosa', nome: 'Rosa', l: '#C2185B', d: '#FF8DB8' },
   { id: 'turquesa', nome: 'Turquesa', l: '#0A7C86', d: '#5AD8E3' },
 ];
-let prefs = Object.assign({ theme: 'auto', accent: '', font: 'serif', lh: 1.7, hl: true, auto: true, exam: '' }, store.get('prefs', {}));
+let prefs = Object.assign({ theme: 'auto', accent: '', font: 'serif', lh: 1.7, hl: true, auto: true, exam: '2026-12-20' }, store.get('prefs', {}));
 const darkMQ = window.matchMedia ? matchMedia('(prefers-color-scheme: dark)') : null;
 const lum = h => { const n = parseInt(h.slice(1), 16); const c = [n >> 16 & 255, n >> 8 & 255, n & 255].map(v => { v /= 255; return v <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4); }); return .2126 * c[0] + .7152 * c[1] + .0722 * c[2]; };
 function applyPrefs() {
@@ -521,7 +549,7 @@ function renderNav(current) {
 /* ---------- Início ---------- */
 function quizStats() {
   let a = 0, r = 0;
-  DATA.forEach(m => { const st = quizState[m.id] || {}; Object.entries(st).forEach(([i, v]) => { if (m.quiz[i]) { a++; if (m.quiz[i].a === v) r++; } }); });
+  DATA.forEach(m => m.quiz.forEach(q => { const v = quizState[q.id]; if (v !== undefined) { a++; if (q.a === v) r++; } }));
   return { a, r };
 }
 function daysToExam() {
@@ -547,6 +575,16 @@ function renderHome() {
       <div class="meta"><span>${t} tópicos · ${m.quiz.length} questões</span><span>${d}/${t}</span></div>
       <div class="bar"><i style="width:${Math.round(d / t * 100)}%"></i></div></button>`;
   };
+  // pontos fracos: tópicos com pelo menos 2 questões respondidas e menos de 70% de acerto
+  const fr = [];
+  DATA.forEach(m => m.topics.forEach((t, i) => {
+    const qs = m.quiz.filter(q => String(q.t) === t.num && quizState[q.id] !== undefined);
+    const ok = qs.filter(q => quizState[q.id] === q.a).length;
+    if (qs.length >= 2 && ok / qs.length < .7) fr.push({ m: m.id, i, t, ok, n: qs.length });
+  }));
+  fr.sort((a, b) => a.ok / a.n - b.ok / b.n);
+  const fracos = fr.length ? `<div class="sectionhead"><h2>Seus pontos fracos</h2><span class="eyebrow">revise estes primeiro</span></div>
+    <div class="reviewlist">${fr.slice(0, 6).map(x => `<button type="button" class="hit" data-m="${x.m}" data-i="${x.i}" style="--tab:${tabVar(x.m)}"><span class="where"><i></i>${esc(BY[x.m].nome)} · tópico ${esc(x.t.num)} · ${x.ok}/${x.n} certas</span><b>${esc(x.t.title)}</b></button>`).join('')}</div>` : '';
   const favs = [...fav].map(k => { const [m, i] = k.split(':'); return BY[m] && BY[m].topics[+i] ? { m, i: +i, t: BY[m].topics[+i] } : null; }).filter(Boolean);
   const review = favs.length ? `<div class="sectionhead"><h2>Para revisar</h2><span class="eyebrow">${favs.length} marcado${favs.length > 1 ? 's' : ''}</span></div>
     <div class="reviewlist">${favs.slice(0, 8).map(x => `<button type="button" class="hit" data-m="${x.m}" data-i="${x.i}" style="--tab:${tabVar(x.m)}"><span class="where"><i></i>${esc(BY[x.m].nome)} · tópico ${esc(x.t.num)}</span><b>${esc(x.t.title)}</b></button>`).join('')}</div>` : '';
@@ -568,12 +606,20 @@ function renderHome() {
     </div>
     ${cont}
     ${!isNative && CFG.repo ? `<div class="cta apk"><div><b>App para Android</b><span>Instale no celular para estudar sem abrir o navegador e receber atualizações. Se o aparelho pedir, permita instalar apps desta fonte.</span></div>${apkButton()}</div>` : ''}
-    <div class="cta"><div><b>Simulado misto</b><span>20 questões sorteadas de todas as matérias.</span></div><button class="btn" type="button" id="simBtn">Começar</button></div>
+    <div class="cta"><div><b>Simulados</b><span>Prova completa de 60 questões, no formato da prova, ou rápido de 20.</span></div><button class="btn" type="button" id="simBtn">Escolher</button></div>
+    ${fracos}
+    <div class="sectionhead"><h2>Revisão de véspera</h2><span class="eyebrow">o essencial, rápido</span></div>
+    <div class="vespera">${DATA.map(m => `<button type="button" data-resumo="${m.id}" style="--tab:${tabVar(m.id)}"><i></i>${esc(m.nome)}</button>`).join('')}</div>
     <div class="sectionhead"><h2>Conhecimentos comuns</h2><span class="eyebrow">3 matérias</span></div>
     <div class="folders">${DATA.filter(m => m.bloco === 'Comum').map(folder).join('')}</div>
     <div class="sectionhead"><h2>Conhecimentos específicos</h2><span class="eyebrow">6 matérias</span></div>
     <div class="folders">${DATA.filter(m => m.bloco === 'Específico').map(folder).join('')}</div>
     ${review}
+    <div class="sectionhead"><h2>Como é a prova</h2><span class="eyebrow">confira no edital</span></div>
+    <div class="card"><table class="weights"><thead><tr><th>Parte</th><th>Questões</th><th>Pontos</th></tr></thead><tbody>
+      <tr><td>Língua Portuguesa</td><td>12</td><td>12</td></tr><tr><td>Administração Pública</td><td>12</td><td>12</td></tr><tr><td>Informática</td><td>6</td><td>6</td></tr>
+      <tr><td><b>Conhecimentos Específicos</b></td><td><b>30</b></td><td><b>60</b></td></tr><tr><td>Total</td><td>60</td><td>90</td></tr></tbody></table>
+      <p>Os Conhecimentos Específicos valem <b>dois terços</b> da nota: Direito Administrativo, Administração, Gestão de Pessoas, Recursos Materiais, Arquivologia e Atendimento. Há também redação. Esses números vêm de fontes secundárias: confira no edital.</p></div>
     <div class="sectionhead"><h2>Antes de começar</h2></div>
     <div class="notes">
       <div class="note"><h3>O que mudou na retificação</h3>
@@ -585,9 +631,10 @@ function renderHome() {
         <p>Temas que aparecem em mais de uma matéria: <strong>Lei 14.133</strong>, <strong>agentes públicos</strong>, <strong>gestão documental</strong> e <strong>redação oficial</strong>. Raciocínio Lógico não cai para o seu cargo.</p></div>
     </div>`;
   document.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go));
+  document.querySelectorAll('[data-resumo]').forEach(b => b.onclick = () => go(b.dataset.resumo, 'resumo'));
   document.querySelectorAll('.hit').forEach(h => h.onclick = () => go(h.dataset.m, +h.dataset.i));
   const cb = $('#contBtn'); if (cb) cb.onclick = () => go(lastSeen.m, lastSeen.t);
-  $('#simBtn').onclick = () => { newSim(); go('simulado'); };
+  $('#simBtn').onclick = () => go('simulado');
 }
 
 /* ---------- Matéria ---------- */
@@ -595,14 +642,18 @@ const readMin = t => Math.max(1, Math.round(t.text.split(/\s+/).length / 190));
 function renderMateria(mid, ti) {
   const m = BY[mid];
   if (ti === undefined) ti = last[mid] ?? 0;
-  const isQuiz = ti === 'quiz';
-  if (!isQuiz) { ti = Math.max(0, Math.min(m.topics.length - 1, +ti || 0)); last[mid] = ti; store.set('last', last); lastSeen = { m: mid, t: ti }; store.set('lastSeen', lastSeen); }
+  const mode = ['quiz', 'resumo', 'cards'].includes(ti) ? ti : null;
+  if (!mode) { ti = Math.max(0, Math.min(m.topics.length - 1, +ti || 0)); last[mid] = ti; store.set('last', last); lastSeen = { m: mid, t: ti }; store.set('lastSeen', lastSeen); }
   const pills = m.topics.map((t, i) =>
-    `<button type="button" class="pill${done.has(key(mid, i)) ? ' done' : ''}" data-i="${i}" aria-current="${!isQuiz && i === ti}" title="${esc(t.title)}">${esc(t.num)}</button>`).join('')
-    + `<button type="button" class="pill quiz" data-i="quiz" aria-current="${isQuiz}">Teste rápido</button>`;
+    `<button type="button" class="pill${done.has(key(mid, i)) ? ' done' : ''}" data-i="${i}" aria-current="${!mode && i === ti}" title="${esc(t.title)}">${esc(t.num)}</button>`).join('')
+    + `<button type="button" class="pill quiz" data-i="resumo" aria-current="${mode === 'resumo'}">Resumão</button>`
+    + (m.cards.length ? `<button type="button" class="pill quiz" data-i="cards" aria-current="${mode === 'cards'}">Cartões</button>` : '')
+    + `<button type="button" class="pill quiz" data-i="quiz" aria-current="${mode === 'quiz'}">Questões</button>`;
   const d = countDone(mid);
   let body;
-  if (isQuiz) body = quizHtml(m);
+  if (mode === 'quiz') body = quizHtml(m);
+  else if (mode === 'resumo') body = resumoHtml(m);
+  else if (mode === 'cards') body = cardsHtml(m);
   else {
     const t = m.topics[ti], k = key(mid, ti), isDone = done.has(k), isFav = fav.has(k);
     const hasNext = ti < m.topics.length - 1;
@@ -630,8 +681,10 @@ function renderMateria(mid, ti) {
     </section>
     <nav class="pills" aria-label="Tópicos">${pills}</nav>
     ${body}`;
-  document.querySelectorAll('.pill').forEach(p => p.onclick = () => go(mid, p.dataset.i === 'quiz' ? 'quiz' : +p.dataset.i));
-  if (isQuiz) { bindQuiz(m); return; }
+  document.querySelectorAll('.pill').forEach(p => p.onclick = () => go(mid, isNaN(+p.dataset.i) ? p.dataset.i : +p.dataset.i));
+  if (mode === 'quiz') { bindQuiz(m); return; }
+  if (mode === 'resumo') { bindResumo(m); return; }
+  if (mode === 'cards') { bindCards(m); return; }
   $('#doneBtn').onclick = () => { const k = key(mid, ti); done.has(k) ? done.delete(k) : (done.add(k), markDay()); saveDone(); renderNav(mid); renderMateria(mid, ti); };
   $('#favBtn').onclick = () => { const k = key(mid, ti); fav.has(k) ? fav.delete(k) : fav.add(k); store.set('fav', [...fav]); renderMateria(mid, ti); };
   $('#prevBtn').onclick = () => go(mid, ti - 1);
@@ -641,79 +694,182 @@ function renderMateria(mid, ti) {
   };
 }
 
-/* ---------- Teste rápido ---------- */
+/* ---------- Questões por matéria ---------- */
+const qView = {};   // filtro de cada matéria: { mode, t, n, keep }
+const optLetters = 'ABCDE';
+const special = t => typeof t === 'string' && isNaN(+t);
+// formata **negrito** e quebras de linha em textos curtos (cartões)
+const fmt = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\n/g, '<br>');
+function qHtml(q, num, ans, attr, reveal, extra) {
+  const opts = permOf(q).map((p, j) => {
+    let cls = '';
+    if (reveal && ans !== undefined) { if (p === q.a) cls = ' right'; else if (p === ans) cls = ' wrong'; }
+    else if (!reveal && ans === p) cls = ' sel';
+    return `<button type="button" class="opt${cls}" ${attr} data-o="${p}" ${reveal && ans !== undefined ? 'disabled' : ''}><span>${optLetters[j]}</span><span>${esc(q.opts[p])}</span></button>`;
+  }).join('');
+  const exp = !reveal || ans === undefined ? '' : `<p class="exp">${ans === q.a ? '<b class="r">Certo.</b>' : '<b class="w">Não foi dessa vez.</b>'} ${esc(q.exp)}${extra || ''}</p>`;
+  return `<div class="q"><p class="stem"><b>${String(num).padStart(2, '0')}</b>${fmt(q.q)}</p><div class="opts">${opts}</div>${exp}</div>`;
+}
+const topicIdx = (m, num) => m.topics.findIndex(t => t.num === String(num));
 function quizHtml(m) {
-  const st = quizState[m.id] || (quizState[m.id] = {});
-  const answered = Object.keys(st).length, right = Object.entries(st).filter(([i, a]) => m.quiz[i].a === a).length;
-  const L = 'ABCD';
-  const qs = m.quiz.map((q, i) => {
-    const a = st[i];
-    const opts = q.opts.map((o, j) => {
-      let cls = '';
-      if (a !== undefined) { if (j === q.a) cls = ' right'; else if (j === a) cls = ' wrong'; }
-      return `<button type="button" class="opt${cls}" data-q="${i}" data-o="${j}" ${a !== undefined ? 'disabled' : ''}><span>${L[j]}</span><span>${esc(o)}</span></button>`;
-    }).join('');
-    const exp = a === undefined ? '' : `<p class="exp">${a === q.a ? '<b class="r">Certo.</b>' : '<b class="w">Não foi dessa vez.</b>'} ${esc(q.exp)}</p>`;
-    return `<div class="q"><p class="stem"><b>${String(i + 1).padStart(2, '0')}</b>${esc(q.q)}</p><div class="opts">${opts}</div>${exp}</div>`;
+  const v = qView[m.id] || (qView[m.id] = { mode: 'todas', t: '', n: 10, keep: new Set() });
+  const all = m.quiz, ans = q => quizState[q.id];
+  const respondidas = all.filter(q => ans(q) !== undefined), acertos = respondidas.filter(q => ans(q) === q.a).length;
+  const erradas = respondidas.length - acertos, novas = all.length - respondidas.length;
+  let list = all.filter(q => !v.t || String(q.t) === v.t);
+  if (v.mode === 'erradas') list = list.filter(q => v.keep.has(q.id) || (ans(q) !== undefined && ans(q) !== q.a));
+  else if (v.mode === 'novas') list = list.filter(q => v.keep.has(q.id) || ans(q) === undefined);
+  const shown = list.slice(0, v.n);
+  const withT = m.topics.filter(t => all.some(q => String(q.t) === t.num));
+  const seg = [['todas', `Todas (${all.length})`], ['novas', `Novas (${novas})`], ['erradas', `Erradas (${erradas})`]]
+    .map(([k, l]) => `<button type="button" data-qmode="${k}" aria-pressed="${v.mode === k}">${l}</button>`).join('');
+  const sel = withT.length ? `<select id="qTopic" aria-label="Filtrar por tópico"><option value="">Todos os tópicos</option>${withT.map(t => `<option value="${esc(t.num)}" ${v.t === t.num ? 'selected' : ''}>${esc(t.num)} · ${esc(t.title.length > 46 ? t.title.slice(0, 44) + '…' : t.title)}</option>`).join('')}</select>` : '';
+  const qs = shown.map(q => {
+    const i = all.indexOf(q), a = ans(q), ti = topicIdx(m, q.t);
+    const rev = a !== undefined && a !== q.a && ti >= 0 ? ` <button type="button" class="linkbtn" data-rev="${ti}">Rever o tópico ${esc(m.topics[ti].num)}</button>` : '';
+    return qHtml(q, i + 1, a, `data-qid="${q.id}"`, true, rev);
   }).join('');
   return `<article class="sheet">
-    <div class="score"><h2>Teste rápido</h2><span class="eyebrow">${answered ? `${right} de ${answered} acertos` : `${m.quiz.length} questões`}</span></div>
-    <div class="qlist">${qs}</div>
-    <div class="sheetfoot"><button class="btn ghost" type="button" id="resetQuiz">Refazer o teste</button>
+    <div class="score"><h2>Questões</h2><span class="eyebrow">${respondidas.length ? `${acertos} de ${respondidas.length} certas (${Math.round(acertos / respondidas.length * 100)}%)` : `${all.length} questões`}</span></div>
+    <div class="qfilter"><div class="seg" role="group">${seg}</div>${sel}</div>
+    <div class="qlist">${qs || '<p class="empty">Nenhuma questão neste filtro.</p>'}</div>
+    ${list.length > shown.length ? `<button class="btn ghost" type="button" id="qMore">Mostrar mais ${Math.min(10, list.length - shown.length)} (faltam ${list.length - shown.length})</button>` : ''}
+    <div class="sheetfoot"><button class="btn ghost" type="button" id="resetQuiz">Refazer ${v.t || v.mode !== 'todas' ? 'as deste filtro' : 'todas'}</button>
       <div class="nav"><button class="btn primary" type="button" id="backTop">Voltar ao primeiro tópico</button></div></div>
   </article>`;
 }
 function bindQuiz(m) {
-  document.querySelectorAll('.opt').forEach(b => b.onclick = () => {
-    quizState[m.id][b.dataset.q] = +b.dataset.o; markDay();
-    store.set('quiz', quizState);
-    const y = window.scrollY; renderMateria(m.id, 'quiz'); window.scrollTo(0, y);
+  const v = qView[m.id], redo = () => { const y = window.scrollY; renderMateria(m.id, 'quiz'); window.scrollTo(0, y); };
+  document.querySelectorAll('.opt[data-qid]').forEach(b => b.onclick = () => {
+    quizState[b.dataset.qid] = +b.dataset.o; v.keep.add(b.dataset.qid); markDay();
+    store.set('q2', quizState); redo();
   });
-  $('#resetQuiz').onclick = () => { quizState[m.id] = {}; store.set('quiz', quizState); renderMateria(m.id, 'quiz'); };
+  document.querySelectorAll('[data-qmode]').forEach(b => b.onclick = () => { v.mode = b.dataset.qmode; v.n = 10; v.keep = new Set(); redo(); });
+  const ts = $('#qTopic'); if (ts) ts.onchange = () => { v.t = ts.value; v.n = 10; v.keep = new Set(); redo(); };
+  const more = $('#qMore'); if (more) more.onclick = () => { v.n += 10; redo(); };
+  document.querySelectorAll('[data-rev]').forEach(b => b.onclick = () => go(m.id, +b.dataset.rev));
+  $('#resetQuiz').onclick = () => {
+    m.quiz.filter(q => (!v.t || String(q.t) === v.t) && (v.mode === 'todas' || (v.mode === 'erradas' ? quizState[q.id] !== undefined && quizState[q.id] !== q.a : quizState[q.id] === undefined))).forEach(q => delete quizState[q.id]);
+    v.keep = new Set(); store.set('q2', quizState); redo();
+  };
   $('#backTop').onclick = () => go(m.id, 0);
 }
 
-/* ---------- Simulado misto ---------- */
-let sim = null;
-function newSim() {
-  const pool = [];
-  DATA.forEach(m => m.quiz.forEach((q, i) => pool.push({ m: m.id, i, q })));
-  for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
-  sim = { qs: pool.slice(0, Math.min(20, pool.length)), ans: {} };
+/* ---------- Cartões de revisão ---------- */
+let cardState = store.get('cards', {});   // { idDoCartão: 1 (sabia) | 0 (errei) }
+const cView = {};                          // por matéria: { order, i, flip, mode }
+function cardsDeck(m) {
+  const v = cView[m.id] || (cView[m.id] = { order: shuffle(m.cards.map((_, i) => i)), i: 0, flip: false, mode: 'todos' });
+  const deck = v.order.map(i => m.cards[i]).filter(c => v.mode === 'todos' || (v.mode === 'erros' ? cardState[c.id] === 0 : cardState[c.id] === undefined));
+  if (v.i >= deck.length) v.i = 0;
+  return { v, deck };
 }
+function cardsHtml(m) {
+  if (!m.cards.length) return `<article class="sheet"><h2>Cartões</h2><p class="empty">Ainda não há cartões para esta matéria.</p></article>`;
+  const { v, deck } = cardsDeck(m);
+  const sabia = m.cards.filter(c => cardState[c.id] === 1).length, errei = m.cards.filter(c => cardState[c.id] === 0).length;
+  const seg = [['todos', `Todos (${m.cards.length})`], ['novos', `Novos (${m.cards.length - sabia - errei})`], ['erros', `Errei (${errei})`]]
+    .map(([k, l]) => `<button type="button" data-cmode="${k}" aria-pressed="${v.mode === k}">${l}</button>`).join('');
+  const c = deck[v.i];
+  const ti = c ? topicIdx(m, c.t) : -1;
+  const face = !c ? `<p class="empty">Nada neste filtro. Escolha outro acima.</p>`
+    : `<div class="fc${v.flip ? ' back' : ''}" id="fc" role="button" tabindex="0" aria-label="Virar o cartão"><div><small>${v.flip ? 'Resposta' : 'Pergunta · toque para virar'}</small>${fmt(v.flip ? c.v : c.f)}</div></div>`;
+  return `<article class="sheet">
+    <div class="score"><h2>Cartões de revisão</h2><span class="eyebrow">${deck.length ? `${v.i + 1} de ${deck.length}` : ''} · sabia ${sabia} · errei ${errei}</span></div>
+    <div class="qfilter"><div class="seg" role="group">${seg}</div></div>
+    ${face}
+    ${c ? `<div class="btnrow cardbtns">${v.flip ? `<button class="btn danger" type="button" id="cWrong">Errei</button><button class="btn primary" type="button" id="cRight">Acertei</button>` : `<button class="btn primary" type="button" id="cFlip">Virar</button>`}
+      ${ti >= 0 && v.flip ? `<button type="button" class="linkbtn" data-rev="${ti}">Ver o tópico ${esc(m.topics[ti].num)}</button>` : ''}</div>` : ''}
+    <div class="sheetfoot"><button class="btn ghost" type="button" id="cShuffle">Embaralhar</button>
+      <div class="nav"><button class="btn ghost" type="button" id="cPrev" ${v.i === 0 ? 'disabled' : ''}>←</button><button class="btn ghost" type="button" id="cNext">→</button></div></div>
+  </article>`;
+}
+function bindCards(m) {
+  if (!m.cards.length) return;
+  const { v, deck } = cardsDeck(m), redo = () => renderMateria(m.id, 'cards');
+  document.querySelectorAll('[data-cmode]').forEach(b => b.onclick = () => { v.mode = b.dataset.cmode; v.i = 0; v.flip = false; redo(); });
+  const fc = $('#fc'); if (fc) { fc.onclick = () => { v.flip = !v.flip; redo(); }; fc.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fc.click(); } }; }
+  const fl = $('#cFlip'); if (fl) fl.onclick = () => { v.flip = true; redo(); };
+  const mark = ok => { const c = deck[v.i]; cardState[c.id] = ok ? 1 : 0; store.set('cards', cardState); markDay(); v.flip = false; if (v.mode !== 'todos') { /* o cartão sai do filtro: o próximo ocupa a mesma posição */ } else v.i++; redo(); };
+  const w = $('#cWrong'); if (w) w.onclick = () => mark(false);
+  const r = $('#cRight'); if (r) r.onclick = () => mark(true);
+  $('#cShuffle').onclick = () => { v.order = shuffle(v.order); v.i = 0; v.flip = false; redo(); };
+  $('#cPrev').onclick = () => { if (v.i > 0) { v.i--; v.flip = false; redo(); } };
+  $('#cNext').onclick = () => { v.i = (v.i + 1) % Math.max(1, deck.length); v.flip = false; redo(); };
+  document.querySelectorAll('[data-rev]').forEach(b => b.onclick = () => go(m.id, +b.dataset.rev));
+}
+
+/* ---------- Resumão (os "Em 30 segundos" de todos os tópicos) ---------- */
+function resumoHtml(m) {
+  const itens = m.topics.map((t, i) => t.sum ? `<section class="rsm"><h3><button type="button" class="linkbtn" data-rev="${i}">${esc(t.num)}. ${esc(t.title)}</button></h3><div class="read">${t.sum}</div></section>` : '').join('');
+  return `<article class="sheet"><div class="score"><h2>Resumão de ${esc(m.nome)}</h2><span class="eyebrow">revisão rápida</span></div>
+    ${itens || '<p class="empty">Esta matéria ainda não tem resumos.</p>'}
+    <div class="sheetfoot"><button class="btn ghost" type="button" id="rsmQuiz">Fazer as questões</button><div class="nav"><button class="btn primary" type="button" id="rsmTop">Começar a estudar</button></div></div></article>`;
+}
+function bindResumo(m) {
+  document.querySelectorAll('[data-rev]').forEach(b => b.onclick = () => go(m.id, +b.dataset.rev));
+  $('#rsmQuiz').onclick = () => go(m.id, 'quiz'); $('#rsmTop').onclick = () => go(m.id, 0);
+}
+
+/* ---------- Simulado ---------- */
+let sim = null, simTimer = null;
+// distribuição da prova (fontes secundárias; confira no edital): 12 + 12 + 6 + 30 questões
+const PROVA = [['portugues', 12], ['adm-publica', 12], ['informatica', 6], ['direito-adm', 8], ['administracao', 5], ['gestao-pessoas', 4], ['materiais', 5], ['arquivologia', 5], ['atendimento', 3]];
+function newSim(modo) {
+  let qs = [];
+  if (modo === 'prova') {
+    PROVA.forEach(([id, n]) => qs.push(...shuffle(BY[id].quiz).slice(0, n).map(q => ({ m: id, q }))));
+  } else {
+    const pool = []; DATA.forEach(m => m.quiz.forEach(q => pool.push({ m: m.id, q })));
+    qs = shuffle(pool).slice(0, 20);
+  }
+  sim = { modo, qs, ans: {}, fin: false, t0: Date.now(), t1: 0 };
+}
+const simW = x => BY[x.m].bloco === 'Específico' ? 2 : 1;
+const clock = ms => { const s = Math.floor(ms / 1000), h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60); return (h ? h + ':' + String(m).padStart(2, '0') : String(m)) + ':' + String(s % 60).padStart(2, '0'); };
 function renderSimulado() {
-  if (!sim) newSim();
-  const L = 'ABCD', n = sim.qs.length;
+  clearInterval(simTimer);
+  if (!sim) {
+    const tot = DATA.reduce((s, m) => s + m.quiz.length, 0);
+    $('#main').innerHTML = `<section class="mhead"><span class="tabchip" style="--tab:var(--accent);color:var(--accent-ink)">Simulado</span><h1>Simulados</h1><p>Treine como na prova. O banco tem ${tot} questões.</p></section>
+      <div class="card"><h2>Prova completa · 60 questões</h2><p>Mesma proporção da prova: 12 de Português, 12 de Administração Pública, 6 de Informática e 30 de Conhecimentos Específicos (valem 2 pontos cada, total de 90 pontos). Sem gabarito até você finalizar. O cronômetro mostra o seu tempo (a prova tem 4 horas, contando a redação).</p>
+        <div class="btnrow"><button class="btn primary" type="button" id="simProva">Começar a prova completa</button></div></div>
+      <div class="card"><h2>Rápido · 20 questões</h2><p>Sorteadas de todas as matérias, com gabarito na hora, depois de cada resposta.</p>
+        <div class="btnrow"><button class="btn ghost" type="button" id="simRapido">Começar o simulado rápido</button></div></div>`;
+    $('#simProva').onclick = () => { newSim('prova'); renderSimulado(); window.scrollTo(0, 0); };
+    $('#simRapido').onclick = () => { newSim('rapido'); renderSimulado(); window.scrollTo(0, 0); };
+    return;
+  }
+  const n = sim.qs.length, instant = sim.modo === 'rapido', reveal = instant || sim.fin;
   const answered = Object.keys(sim.ans).length;
-  const right = Object.entries(sim.ans).filter(([i, a]) => sim.qs[i].q.a === a).length;
   const qs = sim.qs.map((x, i) => {
     const a = sim.ans[i];
-    const opts = x.q.opts.map((o, j) => {
-      let cls = '';
-      if (a !== undefined) { if (j === x.q.a) cls = ' right'; else if (j === a) cls = ' wrong'; }
-      return `<button type="button" class="opt${cls}" data-sq="${i}" data-o="${j}" ${a !== undefined ? 'disabled' : ''}><span>${L[j]}</span><span>${esc(o)}</span></button>`;
-    }).join('');
-    const exp = a === undefined ? '' : `<p class="exp">${a === x.q.a ? '<b class="r">Certo.</b>' : '<b class="w">Não foi dessa vez.</b>'} ${esc(x.q.exp)}</p>`;
-    return `<div class="q"><p class="stem"><b>${String(i + 1).padStart(2, '0')}</b>${esc(x.q.q)}</p><span class="tabchip" style="--tab:${tabVar(x.m)};align-self:flex-start">${esc(BY[x.m].nome)}</span><div class="opts">${opts}</div>${exp}</div>`;
+    return `<div class="simq"><span class="tabchip" style="--tab:${tabVar(x.m)};align-self:flex-start">${esc(BY[x.m].nome)}${sim.modo === 'prova' ? ' · ' + simW(x) + (simW(x) > 1 ? ' pontos' : ' ponto') : ''}</span>${qHtml(x.q, i + 1, a, `data-sq="${i}"`, reveal)}</div>`;
   }).join('');
-  let resumo = '';
-  if (answered === n) {
+  let resumo = '', pontos = 0, total = 0;
+  sim.qs.forEach((x, i) => { total += simW(x); if (sim.ans[i] === x.q.a) pontos += simW(x); });
+  const certas = sim.qs.filter((x, i) => sim.ans[i] === x.q.a).length;
+  const done_ = instant ? answered === n : sim.fin;
+  if (done_) {
     const by = {};
     sim.qs.forEach((x, i) => { const o = by[x.m] || (by[x.m] = { t: 0, r: 0 }); o.t++; if (sim.ans[i] === x.q.a) o.r++; });
-    resumo = `<div class="card"><h2>Resultado: ${right} de ${n} (${Math.round(right / n * 100)}%)</h2>
-      <p>${Object.entries(by).map(([id, o]) => `${esc(BY[id].nome)}: ${o.r}/${o.t}`).join(' · ')}</p></div>`;
+    resumo = `<div class="card"><h2>${sim.modo === 'prova' ? `Resultado: ${pontos} de ${total} pontos` : `Resultado: ${certas} de ${n} (${Math.round(certas / n * 100)}%)`}</h2>
+      <p>${sim.modo === 'prova' ? `${certas} de ${n} questões certas (${Math.round(certas / n * 100)}%). Tempo: ${clock((sim.t1 || Date.now()) - sim.t0)}.` : ''}</p>
+      <div class="bytab">${Object.entries(by).map(([id, o]) => `<div><span class="tabchip" style="--tab:${tabVar(id)}">${esc(BY[id].nome)}</span><b>${o.r}/${o.t}</b></div>`).join('')}</div></div>`;
   }
-  $('#main').innerHTML = `<section class="mhead"><span class="tabchip" style="--tab:var(--accent);color:var(--accent-ink)">Simulado</span><h1>Simulado misto</h1>
-    <p>${n} questões sorteadas de todas as matérias. ${answered ? `${right} de ${answered} acertos até agora.` : 'Responda e veja o gabarito na hora.'}</p></section>
+  $('#main').innerHTML = `<section class="mhead"><span class="tabchip" style="--tab:var(--accent);color:var(--accent-ink)">Simulado</span><h1>${sim.modo === 'prova' ? 'Prova completa' : 'Simulado rápido'}</h1>
+    <p>${sim.modo === 'prova' ? `${answered} de ${n} respondidas · <b id="simClock">${clock((sim.t1 || Date.now()) - sim.t0)}</b>${sim.fin ? '' : ' · o gabarito aparece quando você finalizar.'}` : `${answered ? `${certas} de ${answered} acertos até agora.` : 'Responda e veja o gabarito na hora.'}`}</p></section>
     ${resumo}
     <article class="sheet"><div class="qlist">${qs}</div>
-      <div class="sheetfoot"><button class="btn ghost" type="button" id="simNew">Novo simulado</button><div class="nav"><button class="btn primary" type="button" id="simHome">Voltar ao início</button></div></div></article>`;
-  document.querySelectorAll('[data-sq]').forEach(b => b.onclick = () => {
+      <div class="sheetfoot"><button class="btn ghost" type="button" id="simNew">Novo simulado</button><div class="nav">${sim.modo === 'prova' && !sim.fin ? `<button class="btn primary" type="button" id="simEnd">Finalizar a prova</button>` : `<button class="btn primary" type="button" id="simHome">Voltar ao início</button>`}</div></div></article>`;
+  document.querySelectorAll('.opt[data-sq]').forEach(b => b.onclick = () => {
     sim.ans[b.dataset.sq] = +b.dataset.o; markDay();
     const y = window.scrollY; renderSimulado(); window.scrollTo(0, y);
   });
-  $('#simNew').onclick = () => { newSim(); renderSimulado(); window.scrollTo(0, 0); };
-  $('#simHome').onclick = () => go('inicio');
+  $('#simNew').onclick = () => { sim = null; renderSimulado(); window.scrollTo(0, 0); };
+  const end = $('#simEnd'); if (end) end.onclick = () => { if (answered < n && !confirm(`Você respondeu ${answered} de ${n}. Finalizar mesmo assim?`)) return; sim.fin = true; sim.t1 = Date.now(); renderSimulado(); window.scrollTo(0, 0); };
+  const hm = $('#simHome'); if (hm) hm.onclick = () => go('inicio');
+  if (sim.modo === 'prova' && !sim.fin) simTimer = setInterval(() => { const c = $('#simClock'); if (!c) return clearInterval(simTimer); c.textContent = clock(Date.now() - sim.t0); }, 1000);
 }
 
 /* ---------- Configurações ---------- */
@@ -791,7 +947,7 @@ function renderConfig() {
     if (!confirmReset) { confirmReset = true; e.target.textContent = 'Tem certeza? Toque de novo para apagar'; setTimeout(() => { confirmReset = false; const x = $('#rstBtn'); if (x) x.textContent = 'Apagar todo o progresso'; }, 5000); return; }
     confirmReset = false;
     done = new Set(); last = {}; lastSeen = null; quizState = {}; fav = new Set();
-    store.set('done', []); store.set('last', {}); store.set('lastSeen', null); store.set('quiz', {}); store.set('fav', []);
+    store.set('done', []); store.set('last', {}); store.set('lastSeen', null); store.set('q2', {}); store.set('fav', []); cardState = {}; store.set('cards', {});
     toast('Progresso apagado.'); render();
   };
   renderUpd();
@@ -838,7 +994,7 @@ function go(v, t) {
   render(); setMenu(false); window.scrollTo(0, 0);
 }
 function render() {
-  aux = false;
+  aux = false; clearInterval(simTimer);
   if (BY[route.v]) { renderNav(route.v); renderMateria(route.v, route.t); }
   else if (route.v === 'config') { renderNav('config'); renderConfig(); }
   else if (route.v === 'simulado') { renderNav('simulado'); renderSimulado(); }
@@ -864,7 +1020,7 @@ window.addEventListener('popstate', e => {
 });
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape') closeMenu();
-  if (e.target.tagName === 'INPUT' || !BY[route.v] || route.t === 'quiz') return;
+  if (e.target.tagName === 'INPUT' || !BY[route.v] || special(route.t)) return;
   if (e.key === 'ArrowRight') { const b = $('#nextBtn'); b && b.click(); }
   if (e.key === 'ArrowLeft') { const b = $('#prevBtn'); b && !b.disabled && b.click(); }
 });
@@ -916,18 +1072,18 @@ async function gh(path, opts = {}) {
 
 function localState() {
   let u = 0; try { u = +localStorage.getItem('c201.updatedAt') || 0; } catch (e) {}
-  return { done: [...done].sort(), fav: [...fav].sort(), last, lastSeen, quiz: quizState, updatedAt: u };
+  return { done: [...done].sort(), fav: [...fav].sort(), last, lastSeen, q2: quizState, updatedAt: u };
 }
 function applyRemote(r) {
   applying = true;
   done = new Set(Array.isArray(r.done) ? r.done : []);
-  last = r.last || {}; lastSeen = r.lastSeen || null; quizState = r.quiz || {};
+  last = r.last || {}; lastSeen = r.lastSeen || null; quizState = r.q2 || {};
   fav = new Set(Array.isArray(r.fav) ? r.fav : []);
   try {
     localStorage.setItem('c201.done', JSON.stringify([...done]));
     localStorage.setItem('c201.last', JSON.stringify(last));
     localStorage.setItem('c201.lastSeen', JSON.stringify(lastSeen));
-    localStorage.setItem('c201.quiz', JSON.stringify(quizState));
+    localStorage.setItem('c201.q2', JSON.stringify(quizState));
     localStorage.setItem('c201.fav', JSON.stringify([...fav]));
     localStorage.setItem('c201.updatedAt', String(r.updatedAt || Date.now()));
   } catch (e) {}
@@ -999,7 +1155,7 @@ async function syncNow() {
       // primeira vez desta conta neste aparelho: junta o que havia aqui com o que está no GitHub
       const merged = { done: [...new Set([...(r.done || []), ...loc.done])].sort(), fav: [...new Set([...(r.fav || []), ...loc.fav])].sort(),
         last: Object.assign({}, r.last, loc.last), lastSeen: loc.lastSeen || r.lastSeen || null,
-        quiz: Object.assign({}, r.quiz, loc.quiz), updatedAt: Date.now() };
+        q2: Object.assign({}, r.q2, loc.q2), updatedAt: Date.now() };
       applyRemote(merged); await pushRemote();
     } else if ((r.updatedAt || 0) > loc.updatedAt) applyRemote(r);
     else if ((r.updatedAt || 0) < loc.updatedAt) await pushRemote();
@@ -1246,10 +1402,10 @@ if (isNative) { const A = appPlugin(); if (A && A.addListener) A.addListener('ba
 
 /* ---------- Botões da barra e do menu ---------- */
 $('#navCfg').onclick = () => go('config');
-$('#navSim').onclick = () => { if (!sim) newSim(); go('simulado'); };
+$('#navSim').onclick = () => go('simulado');
 $('#tbHome').onclick = () => go('inicio');
 $('#tbMenu').onclick = () => (menuOpen ? closeMenu() : openMenu());
-$('#tbSim').onclick = () => { if (!sim) newSim(); go('simulado'); };
+$('#tbSim').onclick = () => go('simulado');
 $('#tbCfg').onclick = () => go('config');
 $('#topSearch').onclick = () => { openMenu(); setTimeout(() => $('#q').focus(), 260); };
 
@@ -1257,7 +1413,7 @@ $('#topSearch').onclick = () => { openMenu(); setTimeout(() => $('#q').focus(), 
 let tx = 0, ty = 0;
 $('#main').addEventListener('touchstart', e => { const t = e.changedTouches[0]; tx = t.clientX; ty = t.clientY; }, { passive: true });
 $('#main').addEventListener('touchend', e => {
-  if (!BY[route.v] || route.t === 'quiz' || e.target.closest('.tbl, input, textarea')) return;
+  if (!BY[route.v] || special(route.t) || e.target.closest('.tbl, input, textarea')) return;
   const t = e.changedTouches[0], dx = t.clientX - tx, dy = t.clientY - ty;
   if (Math.abs(dx) < 90 || Math.abs(dx) < Math.abs(dy) * 2) return;
   const m = BY[route.v], ti = last[route.v] ?? 0;

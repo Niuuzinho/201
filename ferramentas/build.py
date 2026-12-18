@@ -76,7 +76,10 @@ def find(prefix):
 
 def topic(num, title, body_md):
     h = md(body_md.strip())
-    return {'num': num, 'title': title.strip().rstrip('.'), 'html': h, 'text': plain(h)}
+    # o resumo "Em 30 segundos" do tópico, usado no Resumão e na revisão de véspera
+    achou = re.search(r'<blockquote class="sum">\s*(<p><strong>Em 30 segundos.*?)</blockquote>', h, re.S)
+    resumo = achou.group(1).strip() if achou else ''
+    return {'num': num, 'title': title.strip().rstrip('.'), 'html': h, 'text': plain(h), 'sum': resumo}
 
 
 data = []
@@ -115,6 +118,7 @@ for mid, nome, bloco, (kind, head), lead in MATERIAS:
     data.append({'id': mid, 'nome': nome, 'bloco': bloco, 'lead': lead, 'topics': topics})
 
 ERROS = []
+AVISOS = []
 
 
 def carregar_questoes(mid):
@@ -154,6 +158,16 @@ for m in data:
     m['cards'] = carregar_cartoes(m['id'])
     if not m['topics']:
         ERROS.append('nenhum tópico encontrado em ' + m['id'])
+    nums = {t['num'] for t in m['topics']}
+    for i, q in enumerate(m['quiz'], 1):
+        if 't' in q and str(q['t']) not in nums:
+            ERROS.append(f"{m['id']} questão {i}: tópico '{q['t']}' não existe (use um destes: {', '.join(sorted(nums))})")
+    for i, c in enumerate(m['cards'], 1):
+        if isinstance(c, dict) and 't' in c and str(c['t']) not in nums:
+            ERROS.append(f"{m['id']} cartão {i}: tópico '{c['t']}' não existe")
+    sem = [t['num'] for t in m['topics'] if not t['sum']]
+    if sem:
+        AVISOS.append(f"{m['id']}: tópicos sem 'Em 30 segundos': {', '.join(sem)}")
 
 total = sum(len(m['topics']) for m in data)
 nq = sum(len(m['quiz']) for m in data)
@@ -161,6 +175,8 @@ ncards = sum(len(m['cards']) for m in data)
 print('tópicos', total, '· questões', nq, '· cartões', ncards)
 for m in data:
     print(f"  {m['id']:15} {len(m['topics']):3} tópicos {sum(len(t['text'].split()) for t in m['topics']):6} palavras {len(m['quiz']):3} questões {len(m['cards']):3} cartões")
+if AVISOS and ('--avisos' in sys.argv):
+    print('AVISOS:'); [print(' -', a) for a in AVISOS]
 if ERROS:
     print('PROBLEMAS:'); [print(' -', e) for e in ERROS]; sys.exit(1)
 if CHECK:
