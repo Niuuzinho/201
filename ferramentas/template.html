@@ -977,7 +977,7 @@ function renderConfig() {
 function renderGuia(id) {
   const x = XBY[id];
   $('#main').innerHTML = `<section class="mhead"><span class="tabchip" style="--tab:var(--accent);color:var(--accent-ink)">Guia</span><h1>${esc(x.title)}</h1>
-    <p>A redação é a 2ª fase: vale 60 pontos (de 150) e é eliminatória e classificatória (Tabela 10.1 do edital). Veja o item 13 do edital.</p></section>
+    <p>A redação é a 2ª fase: vale 60 pontos (de 150) e é eliminatória e classificatória. Dissertativo-argumentativa, de 20 a 30 linhas (Edital nº 007/2026, item 13).</p></section>
     <article class="sheet"><div class="read">${x.html}</div><div class="sheetfoot"><button class="btn ghost" type="button" id="gHome">Voltar ao início</button></div></article>`;
   $('#gHome').onclick = () => go('inicio');
 }

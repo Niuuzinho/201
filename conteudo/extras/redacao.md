@@ -1,32 +1,35 @@
-> **Em 30 segundos:** Confira no edital o **gênero**, o **número de linhas**, os **critérios** e o que **zera** a prova. Reserve de 60 a 80 minutos para a redação. Planeje 10 minutos antes de escrever. Faça quatro parágrafos: introdução com tese, dois de desenvolvimento e conclusão. Defenda uma ideia só, com argumentos claros. Use linguagem formal e letra legível. Deixe 10 minutos finais para revisar.
+> **Em 30 segundos:** a redação vale **60 pontos** (40% da nota) e **elimina**. Escreva um texto **dissertativo-argumentativo** de **20 a 30 linhas**, na **Folha da Versão Definitiva**, com caneta **azul ou preta** e **sem nenhuma identificação**. São 4 critérios de 15 pontos: tema e argumentação, norma padrão, coerência e coesão, tipologia e vocabulário. **Nota zero e eliminação** se fugir do tema, não fizer dissertação-argumentação, desestruturar o texto, usar lápis ou outra cor de tinta, deixar a folha em branco, escrever com letra ilegível ou se identificar. Planeje 10 minutos, escreva em 4 parágrafos e revise.
 
-Este guia serve para a redação dissertativo-argumentativa em prosa, o gênero mais comum em concursos de nível médio. No edital (Tabela 10.1), a redação é a **2ª fase**: vale **60 pontos**, de um total de 150 (a objetiva vale 90), e é **eliminatória e classificatória**. Ou seja, ela pesa 40% da nota e pode eliminar. O gênero, o número de linhas e os critérios de correção estão no **item 13 do edital**: leia-o antes de tudo e adapte o que está aqui.
+Este guia segue o **Edital nº 007/2026 da UFBA, item 13** (Tabela 13.2 e itens 13.5 e 13.8). A redação é a **2ª fase**: vale **60 pontos**, de um total de 150 (a objetiva vale 90), e é **eliminatória e classificatória** (Tabela 10.1). Ela pesa 40% da nota e pode eliminar.
 
-#### 1. Antes de começar: o que conferir no edital
+#### 1. O que o edital da UFBA diz sobre a redação
 
-Procure no edital (ou no caderno de prova) estes pontos:
+- **Gênero (tipologia):** texto **dissertativo-argumentativo**. Escrever em outro gênero zera a prova.
+- **Tamanho:** no mínimo **20** e no máximo **30 linhas**, na **Versão Definitiva da Redação**. O que for escrito **fora do local apropriado** ou **passar de 30 linhas** é **desconsiderado** na correção.
+- **Quanto vale cada critério (Tabela 13.2):**
 
-- **Gênero:** dissertação-argumentativa, texto expositivo, carta, ofício? Escrever em outro gênero costuma zerar ou reduzir muito a nota.
-- **Número de linhas:** mínimo e máximo. Texto abaixo do mínimo costuma ser anulado ou penalizado.
-- **Critérios de correção:** a banca costuma avaliar tema e gênero, estrutura, coesão, argumentação e domínio da norma culta. Confira a pontuação de cada um.
-- **Tempo:** a redação divide as horas da prova com a objetiva?
-- **Folha de rascunho:** o rascunho é corrigido? Em geral não, mas confira.
-- **Caneta e letra:** cor da tinta permitida e se a letra de imprensa é aceita.
+| Critério | Pontos |
+| --- | --- |
+| 1. Atendimento ao tema; informatividade e argumentação articuladas à temática | 15 |
+| 2. Atendimento à norma padrão da Língua Portuguesa | 15 |
+| 3. Coerência (progressão, articulação, não contradição) e coesão referencial e sequencial, dentro e entre parágrafos | 15 |
+| 4. Tipologia textual: estrutura e organização do texto dissertativo-argumentativo, expressividade e adequação vocabular | 15 |
+| Total | 60 |
 
-O que costuma **anular** a redação (confira a lista do edital):
+**Nota zero e eliminação do concurso (item 13.8)**, se o candidato:
 
-- fuga ao tema;
-- texto fora do gênero pedido;
-- cópia dos textos de apoio;
-- identificação indevida (nome, assinatura, rubrica ou marca na folha);
-- letra ilegível;
-- texto abaixo do mínimo de linhas.
+- **fugir do tema** proposto;
+- **não desenvolver o tema na tipologia exigida** (dissertativo-argumentativa);
+- apresentar **acentuada desestruturação** na organização do texto ou **atentar contra o pudor**;
+- redigir a **lápis** ou com tinta de cor diferente de **azul ou preta**;
+- **não apresentar a redação na Folha da Versão Definitiva**, entregá-la **em branco** ou escrevê-la com **letra ilegível** ou com **espaçamento excessivo** entre letras, palavras, parágrafos e margens;
+- apresentar **identificação de qualquer natureza** (nome, parcial ou completo, outro nome, número, letra, sinal, desenho ou código).
 
-> **Atenção:** A lista de causas de anulação é do edital, não deste guia. Leia essa parte com calma, uma vez, antes do dia da prova.
+> **Atenção:** o que está acima foi lido do edital, mas leia o item 13 inteiro uma vez antes da prova: ele pode ter regras que não estão neste resumo, como o uso do rascunho e as instruções do caderno.
 
 #### 2. Como administrar o tempo
 
-Se a objetiva e a redação dividem **4 horas**, sugestão de divisão:
+Confira no edital o **tempo total** da prova. Se a objetiva e a redação dividem o mesmo tempo (por exemplo, 4 horas), uma sugestão de divisão:
 
 - Faça a **objetiva primeiro**, com cronômetro, em cerca de 2h30 a 2h40.
 - Reserve de **60 a 80 minutos** para a redação, sem abrir mão deles.
@@ -41,12 +44,12 @@ Se o edital permitir rascunho e a passagem a limpo for longa, escreva direto o q
 
 #### 3. Estrutura da dissertação-argumentativa
 
-Sugestão de quatro parágrafos, em torno de 25 a 30 linhas (o número real é o do edital):
+Sugestão de quatro parágrafos, de modo a terminar **perto das 30 linhas, sem passar** (o mínimo do edital é 20):
 
-- **Introdução (5 a 6 linhas):** contextualização do tema + **tese** (a sua posição, numa frase clara).
-- **Desenvolvimento 1 (7 a 8 linhas):** tópico frasal, argumento, repertório, fechamento.
-- **Desenvolvimento 2 (7 a 8 linhas):** outro argumento, com a mesma estrutura.
-- **Conclusão (5 a 6 linhas):** retomada da tese + proposta de intervenção, se o edital pedir, ou fechamento coerente com o que foi dito.
+- **Introdução (4 a 5 linhas):** contextualização do tema + **tese** (a sua posição, numa frase clara).
+- **Desenvolvimento 1 (7 linhas):** tópico frasal, argumento, repertório, fechamento.
+- **Desenvolvimento 2 (7 linhas):** outro argumento, com a mesma estrutura.
+- **Conclusão (4 a 5 linhas):** retomada da tese + proposta de intervenção, se o edital pedir, ou fechamento coerente com o que foi dito.
 
 Como montar cada parágrafo de desenvolvimento:
 
@@ -57,7 +60,9 @@ Como montar cada parágrafo de desenvolvimento:
 
 > **Exemplo:** Proposta de intervenção completa responde a cinco perguntas: **quem** age, **o que** faz, **como**, **para quê** e **com que meio**. Ex.: "O órgão público (quem) deve divulgar seus gastos (o quê) em linguagem simples no site (como), para que o cidadão fiscalize (para quê)."
 
-Se o edital não pedir proposta, feche retomando a tese e apontando uma consequência ou um caminho.
+O edital não exige proposta de intervenção: o critério é a estrutura dissertativo-argumentativa. Feche retomando a tese e apontando uma consequência ou um caminho; a proposta é uma boa forma de fechar, se couber nas linhas.
+
+> **Atenção:** passou da **30ª linha**, o excesso é **desconsiderado**. Se escrever demais, perde justamente a conclusão. Conte as linhas no rascunho antes de passar a limpo.
 
 #### 4. Como construir tese e argumentos
 
@@ -190,14 +195,18 @@ Escreva o resto. Cada tese abaixo é um ponto de partida; mude a que preferir.
 6. Há conectivos entre os parágrafos e eles estão corretos?
 7. Não há **primeira pessoa**, gíria nem generalização ("sempre", "todos")?
 8. Revisei **vírgulas**, concordância, crase e acentos?
-9. O número de **linhas** está dentro do que o edital pede?
-10. A **letra** está legível e não há nome, assinatura nem marca na folha?
+9. O texto tem de **20 a 30 linhas** e está todo na **Folha da Versão Definitiva**?
+10. A **letra** está legível, a tinta é **azul ou preta** e não há nome, número, sinal, desenho nem marca que **identifique** o candidato?
 
-#### 11. Se o gênero for outro
+#### 11. Como cada critério vira pontos
 
-> **Atenção:** Se o edital pedir carta, ofício ou texto expositivo, adapte assim:
-> 1. **Leia a instrução** e respeite o formato exigido (cabeçalho, vocativo, fecho), pois ele costuma valer pontos.
-> 2. **Ofício, carta e e-mail** seguem a estrutura da Redação Oficial: veja o tópico 11 de Português, que trata de ofício e e-mail.
-> 3. **Texto expositivo:** explique o tema, sem defender opinião; mantenha introdução, desenvolvimento e conclusão.
-> 4. Mantenha **linguagem formal, impessoal e clara**, com parágrafos curtos.
-> 5. Mantenha os cuidados de **tema, coesão, pontuação e letra legível**.
+Cada critério vale até 15 pontos (Tabela 13.2). Um texto que cumpre bem os quatro chega a 60. Mas **fugir do tema** ou **da tipologia** zera tudo (item 13.8).
+
+| Critério (15 pontos cada) | Como garantir |
+| --- | --- |
+| Tema, informatividade e argumentação | Responda ao tema pedido do começo ao fim; traga informação verdadeira (repertório) e argumentos ligados à tese |
+| Norma padrão | Ortografia, acentuação, pontuação, concordância, regência, crase; revise com calma |
+| Coerência e coesão | Uma ideia por parágrafo, sem repetir nem se contradizer; conectivos certos entre as frases e os parágrafos; pronomes e sinônimos para retomar |
+| Tipologia textual | Introdução com tese, desenvolvimento com argumentos, conclusão; linguagem formal, precisa e sem gírias |
+
+> **Macete:** antes de entregar, passe os olhos pelos quatro critérios, um de cada vez. Se algum estiver fraco, é nele que sobra pontuação para recuperar na revisão.
