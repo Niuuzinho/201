@@ -592,7 +592,7 @@ function renderHome() {
       <h3>Depois</h3><ul class="plan">
         ${L('administracao', 0, 'Administração: teorias, PDCA e projetos')}${L('gestao-pessoas', 2, 'Gestão de Pessoas: motivação e liderança')}${L('materiais', 1, 'Recursos Materiais: estoques e contas')}${L('atendimento', 0, 'Atendimento: atributos')}${L('portugues', 6, 'Português: concordância, regência e crase')}${L('informatica', 3, 'Informática: Excel e atalhos')}${L('adm-publica', 8, 'LGPD, LAI e Lei 9.784')}
       </ul>
-      <h3>Treino e véspera</h3><ul class="plan"><li><button type="button" class="linkbtn" data-plan="simulado|">Simulado completo de 60 questões</button></li>${XBY.redacao ? '<li><button type="button" class="linkbtn" data-plan="guia|redacao">Guia de redação</button></li>' : ''}<li>Na véspera: só Resumão e cartões. Durma bem, confira local, horário, documento e caneta.</li></ul></div>` : '';
+      <h3>Treino e véspera</h3><ul class="plan"><li><button type="button" class="linkbtn" data-plan="simulado|">Simulado completo de 60 questões</button></li>${XBY.redacao ? '<li><button type="button" class="linkbtn" data-plan="guia|redacao">Redação (vale 60 pontos): leia o guia e escreva uma de treino, em 40 a 50 minutos</button></li>' : ''}<li>Na véspera: só Resumão e cartões. Durma bem, confira local, horário, documento e caneta.</li></ul></div>` : '';
   // pontos fracos: tópicos com pelo menos 2 questões respondidas e menos de 70% de acerto
   const fr = [];
   DATA.forEach(m => m.topics.forEach((t, i) => {
@@ -634,11 +634,11 @@ function renderHome() {
     <div class="sectionhead"><h2>Conhecimentos específicos</h2><span class="eyebrow">6 matérias</span></div>
     <div class="folders">${DATA.filter(m => m.bloco === 'Específico').map(folder).join('')}</div>
     ${review}
-    <div class="sectionhead"><h2>Como é a prova</h2><span class="eyebrow">confira no edital</span></div>
+    <div class="sectionhead"><h2>Como é a prova</h2><span class="eyebrow">Tabela 10.1 do edital</span></div>
     <div class="card"><table class="weights"><thead><tr><th>Parte</th><th>Questões</th><th>Pontos</th></tr></thead><tbody>
       <tr><td>Língua Portuguesa</td><td>12</td><td>12</td></tr><tr><td>Administração Pública</td><td>12</td><td>12</td></tr><tr><td>Informática</td><td>6</td><td>6</td></tr>
-      <tr><td><b>Conhecimentos Específicos</b></td><td><b>30</b></td><td><b>60</b></td></tr><tr><td>Total</td><td>60</td><td>90</td></tr></tbody></table>
-      <p>Os Conhecimentos Específicos valem <b>dois terços</b> da nota: Direito Administrativo, Administração, Gestão de Pessoas, Recursos Materiais, Arquivologia e Atendimento. Há também redação. Esses números vêm de fontes secundárias: confira no edital.</p></div>
+      <tr><td><b>Conhecimentos Específicos</b></td><td><b>30</b></td><td><b>60</b></td></tr><tr><td>1ª fase: prova objetiva</td><td>60</td><td>90</td></tr><tr><td><b>2ª fase: redação</b></td><td><b>1</b></td><td><b>60</b></td></tr><tr><td>Total</td><td></td><td>150</td></tr></tbody></table>
+      <p>As duas fases são <b>eliminatórias e classificatórias</b>. Na objetiva, os Conhecimentos Específicos valem dois terços (Direito Administrativo, Administração, Gestão de Pessoas, Recursos Materiais, Arquivologia e Atendimento). A <b>redação vale 60 pontos</b>, 40% do total: não deixe para depois. Confira no item 13 do edital o gênero, as linhas e os critérios.</p></div>
     <div class="sectionhead"><h2>Antes de começar</h2></div>
     <div class="notes">
       <div class="note"><h3>O que mudou na retificação</h3>
@@ -852,7 +852,7 @@ function renderSimulado() {
   if (!sim) {
     const tot = DATA.reduce((s, m) => s + m.quiz.length, 0);
     $('#main').innerHTML = `<section class="mhead"><span class="tabchip" style="--tab:var(--accent);color:var(--accent-ink)">Simulado</span><h1>Simulados</h1><p>Treine como na prova. O banco tem ${tot} questões.</p></section>
-      <div class="card"><h2>Prova completa · 60 questões</h2><p>Mesma proporção da prova: 12 de Português, 12 de Administração Pública, 6 de Informática e 30 de Conhecimentos Específicos (valem 2 pontos cada, total de 90 pontos). Sem gabarito até você finalizar. O cronômetro mostra o seu tempo (a prova tem 4 horas, contando a redação).</p>
+      <div class="card"><h2>Prova completa · 60 questões</h2><p>Mesma proporção da prova: 12 de Português, 12 de Administração Pública, 6 de Informática e 30 de Conhecimentos Específicos (valem 2 pontos cada, total de 90 pontos). Sem gabarito até você finalizar. O cronômetro mostra o seu tempo; confira no edital o tempo total da prova (objetiva e redação).</p>
         <div class="btnrow"><button class="btn primary" type="button" id="simProva">Começar a prova completa</button></div></div>
       <div class="card"><h2>Rápido · 20 questões</h2><p>Sorteadas de todas as matérias, com gabarito na hora, depois de cada resposta.</p>
         <div class="btnrow"><button class="btn ghost" type="button" id="simRapido">Começar o simulado rápido</button></div></div>`;
@@ -977,7 +977,7 @@ function renderConfig() {
 function renderGuia(id) {
   const x = XBY[id];
   $('#main').innerHTML = `<section class="mhead"><span class="tabchip" style="--tab:var(--accent);color:var(--accent-ink)">Guia</span><h1>${esc(x.title)}</h1>
-    <p>Não é item do edital de Conhecimentos, mas a prova tem redação (confira no edital).</p></section>
+    <p>A redação é a 2ª fase: vale 60 pontos (de 150) e é eliminatória e classificatória (Tabela 10.1 do edital). Veja o item 13 do edital.</p></section>
     <article class="sheet"><div class="read">${x.html}</div><div class="sheetfoot"><button class="btn ghost" type="button" id="gHome">Voltar ao início</button></div></article>`;
   $('#gHome').onclick = () => go('inicio');
 }

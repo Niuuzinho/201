@@ -1,6 +1,5 @@
-Versão 1.1.1
-- Segunda rodada de revisão do conteúdo: correções em Lei 8.112, CF/88, Lei 9.784, LAI, LGPD, Lei 14.133, Direito Administrativo, Português, Recursos Materiais e Arquivologia.
-- Questões ajustadas para ficarem ainda mais claras e coerentes com o texto; menos grifo, para destacar só o que importa.
-- Novo plano de estudo até a prova, na tela inicial.
+Versão 1.1.2
+- Formato da prova conferido com a Tabela 10.1 do edital: objetiva de 90 pontos e redação de 60 pontos (total 150), ambas eliminatórias e classificatórias.
+- A tela inicial e o guia de redação destacam que a redação pesa 40% da nota.
 
 Baixe o arquivo .apk abaixo no celular e toque nele para instalar ou atualizar.

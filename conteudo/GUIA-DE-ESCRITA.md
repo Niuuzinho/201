@@ -6,7 +6,7 @@ Leia este guia inteiro antes de editar qualquer arquivo de `conteudo/`.
 
 Uma pessoa estudando sozinha, no celular, para o concurso da UFBA 2026, cargo **Assistente em Administração (Cargo 201, nível médio)**. **A prova é no domingo, 20/12/2026.** Ela tem pouco tempo e precisa **entender e lembrar**, não só ler. O texto precisa ser claro, correto e pensado para cair em prova.
 
-Fatos da prova (fontes secundárias, ainda a confirmar no edital): banca **Instituto Avalia**; 60 questões objetivas (12 Língua Portuguesa, 12 Administração Pública, 6 Informática, 30 Conhecimentos Específicos valendo 2 pontos cada) e redação. **Os Conhecimentos Específicos valem 2/3 da nota.** Estilo provável: enunciados diretos de nível médio, cobrando o conceito, a regra e a "pegadinha" (troca de prazo, de órgão, de nome de teoria, exceção à regra).
+Fatos da prova (Tabela 10.1 do edital, confirmada): 1ª fase objetiva de 60 questões (12 Língua Portuguesa, 12 Administração Pública, 6 Informática, 30 Conhecimentos Específicos valendo 2 pontos cada = 90 pontos) e 2ª fase de redação (60 pontos), ambas eliminatórias e classificatórias; total 150. A banca provável é o Instituto Avalia (não confirmado). **Os Conhecimentos Específicos valem 2/3 da nota.** Estilo provável: enunciados diretos de nível médio, cobrando o conceito, a regra e a "pegadinha" (troca de prazo, de órgão, de nome de teoria, exceção à regra).
 
 ## Regras do formato (o gerador quebra se isto for desrespeitado)
 

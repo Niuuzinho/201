@@ -1,6 +1,6 @@
 > **Em 30 segundos:** Confira no edital o **gênero**, o **número de linhas**, os **critérios** e o que **zera** a prova. Reserve de 60 a 80 minutos para a redação. Planeje 10 minutos antes de escrever. Faça quatro parágrafos: introdução com tese, dois de desenvolvimento e conclusão. Defenda uma ideia só, com argumentos claros. Use linguagem formal e letra legível. Deixe 10 minutos finais para revisar.
 
-Este guia serve para a redação dissertativo-argumentativa em prosa, o gênero mais comum em concursos de nível médio. Fontes secundárias indicam que a prova da UFBA terá redação, mas o gênero e os critérios **não estão confirmados**. Leia o edital antes de tudo e adapte o que está aqui.
+Este guia serve para a redação dissertativo-argumentativa em prosa, o gênero mais comum em concursos de nível médio. No edital (Tabela 10.1), a redação é a **2ª fase**: vale **60 pontos**, de um total de 150 (a objetiva vale 90), e é **eliminatória e classificatória**. Ou seja, ela pesa 40% da nota e pode eliminar. O gênero, o número de linhas e os critérios de correção estão no **item 13 do edital**: leia-o antes de tudo e adapte o que está aqui.
 
 #### 1. Antes de começar: o que conferir no edital
 
