@@ -362,6 +362,7 @@ textarea.box { width: 100%; min-height: 90px; font-family: var(--f-mono); font-s
 .simq { display: flex; flex-direction: column; gap: 8px; }
 .bytab { display: flex; flex-wrap: wrap; gap: 10px 16px; }
 .bytab div { display: flex; gap: 8px; align-items: center; }
+.plan { margin: 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; }
 .weights { width: 100%; border-collapse: collapse; font-size: 14px; }
 .weights th, .weights td { padding: 8px 10px; text-align: left; border-bottom: 1px solid var(--line); }
 .weights td:last-child, .weights th:last-child { text-align: right; font-variant-numeric: tabular-nums; }
@@ -420,6 +421,7 @@ textarea.box { width: 100%; min-height: 90px; font-family: var(--f-mono); font-s
     <div class="navgroup">
       <button class="navitem homebtn" id="navHome" type="button"><span class="dot" style="--tab: var(--ink)"></span><span class="nm">Visão geral</span><span class="ct" id="navHomeCt"></span></button>
       <button class="navitem" id="navSim" type="button"><span class="dot" style="--tab: var(--accent)"></span><span class="nm">Simulado misto</span><span class="ct">prova e rápido</span></button>
+      <button class="navitem" id="navRed" type="button" hidden><span class="dot" style="--tab: var(--accent)"></span><span class="nm">Guia de redação</span><span class="ct"></span></button>
       <button class="navitem" id="navCfg" type="button"><span class="dot" style="--tab: var(--muted)"></span><span class="nm">Configurações</span><span class="ct"><i class="dot-badge inline" id="cfgDot2" hidden></i><span id="appVer"></span></span></button>
     </div>
     <div class="navgroup" id="navComum"><h3>Conhecimentos comuns</h3></div>
@@ -438,6 +440,8 @@ textarea.box { width: 100%; min-height: 90px; font-family: var(--f-mono); font-s
 
 <script>
 const DATA = /*__DATA__*/null;
+const EXTRAS = /*__EXTRAS__*/[];   // guias fora do edital (ex.: redação)
+const XBY = Object.fromEntries(EXTRAS.map(x => [x.id, x]));
 const BY = Object.fromEntries(DATA.map(m => [m.id, m]));
 const TOTAL = DATA.reduce((s, m) => s + m.topics.length, 0);
 // cada questão e cada cartão ganha um id estável (vem do texto), assim o progresso não se perde se a ordem mudar
@@ -544,6 +548,7 @@ function renderNav(current) {
   }
   [['#tbHome', 'inicio'], ['#tbSim', 'simulado'], ['#tbCfg', 'config']].forEach(([id, v]) => { const e = $(id); if (current === v) e.setAttribute('aria-current', 'page'); else e.removeAttribute('aria-current'); });
   if (BY[current]) $('#tbMenu').setAttribute('aria-current', 'page'); else $('#tbMenu').removeAttribute('aria-current');
+  [['#navRed', 'guia']].forEach(([id, v]) => { const e = $(id); if (current === v) e.setAttribute('aria-current', 'page'); else e.removeAttribute('aria-current'); });
   [['#navHome', 'inicio'], ['#navSim', 'simulado'], ['#navCfg', 'config']].forEach(([id, v]) => { const e = $(id); if (current === v) e.setAttribute('aria-current', 'page'); else e.removeAttribute('aria-current'); });
   $('#navHomeCt').textContent = `${allDone()}/${TOTAL}`;
 }
@@ -577,6 +582,17 @@ function renderHome() {
       <div class="meta"><span>${t} tópicos · ${m.quiz.length} questões</span><span>${d}/${t}</span></div>
       <div class="bar"><i style="width:${Math.round(d / t * 100)}%"></i></div></button>`;
   };
+  // plano de estudo para os últimos dias: pontos primeiro onde valem mais
+  const L = (m, t, txt) => `<li><button type="button" class="linkbtn" data-plan="${m}|${t}">${txt}</button></li>`;
+  const plano = de !== null && de <= 7 ? `<div class="sectionhead"><h2>Plano até a prova</h2><span class="eyebrow">${de === 0 ? 'é hoje' : de === 1 ? 'falta 1 dia' : 'faltam ' + de + ' dias'}</span></div>
+    <div class="card"><p>Os Conhecimentos Específicos valem dois terços da nota. Siga esta ordem e use o Resumão e os cartões para fixar.</p>
+      <h3>Primeiro: o que mais vale</h3><ul class="plan">
+        ${L('direito-adm', 6, 'Licitações (Lei 14.133)')}${L('adm-publica', 3, 'Lei 8.112 (servidores)')}${L('adm-publica', 0, 'CF/88, arts. 37 a 43')}${L('arquivologia', 3, 'Arquivologia: as três idades')}${L('direito-adm', 3, 'Poderes administrativos e atos')}
+      </ul>
+      <h3>Depois</h3><ul class="plan">
+        ${L('administracao', 0, 'Administração: teorias, PDCA e projetos')}${L('gestao-pessoas', 2, 'Gestão de Pessoas: motivação e liderança')}${L('materiais', 1, 'Recursos Materiais: estoques e contas')}${L('atendimento', 0, 'Atendimento: atributos')}${L('portugues', 6, 'Português: concordância, regência e crase')}${L('informatica', 3, 'Informática: Excel e atalhos')}${L('adm-publica', 8, 'LGPD, LAI e Lei 9.784')}
+      </ul>
+      <h3>Treino e véspera</h3><ul class="plan"><li><button type="button" class="linkbtn" data-plan="simulado|">Simulado completo de 60 questões</button></li>${XBY.redacao ? '<li><button type="button" class="linkbtn" data-plan="guia|redacao">Guia de redação</button></li>' : ''}<li>Na véspera: só Resumão e cartões. Durma bem, confira local, horário, documento e caneta.</li></ul></div>` : '';
   // pontos fracos: tópicos com pelo menos 2 questões respondidas e menos de 70% de acerto
   const fr = [];
   DATA.forEach(m => m.topics.forEach((t, i) => {
@@ -610,8 +626,9 @@ function renderHome() {
     ${!isNative && CFG.repo ? `<div class="cta apk"><div><b>App para Android</b><span>Instale no celular para estudar sem abrir o navegador e receber atualizações. Se o aparelho pedir, permita instalar apps desta fonte.</span></div>${apkButton()}</div>` : ''}
     <div class="cta"><div><b>Simulados</b><span>Prova completa de 60 questões, no formato da prova, ou rápido de 20.</span></div><button class="btn" type="button" id="simBtn">Escolher</button></div>
     ${fracos}
+    ${plano}
     <div class="sectionhead"><h2>Revisão de véspera</h2><span class="eyebrow">o essencial, rápido</span></div>
-    <div class="vespera">${DATA.map(m => `<button type="button" data-resumo="${m.id}" style="--tab:${tabVar(m.id)}"><i></i>${esc(m.nome)}</button>`).join('')}</div>
+    <div class="vespera">${DATA.map(m => `<button type="button" data-resumo="${m.id}" style="--tab:${tabVar(m.id)}"><i></i>${esc(m.nome)}</button>`).join('')}${XBY.redacao ? '<button type="button" data-plan="guia|redacao" style="--tab:var(--accent)"><i></i>Guia de redação</button>' : ''}</div>
     <div class="sectionhead"><h2>Conhecimentos comuns</h2><span class="eyebrow">3 matérias</span></div>
     <div class="folders">${DATA.filter(m => m.bloco === 'Comum').map(folder).join('')}</div>
     <div class="sectionhead"><h2>Conhecimentos específicos</h2><span class="eyebrow">6 matérias</span></div>
@@ -634,6 +651,7 @@ function renderHome() {
     </div>`;
   document.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go));
   document.querySelectorAll('[data-resumo]').forEach(b => b.onclick = () => go(b.dataset.resumo, 'resumo'));
+  document.querySelectorAll('[data-plan]').forEach(b => b.onclick = () => { const [m, t] = b.dataset.plan.split('|'); go(m, t === '' ? undefined : (isNaN(+t) ? t : +t)); });
   document.querySelectorAll('.hit').forEach(h => h.onclick = () => go(h.dataset.m, +h.dataset.i));
   const cb = $('#contBtn'); if (cb) cb.onclick = () => go(lastSeen.m, lastSeen.t);
   $('#simBtn').onclick = () => go('simulado');
@@ -955,6 +973,15 @@ function renderConfig() {
   renderUpd();
 }
 
+/* ---------- Guias extras ---------- */
+function renderGuia(id) {
+  const x = XBY[id];
+  $('#main').innerHTML = `<section class="mhead"><span class="tabchip" style="--tab:var(--accent);color:var(--accent-ink)">Guia</span><h1>${esc(x.title)}</h1>
+    <p>Não é item do edital de Conhecimentos, mas a prova tem redação (confira no edital).</p></section>
+    <article class="sheet"><div class="read">${x.html}</div><div class="sheetfoot"><button class="btn ghost" type="button" id="gHome">Voltar ao início</button></div></article>`;
+  $('#gHome').onclick = () => go('inicio');
+}
+
 /* ---------- Busca ---------- */
 const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const INDEX = [];
@@ -983,7 +1010,7 @@ let menuOpen = false;
 let navStack = [];   // telas anteriores (usada pelo botão voltar do Android)
 let aux = false;      // true enquanto uma tela de login está aberta
 const sameRoute = (a, b) => a.v === b.v && String(a.t ?? '') === String(b.t ?? '');
-const hashFor = v => '#' + (BY[v] || v === 'config' || v === 'simulado' ? v : 'inicio');
+const hashFor = v => '#' + (BY[v] || v === 'config' || v === 'simulado' || v === 'guia' ? v : 'inicio');
 // Cada tela nova entra no histórico, então o botão voltar do celular volta de verdade.
 // Trocar de tópico dentro da mesma matéria não cria tela nova.
 function go(v, t) {
@@ -1000,6 +1027,7 @@ function render() {
   if (BY[route.v]) { renderNav(route.v); renderMateria(route.v, route.t); }
   else if (route.v === 'config') { renderNav('config'); renderConfig(); }
   else if (route.v === 'simulado') { renderNav('simulado'); renderSimulado(); }
+  else if (route.v === 'guia' && XBY[route.t]) { renderNav('guia'); renderGuia(route.t); }
   else { renderNav('inicio'); renderHome(); }
 }
 $('#brand').onclick = () => go('inicio');
@@ -1405,6 +1433,7 @@ if (isNative) { const A = appPlugin(); if (A && A.addListener) A.addListener('ba
 /* ---------- Botões da barra e do menu ---------- */
 $('#navCfg').onclick = () => go('config');
 $('#navSim').onclick = () => go('simulado');
+$('#navRed').hidden = !XBY.redacao; $('#navRed').onclick = () => go('guia', 'redacao');
 $('#tbHome').onclick = () => go('inicio');
 $('#tbMenu').onclick = () => (menuOpen ? closeMenu() : openMenu());
 $('#tbSim').onclick = () => go('simulado');

@@ -182,9 +182,19 @@ if ERROS:
 if CHECK:
     print('conteúdo ok'); sys.exit(0)
 
+# guias extras (fora do edital), como o de redação: conteudo/extras/<id>.md
+EXTRAS_TITULOS = {'redacao': 'Guia de redação'}
+extras = []
+for f in sorted(glob.glob(os.path.join(RAIZ, 'conteudo', 'extras', '*.md'))):
+    eid = os.path.splitext(os.path.basename(f))[0]
+    corpo = md(open(f, encoding='utf-8').read())
+    achou = re.search(r'<blockquote class="sum">\s*(<p><strong>Em 30 segundos.*?)</blockquote>', corpo, re.S)
+    extras.append({'id': eid, 'title': EXTRAS_TITULOS.get(eid, eid.capitalize()), 'html': corpo, 'sum': achou.group(1).strip() if achou else '', 'text': plain(corpo)})
+
 page = open(TEMPLATE, encoding='utf-8').read()
 payload = json.dumps(data, ensure_ascii=False).replace('</', '<\\/')
 page = page.replace('/*__DATA__*/null', payload)
+page = page.replace('/*__EXTRAS__*/[]', json.dumps(extras, ensure_ascii=False).replace('</', '<\\/'))
 cabeca, corpo = page.split('<div class="app">', 1)
 page = ('<!doctype html>\n<html lang="pt-BR">\n<head>\n<meta charset="utf-8">\n'
         '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'

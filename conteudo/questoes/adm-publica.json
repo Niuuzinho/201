@@ -41,10 +41,10 @@
  {
   "q": "Um motorista de autarquia federal, em serviço e dirigindo veículo oficial, colide com o carro de um particular e causa dano. Pela Constituição, a autarquia responde:",
   "opts": [
-   "somente se a vítima provar dolo ou culpa do motorista, sem direito de regresso",
-   "subjetivamente, pois a responsabilidade objetiva se aplica apenas a concessionárias",
-   "objetivamente pelo dano, com direito de regresso contra o motorista se houver dolo ou culpa",
-   "apenas se o motorista for condenado antes em processo criminal"
+   "somente se a vítima provar dolo ou culpa do motorista, não cabendo regresso contra ele",
+   "subjetivamente, pois a responsabilidade objetiva se aplica apenas a concessionárias e permissionárias",
+   "objetivamente, com direito de regresso contra o motorista se houver dolo ou culpa",
+   "apenas se o motorista for condenado antes em processo criminal com trânsito em julgado"
   ],
   "a": 2,
   "exp": "O art. 37, §6º impõe responsabilidade objetiva: basta conduta, dano e nexo causal. O Estado depois cobra do agente (regresso), mas só nos casos de dolo ou culpa.",
@@ -68,9 +68,9 @@
   "q": "Uma autoridade nomeia o próprio sobrinho para cargo em comissão no órgão que dirige. Segundo a Súmula Vinculante 13 do STF, a nomeação é:",
   "opts": [
    "vedada, pois a súmula alcança parentes até o 3º grau da autoridade nomeante",
-   "permitida, pois a vedação alcança apenas parentes até o 2º grau",
-   "permitida, pois cargo em comissão é de livre nomeação e exoneração",
-   "vedada somente se o cargo for de provimento efetivo"
+   "permitida, pois a vedação alcança apenas parentes até o 2º grau da autoridade nomeante",
+   "permitida, pois cargo em comissão é de livre nomeação e exoneração pela autoridade",
+   "vedada somente se o cargo for de provimento efetivo e não houver concurso"
   ],
   "a": 0,
   "exp": "Sobrinho é parente colateral de 3º grau, e a Súmula Vinculante 13 proíbe nepotismo até esse grau, inclusive em cargo em comissão. O fato de ser de livre nomeação não afasta a proibição.",
@@ -119,10 +119,10 @@
  {
   "q": "A respeito da sociedade de economia mista, é correto afirmar que:",
   "opts": [
-   "é pessoa jurídica de direito privado, constituída como sociedade anônima, com maioria das ações com direito a voto pertencente ao poder público",
-   "é pessoa jurídica de direito público, constituída por lei como autarquia, com capital integralmente estatal",
-   "é pessoa jurídica de direito privado, constituída sob qualquer forma societária, com capital integralmente público",
-   "é pessoa jurídica de direito privado, sem fins lucrativos, instituída por autorização de lei como fundação"
+   "é pessoa jurídica de direito privado, constituída como S.A., com maioria votante do poder público",
+   "é pessoa jurídica de direito público, criada por lei como autarquia, com capital integralmente estatal e regime especial",
+   "é pessoa jurídica de direito privado, constituída sob qualquer forma societária, com capital integralmente público e controle da União",
+   "é pessoa jurídica de direito privado, sem fins lucrativos, instituída por autorização de lei como fundação, com patrimônio afetado a fim público"
   ],
   "a": 0,
   "exp": "A sociedade de economia mista é sempre S.A., com maioria votante do poder público e possibilidade de capital privado. Capital 100% público e qualquer forma societária descrevem a empresa pública.",
@@ -132,10 +132,10 @@
  {
   "q": "A União, por lei, transfere a execução de determinado serviço a uma entidade com personalidade jurídica própria, sem subordinação hierárquica ao ministério. Esse fenômeno é denominado:",
   "opts": [
-   "desconcentração, com hierarquia e poder de avocação",
-   "delegação de competência, revogável a qualquer tempo",
-   "avocação, em caráter excepcional e temporário",
-   "descentralização, com vinculação e controle finalístico"
+   "desconcentração, com hierarquia e poder de avocação pela autoridade superior",
+   "delegação de competência, revogável a qualquer tempo pela autoridade delegante",
+   "avocação, em caráter excepcional e temporário, pela autoridade superior",
+   "descentralização, com vinculação e controle finalístico da entidade"
   ],
   "a": 3,
   "exp": "Descentralizar é transferir a execução a outra pessoa jurídica, entre as quais há vinculação, e não hierarquia. Desconcentrar é distribuir competências dentro da mesma pessoa jurídica.",
@@ -158,10 +158,10 @@
  {
   "q": "Um cidadão convocado pela Justiça Eleitoral para atuar como mesário em uma eleição é classificado como:",
   "opts": [
-   "servidor estatutário temporário, regido pela Lei 8.112",
-   "particular em colaboração com o Estado, também considerado agente público",
-   "empregado público, regido pela CLT",
-   "agente político, por exercer função eleitoral"
+   "servidor estatutário temporário, regido pela Lei 8.112 e contratado por prazo certo",
+   "particular em colaboração, considerado agente público",
+   "empregado público, regido pela CLT e admitido por concurso",
+   "agente político, por exercer função eleitoral de natureza transitória"
   ],
   "a": 1,
   "exp": "Mesário e jurado são particulares em colaboração: exercem função pública sem vínculo funcional com o Estado, mas são agentes públicos em sentido amplo.",
@@ -171,10 +171,10 @@
  {
   "q": "Um empregado público de empresa pública federal, admitido por concurso, é regido:",
   "opts": [
-   "pela CLT e não adquire a estabilidade prevista no art. 41 da Constituição",
+   "pela CLT e não adquire a estabilidade prevista no art. 41 da CF",
    "pela Lei 8.112 e adquire estabilidade após três anos de exercício",
-   "pela Lei 8.745/1993, como contratado temporário",
-   "pelo regime estatutário, mas sem direito a férias"
+   "pela Lei 8.745/1993, como contratado por tempo determinado",
+   "pelo regime estatutário, mas sem direito a férias remuneradas"
   ],
   "a": 0,
   "exp": "Quem ocupa emprego público tem vínculo celetista e não tem a estabilidade do art. 41, que é do servidor de cargo efetivo. A Lei 8.112 vale para quem ocupa cargo.",
@@ -211,9 +211,9 @@
   "q": "Sobre remoção e redistribuição na Lei 8.112/1990, é correto afirmar que:",
   "opts": [
    "a remoção desloca o cargo para outro Poder, e a redistribuição desloca o servidor dentro do mesmo quadro",
-   "a redistribuição desloca o cargo para outro órgão ou entidade do mesmo Poder, e a remoção desloca o servidor no âmbito do mesmo quadro",
-   "ambas deslocam o cargo e exigem apreciação prévia do órgão central do SIPEC",
-   "ambas deslocam o servidor e dependem sempre de pedido do interessado"
+   "a redistribuição desloca o cargo para outro órgão do mesmo Poder, e a remoção desloca o servidor no mesmo quadro",
+   "ambas deslocam o cargo e exigem prévia apreciação do órgão central do SIPEC em todos os casos",
+   "ambas deslocam o servidor e dependem sempre de pedido do interessado, sem interesse da Administração"
   ],
   "a": 1,
   "exp": "Remoção: o servidor se desloca, no mesmo quadro, com ou sem mudança de sede. Redistribuição: o cargo é que vai para outro órgão ou entidade do mesmo Poder, com prévia apreciação do SIPEC.",
@@ -236,10 +236,10 @@
  {
   "q": "As férias do servidor regido pela Lei 8.112/1990 são de 30 dias por ano e podem ser parceladas em até:",
   "opts": [
-   "duas etapas, a critério exclusivo do servidor",
-   "quatro etapas, por determinação da chefia imediata",
-   "três etapas, a critério exclusivo do servidor",
-   "três etapas, se o servidor pedir e houver interesse da Administração"
+   "duas etapas, a critério exclusivo do servidor, independentemente da chefia",
+   "quatro etapas, por determinação da chefia imediata, sem pedido do servidor",
+   "três etapas, a critério exclusivo do servidor, desde que não coincida com a escala",
+   "três etapas, a pedido do servidor e no interesse da Administração"
   ],
   "a": 3,
   "exp": "O parcelamento é em até 3 etapas, a pedido do servidor e se houver interesse da Administração. A pegadinha é dizer que depende só da vontade do servidor.",
@@ -273,7 +273,7 @@
   "dif": 2
  },
  {
-  "q": "Um servidor faltou sem justificativa 20 dias em março, 25 em junho e 15 em setembro do mesmo ano, sempre com retorno ao serviço. Nessa situação, ele cometeu:",
+  "q": "Um servidor faltou sem justificativa 20 dias em março, 25 em junho e 15 em setembro do mesmo ano (período inferior a doze meses), sempre com retorno ao serviço entre as faltas. Nessa situação, ele cometeu:",
   "opts": [
    "inassiduidade habitual, punível com demissão",
    "abandono de cargo, pois faltou mais de 30 dias no ano",
@@ -429,7 +429,7 @@
   "dif": 1
  },
  {
-  "q": "O prazo de prescrição para a ação de improbidade administrativa, segundo a Lei 8.429/1992 reformada, é de:",
+  "q": "Segundo a Lei 8.429/1992 com a redação da Lei 14.230/2021, o prazo geral de prescrição para a aplicação das sanções por ato de improbidade é de:",
   "opts": [
    "8 anos, contados da ocorrência do fato",
    "5 anos, contados da ocorrência do fato",
@@ -470,10 +470,10 @@
  {
   "q": "O acordo de não persecução cível (ANPC) na improbidade administrativa exige, entre outros requisitos:",
   "opts": [
-   "prévia condenação transitada em julgado do agente",
+   "prévia condenação transitada em julgado do agente e confissão do ilícito",
    "integral ressarcimento do dano e reversão da vantagem indevida obtida",
-   "dispensa de homologação judicial do acordo",
-   "dispensa de oitiva do ente lesado"
+   "dispensa de homologação judicial do acordo celebrado pelo Ministério Público",
+   "dispensa de oitiva do ente lesado, mesmo havendo dano ao erário"
   ],
   "a": 1,
   "exp": "O acordo é feito pelo Ministério Público, com ressarcimento integral do dano e reversão da vantagem indevida, oitiva do ente lesado e homologação judicial.",
@@ -496,9 +496,9 @@
  {
   "q": "Na Lei 9.784/1999, o prazo para interpor recurso administrativo, em regra, é de:",
   "opts": [
-   "5 dias, contados da ciência da decisão",
-   "15 dias, contados da divulgação oficial da decisão",
-   "30 dias, contados da ciência da decisão",
+   "5 dias, contados da ciência da decisão pelo interessado",
+   "15 dias, contados da divulgação oficial da decisão recorrida",
+   "30 dias, contados da ciência da decisão pelo interessado",
    "10 dias, contados da ciência ou da divulgação oficial da decisão"
   ],
   "a": 3,
@@ -509,10 +509,10 @@
  {
   "q": "Encerrada a instrução, a Administração tem o dever de decidir no prazo de:",
   "opts": [
-   "até 60 dias, sem possibilidade de prorrogação",
-   "até 15 dias, prorrogável por mais 5 dias",
+   "até 60 dias, sem possibilidade de prorrogação, salvo previsão no edital",
+   "até 15 dias, prorrogável por mais 5 dias, com motivação expressa",
    "até 30 dias, prorrogável por igual período, com motivação expressa",
-   "até 10 dias, prorrogável por igual período"
+   "até 10 dias, prorrogável por igual período, mediante autorização superior"
   ],
   "a": 2,
   "exp": "A decisão sai em até 30 dias após a instrução, podendo haver prorrogação por igual período, desde que expressamente motivada.",
@@ -574,10 +574,10 @@
  {
   "q": "Na Lei de Acesso à Informação, se não for possível a resposta imediata, o órgão tem 20 dias para responder, prorrogáveis por:",
   "opts": [
-   "mais 20 dias, sem necessidade de justificativa",
+   "mais 20 dias, sem necessidade de justificativa ao requerente",
    "mais 10 dias, com justificativa expressa e ciência do requerente",
-   "mais 30 dias, com justificativa expressa",
-   "mais 5 dias, com ciência do requerente"
+   "mais 30 dias, com justificativa expressa e ciência do requerente",
+   "mais 5 dias, com ciência do requerente e autorização da CGU"
   ],
   "a": 1,
   "exp": "O prazo é 20 + 10 dias, e a prorrogação exige justificativa expressa e ciência do requerente. Quem escreve 30 dias esquece que 30 é o total, e não a prorrogação.",
@@ -626,10 +626,10 @@
  {
   "q": "O titular de uma autarquia federal, no âmbito da LAI, pode classificar informação como:",
   "opts": [
-   "ultrassecreta, secreta ou reservada",
-   "secreta ou reservada, mas não como ultrassecreta",
-   "somente reservada",
-   "somente ultrassecreta"
+   "ultrassecreta, secreta ou reservada, conforme o caso concreto",
+   "secreta ou reservada, mas não ultrassecreta",
+   "somente reservada, como qualquer chefe de unidade",
+   "somente ultrassecreta, por ser autoridade máxima da entidade"
   ],
   "a": 1,
   "exp": "Quanto mais alto o grau de sigilo, menos autoridades podem aplicá-lo. Titulares de autarquias classificam em secreta e reservada; ultrassecreta é de autoridades como Presidente, Vice, ministros e comandantes militares.",
@@ -639,10 +639,10 @@
  {
   "q": "Assinale a alternativa INCORRETA sobre a Lei de Acesso à Informação.",
   "opts": [
-   "Entidades privadas sem fins lucrativos que recebem recursos públicos não se submetem à lei, mesmo quanto a esses recursos.",
-   "O recurso contra a negativa de acesso deve ser interposto em 10 dias da ciência.",
+   "Entidades privadas sem fins lucrativos que recebem recursos públicos não se submetem à lei.",
+   "O recurso contra a negativa de acesso deve ser interposto em 10 dias da ciência da decisão.",
    "A busca e o fornecimento da informação são gratuitos, cobrando-se apenas o custo de reprodução.",
-   "Ao fim do prazo de classificação, a informação se torna pública."
+   "Ao fim do prazo de classificação, a informação se torna pública automaticamente."
   ],
   "a": 0,
   "exp": "A LAI alcança as entidades privadas sem fins lucrativos que recebem recursos públicos, no que couber e quanto a esses recursos. As demais frases estão corretas.",
@@ -665,10 +665,10 @@
  {
   "q": "Na LGPD, o encarregado (DPO) é a pessoa indicada para:",
   "opts": [
-   "decidir sobre as finalidades e os meios do tratamento de dados",
-   "realizar o tratamento de dados pessoais em nome do controlador",
+   "decidir sobre as finalidades e os meios do tratamento de dados pessoais",
+   "realizar o tratamento de dados pessoais em nome do controlador, seguindo suas instruções",
    "atuar como canal de comunicação entre o controlador, os titulares e a ANPD",
-   "aplicar sanções administrativas pelo descumprimento da lei"
+   "aplicar aos controladores as sanções administrativas pelo descumprimento da lei"
   ],
   "a": 2,
   "exp": "O encarregado é o canal de comunicação. Quem decide é o controlador, quem executa é o operador e quem sanciona é a ANPD. Os agentes de tratamento são apenas controlador e operador.",
@@ -678,10 +678,10 @@
  {
   "q": "Uma universidade pública utiliza o CPF e o endereço dos servidores para processar a folha de pagamento. A hipótese legal que autoriza esse tratamento é:",
   "opts": [
-   "o consentimento do titular, que é sempre indispensável",
-   "o cumprimento de obrigação legal ou regulatória do controlador",
-   "o legítimo interesse da universidade, em qualquer caso",
-   "a proteção do crédito, prevista para entes públicos"
+   "o consentimento do titular, que é sempre indispensável para qualquer tratamento",
+   "o cumprimento de obrigação legal ou regulatória pelo controlador",
+   "o legítimo interesse da universidade, em qualquer caso e sem avaliação de impacto",
+   "a proteção do crédito, prevista exclusivamente para entes públicos"
   ],
   "a": 1,
   "exp": "O consentimento é só uma das dez bases legais. Para a folha de pagamento, o tratamento decorre de obrigação legal, dispensando o consentimento.",
@@ -704,10 +704,10 @@
  {
   "q": "Quanto às sanções administrativas da LGPD aplicáveis ao poder público, é correto afirmar que:",
   "opts": [
-   "aplica-se a multa simples de até 2% do faturamento do órgão",
-   "não se aplica nenhuma sanção administrativa da ANPD",
-   "aplica-se apenas a multa diária, limitada a R$ 50 milhões",
-   "não se aplicam as multas simples e diária, mas podem ser aplicadas as demais sanções"
+   "aplica-se a multa simples de até 2% do faturamento do órgão, sem limite por infração",
+   "não se aplica nenhuma sanção administrativa da ANPD, apenas as da Lei 8.112",
+   "aplica-se apenas a multa diária, limitada a R$ 50 milhões por infração",
+   "não se aplicam as multas simples e diária, mas cabem as demais sanções, como a advertência"
   ],
   "a": 3,
   "exp": "O art. 52, §3º afasta as multas, mas permite advertência, publicização da infração, bloqueio, eliminação e suspensão, sem prejuízo da Lei 8.112, da improbidade e da LAI.",
@@ -754,7 +754,7 @@
   "dif": 2
  },
  {
-  "q": "Nas contratações de obras e serviços de engenharia, a Lei 14.133/2021 prevê garantia de até 5% do valor inicial do contrato, que pode ser majorada, mediante justificativa, para até:",
+  "q": "Nas contratações de obras, serviços e fornecimentos, a Lei 14.133/2021 prevê garantia de até 5% do valor inicial do contrato, que pode ser majorada, mediante justificativa, para até:",
   "opts": [
    "10%, se justificada pela complexidade técnica e pelos riscos envolvidos",
    "15%, se o contratado for empresa de pequeno porte",
@@ -808,10 +808,10 @@
  {
   "q": "Um cidadão solicita um benefício à UFBA, e o órgão exige certidão que o próprio governo já possui em base de dados oficial. À luz do Governo Digital, a exigência é:",
   "opts": [
-   "regular, pois cada órgão pode definir livremente seus requisitos",
-   "regular, desde que a certidão seja apresentada em cópia autenticada",
-   "indevida somente se o pedido tiver sido feito presencialmente",
-   "indevida, pois o Estado não deve exigir documento que já conste de base de dados oficial"
+   "regular, pois cada órgão pode definir livremente seus requisitos documentais",
+   "regular, desde que a certidão seja apresentada em cópia autenticada em cartório",
+   "indevida somente se o pedido tiver sido feito presencialmente, no balcão",
+   "indevida, pois o Estado não deve exigir documento já constante de base oficial"
   ],
   "a": 3,
   "exp": "Desburocratizar é não pedir de novo o que o Estado já tem. A autenticação de cópia também é dispensada pela Lei 13.726/2018.",
@@ -860,9 +860,9 @@
  {
   "q": "Um imóvel público desocupado, sem destinação pública, é classificado pelo Código Civil como bem:",
   "opts": [
-   "de uso especial, inalienável enquanto afetado",
-   "de uso comum do povo, inalienável por natureza",
-   "dominical, que pode ser adquirido por usucapião",
+   "de uso especial, inalienável enquanto afetado à finalidade pública",
+   "de uso comum do povo, inalienável enquanto mantiver essa destinação",
+   "dominical, que pode ser adquirido por usucapião após cinco anos",
    "dominical, que pode ser alienado nas condições previstas em lei"
   ],
   "a": 3,
@@ -910,15 +910,15 @@
   "dif": 1
  },
  {
-  "q": "Um servidor, ao atender um cidadão, exige reconhecimento de firma em uma declaração, sem haver dúvida sobre a autenticidade do documento. Segundo as regras de simplificação do atendimento aos usuários (Decreto 9.094/2017 e Lei 13.726/2018), a exigência é:",
+  "q": "Um servidor, ao atender um cidadão, exige reconhecimento de firma em uma declaração, sem haver dúvida sobre a autenticidade do documento. Segundo as regras de simplificação do atendimento aos usuários do serviço público (Decreto 9.094/2017), a exigência é:",
   "opts": [
    "devida, pois toda declaração particular exige reconhecimento de firma",
-   "devida, desde que o cidadão seja maior de 18 anos",
-   "indevida somente para pessoas idosas ou com deficiência",
-   "indevida, pois só se pode exigir reconhecimento de firma havendo dúvida de autenticidade"
+   "devida, desde que o cidadão seja maior de 18 anos e capaz",
+   "indevida somente para pessoas idosas ou com deficiência física",
+   "indevida, pois só se pode exigir firma havendo dúvida de autenticidade"
   ],
   "a": 3,
-  "exp": "Nessas regras, o agente confere a cópia com o original e só pode exigir reconhecimento de firma havendo dúvida de autenticidade. A exigência sem dúvida é indevida.",
+  "exp": "Pelo Decreto 9.094/2017, é proibido exigir reconhecimento de firma, salvo dúvida de autenticidade, e o próprio agente autentica a cópia à vista do original. Sem dúvida, a exigência é indevida. A Lei 13.726/2018 também dispensa firma e autenticação.",
   "t": "16",
   "dif": 2
  },
@@ -939,9 +939,9 @@
   "q": "Segundo o Manual de Redação da Presidência da República (3ª edição), aviso, ofício e memorando:",
   "opts": [
    "têm formatos distintos, cada um com diagramação própria",
-   "seguem o mesmo padrão de diagramação (padrão ofício), mudando o emissor e o destinatário",
-   "são usados apenas na comunicação entre unidades do mesmo órgão",
-   "são usados apenas na comunicação com particulares"
+   "seguem o mesmo padrão de diagramação (padrão ofício), com emissor e destinatário distintos",
+   "são usados apenas na comunicação entre unidades do mesmo órgão público",
+   "são usados apenas na comunicação com particulares e outras entidades externas"
   ],
   "a": 1,
   "exp": "No Manual atual, os três usam o padrão ofício. O ofício é, em regra, comunicação externa, e o memorando, entre unidades do mesmo órgão.",
@@ -951,10 +951,10 @@
  {
   "q": "Segundo a Lei 9.192/1995, os reitores das universidades federais são:",
   "opts": [
-   "nomeados pelo Presidente da República, a partir de lista tríplice organizada pelo colegiado máximo da instituição",
-   "eleitos diretamente pela comunidade, cabendo ao Presidente apenas homologar",
-   "nomeados pelo Ministro da Educação, a partir de lista tríplice de professores",
-   "escolhidos pelo colegiado máximo, sem participação do Presidente da República"
+   "nomeados pelo Presidente da República, a partir de lista tríplice organizada pelo colegiado máximo",
+   "eleitos diretamente pela comunidade universitária, cabendo ao Presidente apenas homologar a escolha",
+   "nomeados pelo Ministro da Educação, a partir de lista tríplice de professores titulares",
+   "escolhidos pelo colegiado máximo, sem participação do Presidente da República na nomeação"
   ],
   "a": 0,
   "exp": "A nomeação é do Presidente, com lista tríplice do colegiado máximo; ele pode escolher qualquer dos três. A consulta à comunidade é prática, não regra legal.",

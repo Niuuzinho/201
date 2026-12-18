@@ -1,4 +1,9 @@
-Versão 1.0.11
-- Teste da instalação por dentro do app com o instalador novo.
+Versão 1.1.0
+- Conteúdo de todas as matérias reescrito e ampliado (de cerca de 16 mil para mais de 55 mil palavras), com revisão independente e correção de erros.
+- Cada tópico começa com "Em 30 segundos". Novo Resumão por matéria e cartões de revisão.
+- 422 questões novas, com gabarito revisado, alternativas embaralhadas e filtros por tópico, novas e erradas.
+- Simulado completo de 60 questões, no formato da prova, com cronômetro e nota em pontos.
+- Início com plano de estudo até a prova, pontos fracos e revisão de véspera.
+- Guia de redação.
 
 Baixe o arquivo .apk abaixo no celular e toque nele para instalar ou atualizar.
