@@ -442,6 +442,8 @@ details.sobre summary{cursor:pointer;font-weight:700;min-height:44px;display:fle
 .miniquiz .score{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
 .miniquiz h3{margin:0;font-size:18px}
 .miniquiz .q{background:var(--sheet);border-radius:12px;padding:12px;margin-top:12px}
+.pager{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:16px 0;flex-wrap:wrap}.pager span{color:var(--muted);font-size:14px}
+.linkbtn{min-height:44px;display:inline-flex;align-items:center}
 </style>
 
 </head>
@@ -730,7 +732,7 @@ function renderTreinar() {
     ${fr.length ? `<section class="blk"><h2>Seus pontos fracos</h2><div class="rows">${fr.slice(0, 4).map(x => `<button type="button" class="rowbtn" data-go="${x.m}|${x.i}" style="--tab:${tabVar(x.m)}"><i class="dot"></i><span class="rt">${esc(x.t.title)}<small>${esc(BY[x.m].nome)} · ${x.ok}/${x.n} certas</small></span>${chev}</button>`).join('')}</div></section>` : ''}
     <section class="blk"><h2>Questões por matéria</h2><div class="rows">${DATA.filter(m => m.bloco === 'Específico').concat(DATA.filter(m => m.bloco === 'Comum')).map(mrow).join('')}</div></section>
     <section class="blk"><h2>Revisão rápida</h2><p class="hint">Resumo: só o essencial de cada tópico. Cartões: pergunta de um lado, resposta do outro.</p>
-      <div class="rows">${DATA.map(m => `<div class="rowbtn split" style="--tab:${tabVar(m.id)}"><i class="dot"></i><span class="rt">${esc(m.nome)}</span><button type="button" class="mini" data-go="${m.id}|resumo">Resumo</button>${m.cards.length ? `<button type="button" class="mini" data-go="${m.id}|cards">Cartões</button>` : ''}</div>`).join('')}</div></section>
+      <div class="rows">${DATA.map(m => `<div class="rowbtn split" style="--tab:${tabVar(m.id)}"><i class="dot"></i><span class="rt">${esc(m.nome)}</span><button type="button" class="mini" data-go="${m.id}|resumo" aria-label="Resumo de ${esc(m.nome)}">Resumo</button>${m.cards.length ? `<button type="button" class="mini" data-go="${m.id}|cards" aria-label="Cartões de ${esc(m.nome)}">Cartões</button>` : ''}</div>`).join('')}</div></section>
     ${favs.length ? `<section class="blk"><h2>Marcados para revisar</h2><div class="rows">${favs.slice(0, 8).map(x => `<button type="button" class="rowbtn" data-go="${x.m}|${x.i}" style="--tab:${tabVar(x.m)}"><i class="dot"></i><span class="rt">${esc(x.t.title)}<small>${esc(BY[x.m].nome)}</small></span>${chev}</button>`).join('')}</div></section>` : ''}`;
   bindGo();
 }
@@ -844,7 +846,8 @@ function quizHtml(m) {
   let list = all.filter(q => !v.t || String(q.t) === v.t);
   if (v.mode === 'erradas') list = list.filter(q => v.keep.has(q.id) || (ans(q) !== undefined && ans(q) !== q.a));
   else if (v.mode === 'novas') list = list.filter(q => v.keep.has(q.id) || ans(q) === undefined);
-  const shown = list.slice(0, v.n);
+  const PG = 10, npg = Math.max(1, Math.ceil(list.length / PG)); if ((v.page || 0) >= npg) v.page = npg - 1; const pg = v.page || 0;
+  const shown = list.slice(pg * PG, pg * PG + PG);
   const withT = m.topics.filter(t => all.some(q => String(q.t) === t.num));
   const seg = [['todas', `Todas (${all.length})`], ['novas', `Novas (${novas})`], ['erradas', `Erradas (${erradas})`]]
     .map(([k, l]) => `<button type="button" data-qmode="${k}" aria-pressed="${v.mode === k}">${l}</button>`).join('');
@@ -858,7 +861,7 @@ function quizHtml(m) {
     <div class="score"><h2>Questões</h2><span class="eyebrow">${respondidas.length ? `${acertos} de ${respondidas.length} certas (${Math.round(acertos / respondidas.length * 100)}%)` : `${all.length} questões`}</span></div>
     <div class="qfilter"><div class="seg" role="group">${seg}</div>${sel}</div>
     <div class="qlist">${qs || '<p class="empty">Nenhuma questão neste filtro.</p>'}</div>
-    ${list.length > shown.length ? `<button class="btn ghost" type="button" id="qMore">Mostrar mais ${Math.min(10, list.length - shown.length)} (faltam ${list.length - shown.length})</button>` : ''}
+    ${npg > 1 ? `<div class="pager"><button class="btn ghost" type="button" id="qPrev" ${pg === 0 ? 'disabled' : ''}>← Anteriores</button><span>Perguntas ${pg * PG + 1}–${pg * PG + shown.length} de ${list.length}</span><button class="btn ${pg < npg - 1 ? 'primary' : 'ghost'}" type="button" id="qNext" ${pg >= npg - 1 ? 'disabled' : ''}>Próximas 10 →</button></div>` : ''}
     <div class="sheetfoot"><button class="btn ghost" type="button" id="resetQuiz">Refazer ${v.t || v.mode !== 'todas' ? 'as deste filtro' : 'todas'}</button>
       <div class="nav"><button class="btn primary" type="button" id="backTop">Voltar ao primeiro tópico</button></div></div>
   </article>`;
@@ -869,9 +872,10 @@ function bindQuiz(m) {
     quizState[b.dataset.qid] = +b.dataset.o; v.keep.add(b.dataset.qid); markDay();
     store.set('q2', quizState); redo();
   });
-  document.querySelectorAll('[data-qmode]').forEach(b => b.onclick = () => { v.mode = b.dataset.qmode; v.n = 10; v.keep = new Set(); redo(); });
-  const ts = $('#qTopic'); if (ts) ts.onchange = () => { v.t = ts.value; v.n = 10; v.keep = new Set(); redo(); };
-  const more = $('#qMore'); if (more) more.onclick = () => { v.n += 10; redo(); };
+  document.querySelectorAll('[data-qmode]').forEach(b => b.onclick = () => { v.mode = b.dataset.qmode; v.page = 0; v.keep = new Set(); redo(); });
+  const ts = $('#qTopic'); if (ts) ts.onchange = () => { v.t = ts.value; v.page = 0; v.keep = new Set(); redo(); };
+  const go10 = d => () => { v.page = (v.page || 0) + d; renderMateria(m.id, 'quiz'); window.scrollTo(0, 0); };
+  const qp = $('#qPrev'), qn = $('#qNext'); if (qp) qp.onclick = go10(-1); if (qn) qn.onclick = go10(1);
   document.querySelectorAll('[data-rev]').forEach(b => b.onclick = () => go(m.id, +b.dataset.rev));
   $('#resetQuiz').onclick = () => {
     m.quiz.filter(q => (!v.t || String(q.t) === v.t) && (v.mode === 'todas' || (v.mode === 'erradas' ? quizState[q.id] !== undefined && quizState[q.id] !== q.a : quizState[q.id] === undefined))).forEach(q => delete quizState[q.id]);
@@ -1021,7 +1025,9 @@ function renderSimulado() {
 let confirmReset = false;
 function renderConfig() {
   const on = !!(auth && auth.token);
-  const tiles = THEMES.map(t => `<button type="button" class="themeopt" data-theme-pick="${t.id}" aria-pressed="${prefs.theme === t.id}"><span class="sw" style="background:${t.bg};color:${t.ink}"><i style="background:${t.ink}"></i><i style="background:${t.ink}"></i><b style="background:${t.ac}"></b></span><span class="nm">${t.nome}</span></button>`).join('');
+  const MAIN = ['auto', 'light', 'dark', 'sepia'];
+  const tile = t => `<button type="button" class="themeopt" data-theme-pick="${t.id}" aria-pressed="${prefs.theme === t.id}"><span class="sw" style="background:${t.bg};color:${t.ink}"><i style="background:${t.ink}"></i><i style="background:${t.ink}"></i><b style="background:${t.ac}"></b></span><span class="nm">${t.nome}</span></button>`;
+  const tiles = THEMES.filter(t => MAIN.includes(t.id)).map(tile).join(''), tilesMore = THEMES.filter(t => !MAIN.includes(t.id)).map(tile).join('');
   const swatches = ACCENTS.map(a => `<button type="button" class="swatch" data-accent="${a.id}" aria-label="${a.nome}" title="${a.nome}" aria-pressed="${prefs.accent === a.id}" style="background:${a.l}"></button>`).join('')
     + `<button type="button" class="swatch none" data-accent="" aria-label="Cor do tema" title="Cor do tema" aria-pressed="${!prefs.accent}">Tema</button>`;
   const seg = (name, opts, cur) => `<div class="seg" role="group">${opts.map(([v, l]) => `<button type="button" data-${name}="${v}" aria-pressed="${String(cur) === String(v)}">${l}</button>`).join('')}</div>`;
@@ -1030,8 +1036,9 @@ function renderConfig() {
   $('#main').innerHTML = `<section class="mhead"><span class="eyebrow">Ajustes</span><h1>Configurações</h1></section>
   <div class="cfg">
     <section class="card"><h2>Aparência</h2>
-      <div class="field"><h3>Tema</h3><div class="themegrid">${tiles}</div></div>
-      <div class="field"><h3>Cor de destaque</h3><div class="swatches">${swatches}</div></div>
+      <div class="field"><h3>Tema</h3><div class="themegrid">${tiles}</div>
+        <details class="sobre" ${MAIN.includes(prefs.theme) ? '' : 'open'}><summary>Mais temas</summary><div class="themegrid">${tilesMore}</div></details></div>
+      <details class="sobre field"><summary>Cor de destaque</summary><div class="swatches">${swatches}</div></details>
     </section>
     <section class="card"><h2>Leitura</h2>
       <div class="field"><h3>Tamanho do texto</h3><input type="range" id="fsRange" min="0.9375" max="1.5" step="0.0625" value="${fs}" aria-label="Tamanho do texto"></div>

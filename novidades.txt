@@ -1,5 +1,4 @@
-Revisão mais fácil enquanto você lê:
-- No fim de cada tópico há um teste rápido de 3 perguntas sobre o que você acabou de ler.
-- O teste completo da matéria continua em Questões.
-- Os cartões agora são de múltipla escolha (415 cartões).
-- Mais questões nos tópicos que tinham poucas (445 no total).
+Mais organização:
+- Questões em páginas de 10, com "Próximas 10" e "Perguntas 11–20 de 59".
+- Ajustes mais simples: 4 temas à vista, o resto em "Mais temas".
+- Links e botões menores agora são mais fáceis de tocar.
