@@ -403,7 +403,7 @@
   "dif": 2
  },
  {
-  "q": "Considere as afirmações: I. papel é um suporte; II. rolo é um formato; III. textual é um gênero. Estão corretas:",
+  "q": "Considere as afirmações: I. papel é um suporte; II. textual é um gênero documental; III. ata é uma espécie documental. Estão corretas:",
   "opts": [
    "apenas I e II",
    "apenas II e III",
@@ -411,7 +411,7 @@
    "I, II e III"
   ],
   "a": 3,
-  "exp": "As três estão corretas: papel é suporte, rolo é formato e textual é gênero. A banca mistura os três conceitos para confundir.",
+  "exp": "As três estão corretas: papel é suporte, textual é gênero e ata é espécie. A banca mistura suporte, gênero, espécie e tipo para confundir.",
   "t": "8",
   "dif": 3
  },

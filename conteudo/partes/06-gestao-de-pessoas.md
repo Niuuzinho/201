@@ -34,7 +34,7 @@ A gestão de pessoas não funciona isolada. Ela depende de, e alimenta, outros s
 
 - Planejamento: define quantas pessoas e quais competências serão necessárias (dimensionamento da força de trabalho).
 - Orçamento e finanças: limitam gastos com pessoal e concursos.
-- Tecnologia da informação: sistemas de folha e cadastro (no governo federal, SIAPE e SouGov).
+- Tecnologia da informação: sistemas de folha e cadastro (no governo federal, o SIAPE é o sistema da folha de pagamento e o SouGov é o aplicativo de autoatendimento do servidor).
 - Comunicação e atendimento: pessoas bem informadas e treinadas atendem melhor o público.
 - Materiais e patrimônio, arquivo, logística: todos dependem de pessoas capacitadas para operar.
 
@@ -181,7 +181,7 @@ Divide-se em teorias de conteúdo (o que motiva: necessidades) e de processo (co
 | --- | --- | --- | --- | --- |
 | Hierarquia das necessidades | Conteúdo | Maslow | 5 níveis: fisiológicas, segurança, sociais, estima, autorrealização. Necessidade satisfeita deixa de motivar | Servidor com salário atrasado busca segurança antes de reconhecimento |
 | Dois fatores | Conteúdo | Herzberg | Higiênicos evitam insatisfação; motivacionais geram satisfação | Salário e ambiente (higiênicos); reconhecimento e responsabilidade (motivacionais) |
-| ERG | Conteúdo | Alderfer | Existência, Relacionamento, Crescimento; várias necessidades ao mesmo tempo; há regressão por frustração | Sem chance de crescer, o servidor valoriza mais a convivência |
+| ERG | Conteúdo | Alderfer | Existência, Relacionamento, Crescimento; várias necessidades ao mesmo tempo; há regressão por frustração (Maslow não admite regressão) | Sem chance de crescer, o servidor valoriza mais a convivência |
 | Necessidades adquiridas | Conteúdo | McClelland | Realização, poder e afiliação | Quem busca metas desafiadoras tem alta necessidade de realização |
 | Teoria X e Y | Visão do gestor | McGregor | X: pessoas evitam trabalho, precisam de controle. Y: pessoas buscam responsabilidade | Chefe que vigia tudo (X) × chefe que delega (Y) |
 | Expectativa | Processo | Vroom | Esforço → desempenho → recompensa; pesam expectativa, instrumentalidade e valência | Servidor só se esforça se acredita que será reconhecido e valoriza o prêmio |
@@ -199,6 +199,8 @@ Detalhando os mais cobrados:
 > **Pegadinha:** reforço negativo não é punição. Reforço negativo aumenta o comportamento (retira um incômodo); punição reduz o comportamento.
 
 > **Pegadinha:** "salário é fator motivacional" está errado em Herzberg: é higiênico. Já na pirâmide de Maslow, salário pode atender necessidade fisiológica e de segurança.
+
+> **Atenção:** a **Teoria Z** é de **Ouchi** (gestão participativa, de inspiração japonesa) e não de McGregor, que propôs as Teorias X e Y.
 
 > **Macete:** Maslow = pirâmide; Herzberg = dois fatores; McGregor = X e Y; McClelland = realização, poder, afiliação; Vroom = expectativa; Adams = equidade; Alderfer = ERG; Skinner = reforço.
 

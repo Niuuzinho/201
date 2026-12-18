@@ -238,5 +238,15 @@
   "f": "ETP × termo de referência × projeto básico.",
   "v": "**ETP:** estudo técnico preliminar, vem primeiro. **TR:** compras e serviços. **Projeto básico:** obras e serviços de engenharia.",
   "t": "7"
+ },
+ {
+  "f": "Contratação integrada × semi-integrada.",
+  "v": "**Integrada:** o contratado faz projeto básico e executivo e executa a obra. **Semi-integrada:** a Administração entrega o projeto básico; o contratado faz o executivo e executa.",
+  "t": "7"
+ },
+ {
+  "f": "Reajuste × repactuação × revisão.",
+  "v": "**Reajuste:** índice, intervalo mínimo de 1 ano. **Repactuação:** serviços contínuos com dedicação exclusiva de mão de obra, pela variação de custos. **Revisão:** fato imprevisível, sem prazo mínimo.",
+  "t": "7"
  }
 ]

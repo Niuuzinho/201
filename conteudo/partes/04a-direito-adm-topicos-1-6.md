@@ -212,7 +212,7 @@ Dois pilares, que não estão escritos no art. 37, mas sustentam todo o resto.
 #### Poder de polícia
 
 - Definição (CTN, art. 78): atividade da Administração que, limitando ou disciplinando direito, interesse ou liberdade, regula a prática de ato ou a abstenção de fato, em razão do interesse público.
-- Atributos: discricionariedade (em regra), autoexecutoriedade (executa sem ir ao juiz, quando a lei prevê ou na urgência) e coercibilidade (impõe pela força, se preciso). A cobrança de multa, porém, exige ação judicial (execução fiscal).
+- Atributos: discricionariedade (em regra), autoexecutoriedade (executa sem ir ao juiz, quando a lei prevê ou na urgência) e coercibilidade (impõe pela força, se preciso). **Autoexecutoriedade** é a Administração executar a decisão sozinha, sem ir ao juiz; **coercibilidade** é impor a medida mesmo contra a vontade do particular, usando a força de forma proporcional. A cobrança de multa, porém, exige ação judicial (execução fiscal).
 - Preventivo (licença, fiscalização) ou repressivo (multa, apreensão, interdição). Ciclo de polícia: ordem, consentimento, fiscalização e sanção.
 - Polícia administrativa × judiciária: a administrativa é em geral preventiva e incide sobre bens, direitos e atividades (vigilância sanitária, trânsito). A judiciária é repressiva, incide sobre pessoas e prepara a persecução penal (Polícias Civil e Federal).
 - A taxa de polícia remunera o exercício regular do poder de polícia (art. 145, II, CF). A ação punitiva da Administração federal prescreve em 5 anos (Lei 9.873/1999).

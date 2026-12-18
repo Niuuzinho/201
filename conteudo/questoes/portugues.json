@@ -296,7 +296,7 @@
   "a": 3,
   "exp": "No início da frase, antes do verbo, \"como\" equivale a \"porque\" (causa). Nas demais, ele expressa comparação (como um relógio) e conformidade (como dizia, como pediram).",
   "t": "5",
-  "dif": 2
+  "dif": 3
  },
  {
   "q": "Em \"Precisa-se de funcionários na secretaria\", o sujeito é",
@@ -322,7 +322,7 @@
   "a": 1,
   "exp": "Haver no sentido de existir é impessoal. Nas demais há sujeito: indeterminado (\"Bateram\"), simples (\"muitos candidatos\", com existir) e oculto (\"nós\").",
   "t": "6",
-  "dif": 2
+  "dif": 3
  },
  {
   "q": "Em \"Alugam-se salas comerciais\", a palavra \"se\" é",
@@ -400,7 +400,7 @@
   "a": 3,
   "exp": "Com verbo que pede preposição, o \"se\" indetermina o sujeito e o verbo fica no singular. Com verbo transitivo direto, o verbo concorda com o paciente (\"alugam-se salas\", \"vendem-se impressoras\").",
   "t": "7",
-  "dif": 2
+  "dif": 3
  },
  {
   "q": "Assinale a frase correta quanto à concordância nominal.",
@@ -413,7 +413,7 @@
   "a": 2,
   "exp": "\"Anexo\" é adjetivo e varia; \"meio\" e \"bastante\" como advérbios (= um pouco, muito) ficam invariáveis. Variam apenas quando são adjetivos ou numerais (meia hora; bastantes dúvidas).",
   "t": "7",
-  "dif": 2
+  "dif": 3
  },
  {
   "q": "Assinale a frase em que a concordância verbal está correta.",
@@ -530,7 +530,7 @@
   "a": 1,
   "exp": "O conectivo intercalado vem entre duas vírgulas. As demais têm vírgula indevida: antes de um conectivo sem par, entre verbo e objeto e entre sujeito e verbo.",
   "t": "7",
-  "dif": 2
+  "dif": 3
  },
  {
   "q": "Assinale a frase em que o emprego dos dois-pontos está adequado.",
@@ -543,7 +543,7 @@
   "a": 0,
   "exp": "Dois-pontos anunciam enumeração depois de uma oração completa. Não se usam logo após verbo que exige complemento (são, precisamos de) nem após \"que\".",
   "t": "7",
-  "dif": 2
+  "dif": 3
  },
  {
   "q": "Assinale a frase em que a colocação do pronome está correta.",

@@ -1,0 +1,252 @@
+[
+ {
+  "f": "Quando acentuar proparoxítonas?",
+  "v": "**Sempre**: lâmpada, público, ônibus, pássaro.",
+  "t": "4"
+ },
+ {
+  "f": "Paroxítonas: terminações que levam acento?",
+  "v": "l, n, r, x, ps, ã(s), ão(s), i(s), us, um/uns e ditongo (fácil, hífen, tórax, órgão, lápis, vírus, álbum, história).",
+  "t": "4"
+ },
+ {
+  "f": "Oxítonas: quando levam acento?",
+  "v": "Terminadas em a(s), e(s), o(s), em/ens: sofá, café, avô, também, parabéns.",
+  "t": "4"
+ },
+ {
+  "f": "Ideia, assembleia, heroico, jiboia: acento?",
+  "v": "**Sem acento**: ditongo aberto éi/ói só é acentuado em oxítonas e monossílabos (papéis, herói, céu).",
+  "t": "4"
+ },
+ {
+  "f": "Hífen × hifens: acento?",
+  "v": "hífen leva (termina em n); **hifens** não (termina em ens). Item/itens também não.",
+  "t": "4"
+ },
+ {
+  "f": "Plural de ter e vir; plural de ler, ver, crer",
+  "v": "Têm, vêm (circunflexo); **leem, veem, creem** (sem acento). Singular: tem, vem.",
+  "t": "4"
+ },
+ {
+  "f": "Prefixo termina em vogal + palavra com vogal diferente",
+  "v": "Junta: autoescola, extraescolar, infraestrutura, autoestima.",
+  "t": "4"
+ },
+ {
+  "f": "Prefixo + r ou s",
+  "v": "Junta e **dobra**: antissocial, contrarregra, ultrassom, minissaia.",
+  "t": "4"
+ },
+ {
+  "f": "Mesma vogal no encontro prefixo + palavra",
+  "v": "Hífen: anti-inflamatório, micro-ondas, arqui-inimigo. **Exceção:** co- e re- juntam (coordenar, reeleição).",
+  "t": "4"
+ },
+ {
+  "f": "Prefixos sempre com hífen",
+  "v": "ex-, vice-, sem-, além-, aquém-, recém-: ex-diretor, vice-reitor, sem-terra, recém-nascido.",
+  "t": "4"
+ },
+ {
+  "f": "Pré-, pós-, pró-: hífen?",
+  "v": "Com hífen quando **tônicos** (pré-escolar, pós-graduação, pró-reitor); átonos juntam (preexistir, promover).",
+  "t": "4"
+ },
+ {
+  "f": "Porque × por que × porquê × por quê",
+  "v": "porque = causa/resposta; por que = pergunta no meio ou indireta; porquê = substantivo (o porquê); por quê = pergunta no fim.",
+  "t": "4"
+ },
+ {
+  "f": "Mal × mau",
+  "v": "mal = oposto de bem; mau = oposto de bom. Passou mal; um mau aluno.",
+  "t": "4"
+ },
+ {
+  "f": "Há × a (tempo)",
+  "v": "**Há** = passado (há dois dias); **a** = futuro ou distância (daqui a dois dias).",
+  "t": "4"
+ },
+ {
+  "f": "Ao encontro de × de encontro a",
+  "v": "Ao encontro de = em direção, a favor; **de encontro a** = contra, choque.",
+  "t": "4"
+ },
+ {
+  "f": "Onde × aonde",
+  "v": "onde = lugar em que (estou); aonde = lugar a que, com verbo de movimento (aonde vai?).",
+  "t": "4"
+ },
+ {
+  "f": "Ratificar × retificar",
+  "v": "ratificar = **confirmar**; retificar = **corrigir**.",
+  "t": "8"
+ },
+ {
+  "f": "Infringir × infligir",
+  "v": "infringir = violar (a lei); infligir = aplicar (pena, castigo).",
+  "t": "8"
+ },
+ {
+  "f": "Deferir × diferir",
+  "v": "deferir = conceder, aprovar; diferir = adiar ou ser diferente.",
+  "t": "8"
+ },
+ {
+  "f": "Mandado × mandato",
+  "v": "mandado = ordem judicial; mandato = período de exercício de cargo.",
+  "t": "8"
+ },
+ {
+  "f": "Eminente × iminente",
+  "v": "eminente = ilustre; iminente = prestes a acontecer.",
+  "t": "8"
+ },
+ {
+  "f": "Sessão × seção × cessão",
+  "v": "sessão = reunião; seção = divisão, parte; cessão = ato de ceder.",
+  "t": "8"
+ },
+ {
+  "f": "Concessão × oposição",
+  "v": "Concessão (embora, ainda que, mesmo que, conquanto) pede **subjuntivo**; oposição: mas, porém, contudo, todavia, no entanto.",
+  "t": "5"
+ },
+ {
+  "f": "\"Pois\" antes e depois do verbo",
+  "v": "Antes do verbo: explica (= porque). Depois, entre vírgulas: conclui (= portanto).",
+  "t": "5"
+ },
+ {
+  "f": "Anáfora × catáfora",
+  "v": "Anáfora **retoma** o que foi dito; catáfora **antecipa** o que virá.",
+  "t": "5"
+ },
+ {
+  "f": "Três valores de \"como\"",
+  "v": "Causa (início da frase), comparação (forte como um touro) e conformidade (como dizia o chefe).",
+  "t": "5"
+ },
+ {
+  "f": "Haver (existir) e fazer (tempo): concordância",
+  "v": "Impessoais, sempre singular: Havia problemas; Faz dois anos; Deve haver erros. Existir concorda.",
+  "t": "7"
+ },
+ {
+  "f": "Vendem-se × Precisa-se",
+  "v": "Verbo transitivo direto + se = apassivador, **concorda** (Vendem-se casas). Verbo com preposição + se = indeterminação, **singular** (Precisa-se de funcionários).",
+  "t": "7"
+ },
+ {
+  "f": "Mais de um; um dos que",
+  "v": "\"Mais de um\" + verbo no singular; \"um dos que\" + verbo no plural.",
+  "t": "7"
+ },
+ {
+  "f": "Anexo, obrigado, quite: variam?",
+  "v": "Variam (adjetivos). \"Em anexo\" não varia.",
+  "t": "7"
+ },
+ {
+  "f": "Meio e bastante: quando variam?",
+  "v": "Variam como adjetivo/numeral (meia hora, bastantes dúvidas); **não** variam como advérbio (meio cansada, bastante cansada).",
+  "t": "7"
+ },
+ {
+  "f": "Assistir, aspirar, visar",
+  "v": "Ver, desejar e objetivar pedem **a** (assistir ao filme, aspirar a um cargo, visar ao lucro). Dar assistência, respirar e pôr visto: sem preposição.",
+  "t": "7"
+ },
+ {
+  "f": "Preferir",
+  "v": "Preferir X **a** Y. Nunca \"do que\" nem \"mais\".",
+  "t": "7"
+ },
+ {
+  "f": "Obedecer, responder, referir-se",
+  "v": "Todos com **a**: obedecer às normas, responder ao ofício, referir-se ao processo.",
+  "t": "7"
+ },
+ {
+  "f": "Verbos sem preposição",
+  "v": "Atingir a meta, cumprir a lei, namorar alguém, implicar (acarretar) multa.",
+  "t": "7"
+ },
+ {
+  "f": "Chegar, ir, morar",
+  "v": "Chegar/ir **a** (não em); morar/residir **em**.",
+  "t": "7"
+ },
+ {
+  "f": "Simpatizar, gostar, precisar",
+  "v": "Simpatizar **com**; gostar **de**; precisar **de**.",
+  "t": "7"
+ },
+ {
+  "f": "Teste da crase",
+  "v": "Troque por palavra masculina: se virar \"ao\", há crase. Fui à escola → Fui ao colégio.",
+  "t": "7"
+ },
+ {
+  "f": "Onde NÃO há crase",
+  "v": "Antes de masculino, verbo, pronome pessoal, artigo indefinido (a uma), palavras repetidas (cara a cara) e cidade sem artigo (Vou a Salvador).",
+  "t": "7"
+ },
+ {
+  "f": "Crase obrigatória",
+  "v": "Horas (às 14h), locuções femininas (às vezes, à noite, à medida que, à procura de) e antes de aquele/aquela/aquilo (àquele).",
+  "t": "7"
+ },
+ {
+  "f": "Crase facultativa",
+  "v": "Antes de nome próprio feminino, de possessivo feminino singular e depois de até.",
+  "t": "7"
+ },
+ {
+  "f": "Vírgula: o que nunca separar",
+  "v": "Sujeito do verbo, verbo do complemento e oração substantiva da principal.",
+  "t": "7"
+ },
+ {
+  "f": "Vírgula isolando termo: quantas?",
+  "v": "Em **par** (O diretor, por exemplo, assinou). Uma só no meio é erro.",
+  "t": "7"
+ },
+ {
+  "f": "Próclise: palavras atrativas",
+  "v": "Negação, relativos, interrogativos, indefinidos (tudo, ninguém), conjunção subordinativa e advérbio sem vírgula: Não me disse.",
+  "t": "7"
+ },
+ {
+  "f": "Ênclise e mesóclise",
+  "v": "Ênclise: início de oração e imperativo afirmativo; nunca depois de particípio. Mesóclise: futuro sem atrativo (Dir-te-ei).",
+  "t": "7"
+ },
+ {
+  "f": "Metáfora × comparação × metonímia",
+  "v": "Metáfora: semelhança implícita; comparação: tem \"como\"; metonímia: relação (autor pela obra, continente pelo conteúdo).",
+  "t": "8"
+ },
+ {
+  "f": "Pressuposto × subentendido",
+  "v": "Pressuposto não se nega (parou de fumar → fumava); subentendido é sugestão que o falante pode negar.",
+  "t": "1"
+ },
+ {
+  "f": "Oração restritiva × explicativa",
+  "v": "Sem vírgula restringe (só alguns); com vírgula explica e vale para todos.",
+  "t": "6"
+ },
+ {
+  "f": "Pronomes de tratamento",
+  "v": "Vossa Excelência (altas autoridades), **Vossa Magnificência** (reitor), Vossa Senhoria (demais). Verbo e possessivo na 3ª pessoa. \"Doutor\" não é pronome de tratamento.",
+  "t": "11"
+ },
+ {
+  "f": "Como usar \"cujo\"",
+  "v": "Indica posse, concorda com o termo seguinte e **não** admite artigo depois: o autor cujo livro li.",
+  "t": "6"
+ }
+]

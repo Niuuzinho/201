@@ -261,7 +261,7 @@ Ao avaliar, consideram-se o **valor primário**, o **valor secundário**, a **fr
 | Consulta | Vai direto à pasta | Precisa **consultar um índice** antes |
 | Exemplo clássico | **Alfabético** | **Numérico** |
 
-Para geográfico e por assunto, a classificação direto/indireto **varia conforme o autor**: siga o que o enunciado afirma. **Alfanumérico** combina letras e números. **Mapotecas** guardam mapas e plantas na horizontal.
+No método **numérico simples**, a consulta exige antes um **índice alfabético** (por isso é indireto). Para geográfico e por assunto, a classificação direto/indireto **varia conforme o autor**: siga o que o enunciado afirma. **Alfanumérico** combina letras e números. **Mapotecas** guardam mapas e plantas na horizontal.
 
 > **Pegadinha:** **classificar** é organizar por função; **avaliar** é definir prazo e destino. E o **dígito-terminal** é lido **da direita para a esquerda**.
 

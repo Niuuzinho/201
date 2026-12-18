@@ -255,7 +255,8 @@ Considere A1=4, A2=6, A3=10 e B1=100, B2=200, B3=300.
 | =MAIÚSCULA("ana") | Converte para maiúsculas | ANA |
 | =CONCAT(A1;" ";A2) ou =A1&" "&A2 | Junta textos | 4 6 |
 
-- **PROCV** busca na **primeira coluna** da tabela e só olha **para a direita**. O último argumento **0** (ou FALSO) é correspondência exata. No Microsoft 365, **PROCX** é a versão moderna (busca para qualquer lado).
+- **PROCV** busca na **primeira coluna** da tabela e só olha **para a direita**. O último argumento **0** (ou FALSO) é correspondência exata. No Microsoft 365, **PROCX** é a versão moderna (busca para qualquer lado). Se o PROCV não achar o valor na primeira coluna, devolve **#N/D**.
+- **Operadores no critério:** `">5"` **não** inclui o 5; `">=5"` inclui.
 - **Média com texto:** MÉDIA ignora células de texto e vazias, mas conta o zero.
 
 > **Pegadinha:** =SOMA(A1;A3) soma só A1 e A3 (4+10=14). =SOMA(A1:A3) soma o intervalo todo (20). Dois-pontos = intervalo; ponto e vírgula = separador de itens.
@@ -307,7 +308,7 @@ Considere A1=4, A2=6, A3=10 e B1=100, B2=200, B3=300.
 | **Cc** (com cópia) | Todos veem quem recebeu a cópia |
 | **Cco** (cópia oculta) | Os outros **não** veem quem está em Cco |
 
-- **Responder:** só ao remetente; **Responder a todos:** ao remetente e a todos do Para e do Cc (quem estava em **Cco não** recebe); **Encaminhar:** envia a outras pessoas, **mantendo os anexos**.
+- **Responder:** só ao remetente; **Responder a todos:** ao remetente e a todos do Para e do Cc (quem estava em **Cco não** recebe); **Encaminhar:** envia a outras pessoas, **mantendo os anexos**. Quem usa Responder a todos não envia cópia para si mesmo.
 - **Assunto** resume a mensagem. **Assinatura** é o texto automático no fim. **Anexo** é o arquivo junto à mensagem (os provedores limitam o tamanho; para arquivos grandes, use link da nuvem).
 - **Pastas padrão:** Caixa de Entrada, Enviados, Rascunhos, Itens Excluídos (Lixeira), **Lixo Eletrônico** (spam), Caixa de Saída (mensagens aguardando envio).
 

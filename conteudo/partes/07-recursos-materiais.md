@@ -104,6 +104,8 @@ Lotes pequenos (muitos pedidos): custo de pedir alto. Lotes grandes (pouca compr
 
 > **Exemplo:** consumo anual de 1.200 un e estoque médio de 300 un. Giro = 1.200 ÷ 300 = **4 vezes ao ano**. Cobertura = 12 meses ÷ 4 = **3 meses** (cerca de 90 dias).
 
+> **Exemplo:** estoque de 600 un e consumo médio de 20 un por dia. Cobertura = 600 ÷ 20 = **30 dias**.
+
 #### Avaliação (valoração) do estoque
 
 | Método | Regra | Observação |

@@ -31,7 +31,7 @@
 
 #### Atributos que se confundem
 
-- **Presteza × eficiência:** presteza é **disposição e rapidez** para ajudar; eficiência é **fazer bem, sem desperdício**.
+- **Presteza × eficiência:** presteza é **disposição e rapidez** para ajudar; eficiência é **fazer bem, sem desperdício**. Atender rápido, mas errado, é presteza **sem** eficiência.
 - **Discrição × sigilo:** discrição é **postura de reserva** (não fazer alarde); sigilo é o **dever de não revelar** informação protegida.
 - **Cortesia × simpatia:** cortesia é educação, **devida a todos**; simpatia é afinidade pessoal, que o servidor não pode usar para escolher quem atende melhor.
 - **Empatia × simpatia × pena:** empatia é **entender a situação do outro** (colocar-se no lugar dele) sem perder a objetividade; simpatia é agrado ou afinidade; pena é olhar de cima, com dó.

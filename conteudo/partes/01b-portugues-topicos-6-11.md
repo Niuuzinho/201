@@ -299,7 +299,7 @@ Confira, nesta ordem:
 
 - Voz ativa ↔ passiva: "O diretor assinou o ofício" ↔ "O ofício foi assinado pelo diretor". O sentido se mantém (o foco muda).
 - Oração ↔ expressão nominal: "Quando chegou, avisou" ↔ "Na chegada, avisou".
-- Discurso direto ↔ indireto: muda pessoa, tempo verbal e pronomes ("Ele disse: 'Vou sair'" → "Ele disse que ia sair").
+- Discurso direto ↔ indireto: muda pessoa, tempo verbal e pronomes ("Ele disse: 'Vou sair'" → "Ele disse que ia sair") Os advérbios de tempo também mudam: amanhã → no dia seguinte; hoje → naquele dia; ontem → na véspera.
 - Deslocar termos é possível, mas a vírgula acompanha o termo deslocado. Cuidado: mudar a posição do adjetivo pode mudar o sentido ("homem pobre" ≠ "pobre homem"; "uma grande mulher" ≠ "uma mulher grande").
 - Troca de "mas" por "embora": "Estudou, mas não passou" = "Embora tenha estudado, não passou" (mesma oposição). Já "Estudou, portanto passou" é conclusão; trocar por "embora" muda tudo.
 - Conectivos de mesma ideia: "porque / já que / visto que / uma vez que" (causa); "embora / ainda que / mesmo que" (concessão); "se / caso / desde que" (condição); "a fim de que / para que" (finalidade).

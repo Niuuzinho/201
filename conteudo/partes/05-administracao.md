@@ -125,7 +125,7 @@ No setor público, a **eficiência** é princípio constitucional (CF, art. 37, 
 | Simon | Teoria das decisões | **Racionalidade limitada**, o administrador busca solução satisfatória, não ótima |
 
 - **Taylor** também propôs a separação entre quem **planeja** e quem **executa**, e a supervisão funcional.
-- **Fayol** dividiu as operações da empresa em seis funções: técnica, comercial, financeira, de segurança, contábil e administrativa. Entre os princípios: divisão do trabalho, autoridade e responsabilidade, disciplina, **unidade de comando**, unidade de direção e centralização.
+- **Fayol** dividiu as operações da empresa em seis funções: técnica, comercial, financeira, de segurança, contábil e administrativa. Entre os princípios: divisão do trabalho, autoridade e responsabilidade, disciplina, **unidade de comando**, unidade de direção (um só plano e um só chefe para cada conjunto de atividades com o mesmo objetivo) e centralização.
 - **Weber** descreveu três tipos de dominação (autoridade): **tradicional, carismática e racional-legal**; a burocracia usa a racional-legal. As **disfunções** da burocracia (Merton) incluem excesso de formalismo, apego às regras e resistência a mudanças.
 - **Mayo** mostrou que a produtividade depende também de fatores sociais e emocionais, não só de salário e condições físicas.
 
@@ -214,7 +214,7 @@ Ciclo de melhoria contínua, popularizado por **Deming** (a origem é o ciclo de
 | Diagrama de Pareto | **Priorizar** problemas | 80% dos efeitos vêm de 20% das causas |
 | 5W2H | Montar **plano de ação** | Quem, o quê, quando, onde, por quê, como, quanto custa |
 | Histograma | Ver a **distribuição** de dados | Gráfico de barras de frequências |
-| Gráfico de controle | Monitorar a **variação** de um processo no tempo | Limites superior e inferior de controle |
+| Gráfico de controle | Monitorar a **variação** de um processo no tempo | Limites superior e inferior de controle; separa a variação normal (dentro dos limites) da anormal (fora deles) |
 | Diagrama de dispersão | Verificar **relação** entre duas variáveis | Nuvem de pontos, correlação |
 | Folha de verificação | **Coletar** dados de forma organizada | Check-list de contagem |
 | Brainstorming | Gerar ideias em grupo | Tempestade de ideias |
