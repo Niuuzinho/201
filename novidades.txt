@@ -1,6 +1,5 @@
-Nova tela inicial, bem mais simples:
-- Um botão grande diz por onde começar ("Começar" / "Continuar").
-- Abas de baixo: Início, Estudar, Treinar, Ajustes.
-- Estudar: lista das matérias com seu progresso e busca.
-- Treinar: simulado, questões, resumos e cartões num só lugar.
-- Menos texto e botões maiores.
+Textos mais curtos e botões maiores:
+- Menos texto nas telas de matéria, simulado e ajustes.
+- Botões e abas mais fáceis de tocar.
+- Letras maiores e melhor leitura no tema sépia.
+- "Resumão" agora se chama "Resumo".
