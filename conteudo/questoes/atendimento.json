@@ -2,10 +2,10 @@
  {
   "q": "Ao atender um cidadão, uma servidora troca a expressão \"seu processo está em diligência\" por \"falta um documento no seu pedido\". O atributo do bom atendimento mais evidente nessa conduta é a:",
   "opts": [
-   "discrição",
-   "presteza",
+   "discrição profissional",
+   "presteza no atendimento",
    "comunicabilidade",
-   "apresentação"
+   "apresentação pessoal"
   ],
   "a": 2,
   "exp": "Comunicabilidade é falar de modo claro, sem jargão nem termos técnicos. A pegadinha é confundir com presteza, que trata de rapidez e disposição.",
@@ -28,13 +28,13 @@
  {
   "q": "Um servidor resolve, em um único atendimento, o pedido completo do cidadão, sem retrabalho e sem desperdício de tempo. Esse comportamento exemplifica principalmente a:",
   "opts": [
-   "empatia",
+   "presteza",
    "cortesia",
-   "discrição",
+   "discrição no trato",
    "eficiência"
   ],
   "a": 3,
-  "exp": "Eficiência é fazer certo, com bom uso de tempo e recursos. Presteza, mais tentadora, é a rapidez e a disposição para atender, não o resultado sem desperdício.",
+  "exp": "Eficiência é fazer certo, com bom uso de tempo e recursos, resolvendo tudo de uma vez. Presteza, a mais tentadora, é a disposição e a rapidez para atender, não o resultado sem retrabalho.",
   "t": "1",
   "dif": 2
  },
@@ -56,7 +56,7 @@
   "opts": [
    "a simpatia é obrigatória para todos, e a cortesia depende da afinidade com o usuário.",
    "o servidor pode atender com mais atenção quem lhe agrada, desde que seja educado com os demais.",
-   "a cortesia é devida a todos os usuários, e a afinidade pessoal não pode definir quem recebe melhor atendimento.",
+   "a cortesia é devida a todos, e a afinidade pessoal não define quem recebe melhor atendimento.",
    "cortesia e simpatia são sinônimos, pois ambas indicam afinidade entre servidor e usuário."
   ],
   "a": 2,
@@ -93,10 +93,10 @@
  {
   "q": "Um cidadão chega irritado e levanta a voz porque seu documento não ficou pronto. A conduta mais adequada do servidor é:",
   "opts": [
-   "deixá-lo desabafar sem interromper, reconhecer o incômodo e conferir o andamento para informar a nova previsão.",
-   "pedir que ele se acalme e explicar que o atraso não é responsabilidade do setor.",
-   "responder no mesmo tom para mostrar firmeza e encerrar logo a discussão.",
-   "fazer um \"jeitinho\" e liberar o documento fora da regra para acabar com o conflito."
+   "deixá-lo desabafar, reconhecer o incômodo e conferir o andamento para informar a nova previsão.",
+   "pedir que ele se acalme e explicar que o atraso não é responsabilidade do setor em que trabalha.",
+   "responder no mesmo tom para mostrar firmeza e encerrar logo a discussão diante dos demais presentes.",
+   "fazer um \"jeitinho\" e liberar o documento fora da regra para acabar logo com o conflito na fila."
   ],
   "a": 0,
   "exp": "Ouvir sem interromper, reconhecer o incômodo e resolver ou encaminhar, com retorno, é o roteiro correto. O \"jeitinho\" fere a impessoalidade, e dizer \"calma!\" tende a piorar a situação.",
@@ -121,8 +121,8 @@
   "opts": [
    "substitui o português escrito nos documentos oficiais, pois passou a ser a língua obrigatória do órgão.",
    "substitui o português escrito no atendimento, desde que o servidor domine as duas formas de comunicação.",
-   "dispensa o português escrito nas provas, pois a lei aboliu o seu uso para pessoas surdas.",
-   "não substitui o português escrito, pois a lei a reconhece como meio de comunicação e não como troca da modalidade escrita."
+   "dispensa o português escrito nas provas e nos concursos, pois a lei aboliu o seu uso para pessoas surdas.",
+   "não substitui o português escrito, pois a lei a reconhece como meio de comunicação, e não como troca da escrita."
   ],
   "a": 3,
   "exp": "A lei reconhece a Libras, mas ela não substitui a modalidade escrita da língua portuguesa. O erro típico é ler o reconhecimento como substituição.",
@@ -132,10 +132,10 @@
  {
   "q": "Um cidadão, insatisfeito, passa a ofender o servidor com palavrões durante o atendimento. A conduta correta do servidor é:",
   "opts": [
-   "manter a urbanidade, avisar que o atendimento só continua com respeito e acionar a chefia, se necessário.",
-   "tolerar as ofensas em silêncio, pois a tolerância no atendimento exige aceitar qualquer comportamento.",
-   "responder com a mesma linguagem, pois o respeito deve ser recíproco entre as partes.",
-   "encerrar o atendimento sem explicação e deixar a pessoa sem qualquer encaminhamento."
+   "manter a urbanidade, avisar que o atendimento só continua com respeito e acionar a chefia.",
+   "tolerar as ofensas em silêncio, pois a tolerância no atendimento exige aceitar qualquer comportamento do usuário.",
+   "responder com a mesma linguagem, pois o respeito deve ser recíproco entre as partes durante o atendimento.",
+   "encerrar o atendimento sem explicação e deixar a pessoa sem qualquer encaminhamento, por ter sido ofendido."
   ],
   "a": 0,
   "exp": "Tolerância é paciência, não permissividade: ofensa não precisa ser aceita. O servidor mantém a urbanidade, impõe o respeito como condição e aciona a chefia.",
@@ -145,10 +145,10 @@
  {
   "q": "A principal característica que distingue uma equipe de um simples grupo de pessoas é:",
   "opts": [
-   "o número maior de integrantes, que garante a divisão das tarefas.",
+   "o número maior de integrantes, que garante a divisão das tarefas entre todos os envolvidos.",
    "o objetivo comum, com interdependência e responsabilidade compartilhada entre os membros.",
-   "a autonomia total de cada integrante, que trabalha sem depender dos demais.",
-   "a presença de um chefe que concentra todas as decisões e as tarefas."
+   "a autonomia total de cada integrante, que trabalha sem depender dos demais colegas do setor.",
+   "a presença de um chefe que concentra todas as decisões e todas as tarefas do grupo."
   ],
   "a": 1,
   "exp": "Equipe tem objetivo comum, membros interdependentes e responsabilidade individual e coletiva. O tamanho do grupo não define a equipe.",
@@ -172,9 +172,9 @@
   "q": "Dois colegas discordam sobre quem deve atender a fila naquela manhã. A atitude mais coerente com o trabalho em equipe é:",
   "opts": [
    "conversar com calma, ouvir as razões de cada um, combinar um rodízio e informar a chefia.",
-   "disputar o crédito pelos atendimentos para mostrar quem rende mais à chefia.",
-   "reclamar com outros colegas sobre o comportamento do outro para obter apoio.",
-   "aceitar a decisão do mais antigo sem conversar, para evitar qualquer conflito."
+   "disputar o crédito pelos atendimentos para mostrar à chefia quem rende mais no setor.",
+   "reclamar com outros colegas sobre o comportamento do outro para obter apoio do grupo.",
+   "aceitar a decisão do colega mais antigo sem conversar, para evitar qualquer tipo de conflito."
   ],
   "a": 0,
   "exp": "Conflito se gere com diálogo, escuta dos dois lados e foco no problema, não na pessoa. Fofoca e disputa de crédito enfraquecem a equipe.",
@@ -198,9 +198,9 @@
   "q": "Em uma reunião de equipe, a chefe quer dar feedback eficaz a um servidor que atrasou relatórios. A formulação mais adequada é:",
   "opts": [
    "\"Os dois relatórios desta semana saíram após o prazo; vamos ver como organizar sua agenda.\"",
-   "\"Você é desorganizado e sempre atrasa tudo que lhe pedem nesta seção.\"",
-   "\"Seu trabalho está ruim, e os colegas já reclamam de você pelos corredores.\"",
-   "\"Percebi atrasos, mas prefiro não falar nada para não criar um clima ruim.\""
+   "\"Você é desorganizado e sempre atrasa tudo que lhe pedem, e todos na seção já perceberam isso.\"",
+   "\"Seu trabalho está ruim, e os colegas já reclamam de você pelos corredores do órgão.\"",
+   "\"Percebi atrasos, mas prefiro não falar nada para não criar um clima ruim na equipe.\""
   ],
   "a": 0,
   "exp": "O bom feedback é específico, descritivo, oportuno e voltado à melhoria, falando do comportamento e não rotulando a pessoa. Críticas também devem ser feitas em particular.",
@@ -249,9 +249,9 @@
  {
   "q": "Segundo a Lei 10.048/2000, NÃO se enquadra entre as pessoas com direito a atendimento prioritário aquela que:",
   "opts": [
-   "declara ter pressa por outro compromisso agendado para o mesmo dia.",
+   "declara ter pressa por outro compromisso marcado.",
    "está gestante e comparece à repartição para solicitar um serviço.",
-   "tem 60 anos ou mais e aguarda para ser atendida em um balcão.",
+   "tem 60 anos ou mais e aguarda atendimento em um balcão.",
    "está acompanhada de criança de colo e aguarda na fila comum."
   ],
   "a": 0,
@@ -275,10 +275,10 @@
  {
   "q": "Uma gestante, com prioridade na fila, chega ao balcão sem o documento exigido para o serviço solicitado. O servidor deve:",
   "opts": [
-   "dispensar o documento, pois a prioridade a isenta das exigências do serviço.",
-   "mandá-la de volta ao fim da fila comum quando retornar com o documento.",
-   "atendê-la com prioridade na fila, mas exigir o documento, pois a prioridade não dispensa os requisitos do serviço.",
-   "aceitar o documento depois, desde que ela prometa levá-lo na semana seguinte."
+   "dispensar o documento, pois a prioridade a isenta das exigências do serviço solicitado.",
+   "mandá-la ao fim da fila comum quando retornar, ainda que depois traga o documento.",
+   "atendê-la com prioridade na fila, mas exigir o documento, pois a prioridade não dispensa os requisitos.",
+   "aceitar o documento depois, desde que ela prometa levá-lo na semana seguinte ao atendimento."
   ],
   "a": 2,
   "exp": "A prioridade é um direito e dispensa a espera na fila, mas não dispensa os documentos nem as etapas exigidas para o serviço.",
@@ -301,10 +301,10 @@
  {
   "q": "Uma servidora deve atender o próprio irmão, que busca um serviço no órgão. Em respeito à imparcialidade, ela deve:",
   "opts": [
-   "atender o irmão normalmente, desde que o faça com a mesma cortesia dada aos demais.",
-   "declarar o conflito de interesses à chefia, para que o atendimento seja feito por outro servidor.",
-   "atender o irmão antes dos demais, pois laços familiares justificam a prioridade.",
-   "atender sem avisar ninguém, para não expor a relação familiar no trabalho."
+   "atender o irmão normalmente, desde que o faça com a mesma cortesia dada aos demais usuários.",
+   "declarar o conflito de interesses à chefia, para que outro servidor faça o atendimento.",
+   "atender o irmão antes dos demais, pois os laços familiares justificam a prioridade na fila.",
+   "atender sem avisar ninguém, para não expor a relação familiar no ambiente de trabalho."
   ],
   "a": 1,
   "exp": "Conflito de interesses, como atender um parente, deve ser declarado à chefia. Atender o parente com vantagem seria favoritismo, e atendê-lo em segredo oculta o conflito.",
@@ -327,10 +327,10 @@
  {
   "q": "Segundo o Código Penal (art. 216-A), o assédio sexual consiste em:",
   "opts": [
-   "constranger alguém, com o intuito de obter vantagem sexual, prevalecendo-se de superioridade hierárquica ou ascendência.",
-   "fazer elogios ao colega de mesmo nível hierárquico, de forma isolada e sem constrangimento.",
-   "humilhar o subordinado diante dos demais, de forma repetida, sem qualquer conotação sexual.",
-   "recusar-se a conversar com um colega depois de uma discussão de trabalho."
+   "constranger alguém para obter vantagem sexual, prevalecendo-se de superioridade hierárquica ou ascendência.",
+   "fazer elogios isolados ao colega de mesmo nível hierárquico, sem qualquer constrangimento ou insistência.",
+   "humilhar o subordinado diante dos demais, de forma repetida e sem qualquer conotação sexual no ato.",
+   "recusar-se a conversar com um colega depois de uma discussão de trabalho ocorrida na repartição."
   ],
   "a": 0,
   "exp": "O crime exige constrangimento para obter vantagem sexual com prevalência de superioridade hierárquica ou ascendência. A humilhação repetida sem conotação sexual é assédio moral.",
@@ -366,10 +366,10 @@
  {
   "q": "Depois de ouvir as orientações, o cidadão diz: \"Entendi, volto amanhã com a cópia do RG.\" Na comunicação, essa resposta corresponde a:",
   "opts": [
-   "código",
-   "canal",
+   "código da mensagem",
+   "canal utilizado",
    "feedback",
-   "ruído"
+   "ruído semântico"
   ],
   "a": 2,
   "exp": "Na comunicação, feedback é o retorno do receptor que confirma o entendimento. No trabalho em equipe, a palavra tem outro sentido: retorno sobre o desempenho.",
@@ -380,9 +380,9 @@
   "q": "Para praticar a escuta ativa, uma técnica adequada é:",
   "opts": [
    "parafrasear o que a pessoa disse, por exemplo: \"se entendi bem, o senhor quer...\".",
-   "terminar a frase do interlocutor para demonstrar que já compreendeu o assunto.",
-   "dar de imediato um conselho pronto, para encerrar logo o atendimento.",
-   "manter os olhos no computador para anotar tudo o que for dito."
+   "terminar a frase do interlocutor para demonstrar que já compreendeu o assunto tratado.",
+   "dar de imediato um conselho pronto, para encerrar logo o atendimento e liberar a fila.",
+   "manter os olhos no computador para anotar tudo o que for dito pelo cidadão."
   ],
   "a": 0,
   "exp": "Parafrasear confirma o entendimento e demonstra atenção. Interromper, aconselhar de imediato e evitar o contato visual são erros de escuta.",
@@ -406,9 +406,9 @@
   "q": "O tom de voz, o volume e o ritmo da fala de quem atende constituem a comunicação:",
   "opts": [
    "paraverbal",
-   "escrita",
-   "formal",
-   "verbal"
+   "escrita formal",
+   "comunicação formal",
+   "verbal direta"
   ],
   "a": 0,
   "exp": "A comunicação paraverbal é o jeito de falar (tom, volume, ritmo). Verbal são as palavras, e não verbal, os gestos, o olhar e a postura.",
@@ -418,10 +418,10 @@
  {
   "q": "A Carta de Serviços ao Usuário, prevista na Lei 13.460/2017, é o documento do órgão que:",
   "opts": [
-   "informa os serviços prestados, como acessá-los e os compromissos e padrões de qualidade do atendimento.",
-   "recebe, analisa e encaminha as reclamações, denúncias e sugestões dos usuários.",
-   "acompanha, com caráter consultivo, a prestação do serviço público.",
-   "define as prioridades de atendimento previstas para idosos e gestantes."
+   "informa os serviços prestados, como acessá-los e os padrões de qualidade do atendimento.",
+   "recebe, analisa e encaminha as reclamações, denúncias e sugestões dos usuários, informando o resultado.",
+   "acompanha, com caráter consultivo, a prestação do serviço público, sendo formado por usuários.",
+   "define as prioridades de atendimento previstas em lei para idosos, gestantes e pessoas com deficiência."
   ],
   "a": 0,
   "exp": "A Carta de Serviços é informativa: diz o que o órgão oferece e a que padrão se compromete. Receber e tratar manifestações é função da ouvidoria.",
@@ -431,10 +431,10 @@
  {
   "q": "Quanto às manifestações dos usuários previstas na Lei 13.460/2017, é correto afirmar que a ouvidoria:",
   "opts": [
-   "presta diretamente o serviço reclamado pelo usuário, quando o setor competente demorar.",
-   "recebe, analisa e encaminha as manifestações e informa o usuário do resultado, sem prestar o serviço reclamado.",
-   "acompanha com caráter consultivo a prestação do serviço, sendo formada por usuários.",
-   "elabora o documento que informa os serviços do órgão e seus padrões de qualidade."
+   "presta diretamente o serviço reclamado pelo usuário, quando o setor competente demorar a fazê-lo.",
+   "recebe, analisa e encaminha as manifestações e informa o resultado, sem prestar o serviço.",
+   "acompanha com caráter consultivo a prestação do serviço, sendo formada por usuários do serviço.",
+   "elabora o documento que informa os serviços do órgão e os seus padrões de qualidade."
   ],
   "a": 1,
   "exp": "A ouvidoria não presta o serviço: ela recebe e trata as manifestações (reclamações, denúncias, sugestões, elogios). O acompanhamento consultivo cabe aos Conselhos de Usuários.",

@@ -3,9 +3,9 @@
   "q": "A biblioteca municipal ampliou o horário de funcionamento, que agora vai até as 21h. A mudança atende a um pedido de estudantes, que reclamavam de não conseguir estudar depois do trabalho. Segundo a direção, o número de frequentadores noturnos deve crescer.\n\nSegundo o texto, a biblioteca ampliou o horário porque",
   "opts": [
    "o número de frequentadores noturnos já cresceu bastante.",
-   "estudantes pediram, já que não conseguiam estudar depois do trabalho.",
-   "a direção pretende reduzir os gastos com energia elétrica.",
-   "a prefeitura recebeu verba para reformar o prédio."
+   "estudantes pediram para poder estudar depois do trabalho.",
+   "a direção pretende reduzir os gastos com energia elétrica no prédio.",
+   "a prefeitura recebeu verba para reformar o prédio da biblioteca."
   ],
   "a": 1,
   "exp": "O texto liga a mudança a um pedido de estudantes que trabalhavam durante o dia. O aumento de frequentadores é apenas uma previsão (\"deve crescer\"), e as demais opções trazem informações que o texto não apresenta.",
@@ -28,10 +28,10 @@
  {
   "q": "O aplicativo da prefeitura permite agendar consultas sem sair de casa. No entanto, muitos idosos ainda dependem de filhos ou netos para usá-lo. Por isso, a prefeitura mantém também o atendimento presencial nos postos.\n\nA ideia central do texto é que",
   "opts": [
-   "o atendimento presencial será encerrado porque o aplicativo o substituiu.",
-   "os idosos recusam a tecnologia por preconceito.",
-   "filhos e netos são responsáveis por agendar as consultas de todos os idosos.",
-   "o aplicativo facilita o agendamento, mas parte dos idosos precisa de ajuda, por isso o atendimento presencial continua."
+   "o aplicativo substituiu o atendimento presencial, que será encerrado nos postos.",
+   "os idosos recusam o uso da tecnologia por preconceito e por falta de interesse.",
+   "filhos e netos são responsáveis por agendar as consultas de todos os idosos da cidade.",
+   "o aplicativo ajuda, mas muitos idosos precisam de apoio e o atendimento presencial continua."
   ],
   "a": 3,
   "exp": "O texto apresenta a vantagem do aplicativo, a dificuldade de muitos idosos (\"No entanto\") e a manutenção do atendimento presencial. Encerrar o atendimento, falar em preconceito ou generalizar para \"todos\" os idosos é inventar ou exagerar.",
@@ -93,9 +93,9 @@
  {
   "q": "Leia o trecho: \"O trabalho remoto deve ser ampliado no serviço público, pois reduz custos e aumenta a produtividade, como mostram os dados de vários órgãos.\"\n\nO tipo textual predominante é",
   "opts": [
-   "exposição, pois apenas informa sobre o trabalho remoto.",
-   "descrição, pois retrata as características do serviço público.",
-   "argumentação, pois o autor defende uma tese e a sustenta com argumentos.",
+   "exposição, pois o texto apenas informa sobre o trabalho remoto.",
+   "descrição, pois o texto retrata as características do serviço público.",
+   "argumentação, pois o autor defende uma tese com argumentos.",
    "narração, pois conta a história do trabalho remoto."
   ],
   "a": 2,
@@ -184,9 +184,9 @@
  {
   "q": "Assinale a frase em que a grafia e o emprego das palavras estão corretos.",
   "opts": [
-   "Aquele mal servidor foi advertido pela chefia.",
+   "Aquele mal servidor foi advertido pela chefia da repartição.",
    "Daqui há dois dias termina o prazo de inscrição.",
-   "O chefe disse que a equipe trabalha de mais.",
+   "O chefe disse que a equipe trabalha de mais, mas rende pouco.",
    "A nova proposta veio ao encontro dos interesses dos servidores."
   ],
   "a": 3,
@@ -236,10 +236,10 @@
  {
   "q": "Em \"O diretor disse ao assessor que seu relatório estava incompleto\", o principal problema de coesão é",
   "opts": [
-   "a repetição desnecessária da palavra \"relatório\".",
-   "a ausência de conectivo entre as orações.",
-   "a contradição entre as informações do texto.",
-   "a ambiguidade do pronome \"seu\", que pode se referir ao diretor ou ao assessor."
+   "a repetição desnecessária da palavra \"relatório\" ao longo da frase.",
+   "a ausência de um conectivo adequado entre as duas orações do período.",
+   "a contradição entre as informações apresentadas no texto.",
+   "a ambiguidade do pronome \"seu\", que retoma dois termos possíveis."
   ],
   "a": 3,
   "exp": "Quando o pronome possessivo pode retomar dois termos, a referência fica ambígua. Para corrigir, usa-se o termo específico (\"o relatório do assessor\") ou se reestrutura a frase.",
@@ -251,7 +251,7 @@
   "opts": [
    "Leve o casaco, pois a noite será fria.",
    "Não saí de casa, pois chovia muito.",
-   "Estudou durante meses; merece, pois, a aprovação.",
+   "Estudou muito; merece, pois, a aprovação.",
    "Fique atento, pois o prazo termina hoje."
   ],
   "a": 2,
@@ -288,9 +288,9 @@
  {
   "q": "Em qual das frases \"como\" expressa causa?",
   "opts": [
-   "O servidor trabalha como um relógio.",
-   "Como dizia o chefe, o prazo é inadiável.",
-   "Entregou os documentos, como pediram.",
+   "O servidor trabalha como um relógio, sempre pontual e organizado.",
+   "Como dizia o chefe, o prazo para entregar os documentos é inadiável.",
+   "Entregou os documentos na secretaria, como pediram na reunião.",
    "Como o sistema estava fora do ar, o atendimento foi suspenso."
   ],
   "a": 3,
@@ -497,9 +497,9 @@
   "q": "Assinale a frase em que o sinal de crase está empregado corretamente.",
   "opts": [
    "Fui à pé até o setor de protocolo.",
-   "Respondeu à todos os questionamentos.",
-   "Os documentos foram entregues à uma colega.",
-   "O candidato referiu-se àquele edital em sua petição."
+   "Respondeu à todos os questionamentos da banca.",
+   "Os documentos foram entregues à uma colega do setor.",
+   "O candidato referiu-se àquele edital na petição."
   ],
   "a": 3,
   "exp": "\"Referir-se a\" + aquele forma \"àquele\". Não há crase antes de palavra masculina (a pé), de pronome indefinido sem artigo (a todos) ou de artigo indefinido (a uma).",
@@ -613,10 +613,10 @@
  {
   "q": "Frase original: \"Apesar do atraso na entrega, o ofício foi aceito pela chefia.\"\n\nA reescrita mantém o sentido e a correção gramatical em:",
   "opts": [
-   "Por causa do atraso na entrega, o ofício foi aceito pela chefia.",
-   "Embora houve atraso na entrega, o ofício foi aceito pela chefia.",
+   "Por causa do atraso na entrega do material, o ofício foi aceito pela chefia.",
+   "Embora houve atraso na entrega, o ofício foi aceito pela chefia imediata.",
    "Embora tenha havido atraso na entrega, o ofício foi aceito pela chefia.",
-   "Já que houve atraso na entrega, o ofício foi aceito pela chefia."
+   "Já que houve atraso na entrega, o ofício foi aceito pela chefia imediata."
   ],
   "a": 2,
   "exp": "\"Apesar de\" expressa concessão, como \"embora\", que pede subjuntivo. Erros: trocar concessão por causa (por causa de, já que) e usar indicativo (houve) com \"embora\".",
@@ -678,10 +678,10 @@
  {
   "q": "Sobre variação linguística, é correto afirmar que",
   "opts": [
-   "as variedades regionais indicam falta de escolaridade de quem as usa.",
-   "o texto oficial pede norma culta e registro formal, e as demais variedades são adequadas a outros contextos.",
-   "a gíria é sempre erro, mesmo entre amigos.",
-   "só a norma-padrão é uma forma legítima de uso da língua."
+   "as variedades regionais indicam falta de escolaridade de quem as usa em qualquer situação.",
+   "o texto oficial pede norma culta e registro formal; as outras variedades servem a outros contextos.",
+   "a gíria é sempre erro, inclusive na conversa informal entre amigos e colegas.",
+   "só a norma-padrão é uma forma legítima de uso da língua, em qualquer contexto."
   ],
   "a": 1,
   "exp": "Variação não é erro: é adequação ao contexto. O documento oficial exige registro formal; a conversa informal admite coloquialismos. Julgar a fala pela origem regional ou social é preconceito linguístico.",
@@ -730,10 +730,10 @@
  {
   "q": "Para propor ao Presidente da República a edição de um ato normativo, o ministro de Estado utiliza",
   "opts": [
-   "o telegrama.",
+   "o telegrama oficial.",
    "a exposição de motivos.",
-   "a ata.",
-   "o parecer."
+   "a ata de reunião.",
+   "o parecer jurídico."
   ],
   "a": 1,
   "exp": "Exposição de motivos é o documento do ministro ao Presidente para propor ato normativo, informar algo relevante ou submeter assunto à decisão dele. Telegrama é comunicação urgente e sintética.",
@@ -743,10 +743,10 @@
  {
   "q": "Sobre o correio eletrônico (e-mail) na comunicação oficial, é correto afirmar que",
   "opts": [
-   "deve ter assunto claro e linguagem formal, sem coloquialismos nem emojis.",
-   "não pode ter valor documental por ser eletrônico.",
-   "admite gírias, por ser um meio mais informal.",
-   "dispensa o assunto, pois o corpo da mensagem já explica tudo."
+   "deve ter assunto claro e linguagem formal, sem emojis.",
+   "não pode ter valor documental, justamente por ser um meio eletrônico.",
+   "admite gírias e abreviações, por ser um meio mais informal.",
+   "dispensa o assunto, pois o corpo da mensagem já explica tudo ao leitor."
   ],
   "a": 0,
   "exp": "O e-mail pode ter valor documental e exige o mesmo registro formal dos demais documentos, com assunto claro. A informalidade do meio não autoriza gírias ou emojis.",

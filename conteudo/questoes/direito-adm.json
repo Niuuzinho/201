@@ -67,7 +67,7 @@
  {
   "q": "A respeito da sociedade de economia mista, é correto afirmar que ela:",
   "opts": [
-   "É entidade de direito privado, sempre organizada como sociedade anônima",
+   "É pessoa de direito privado, sempre organizada como S.A.",
    "É entidade de direito público, criada diretamente por lei específica",
    "É entidade de capital 100% público, com qualquer forma societária",
    "É órgão da administração direta, sem personalidade jurídica"
@@ -197,9 +197,9 @@
  {
   "q": "Um servidor foi absolvido no processo penal porque o juiz reconheceu que o fato imputado não existiu. Nesse caso, a responsabilidade administrativa pelo mesmo fato:",
   "opts": [
-   "Fica afastada, pois a sentença negou a existência do fato",
+   "Fica afastada, pois o fato foi negado na sentença",
    "Permanece, porque as instâncias são sempre independentes",
-   "Permanece, mas com pena mais branda",
+   "Permanece, mas só com pena mais branda",
    "Fica suspensa até decisão do tribunal de contas"
   ],
   "a": 0,
@@ -223,8 +223,8 @@
  {
   "q": "Assinale a alternativa INCORRETA sobre os elementos do ato administrativo.",
   "opts": [
-   "A competência é elemento sempre vinculado.",
-   "O motivo pode ser discricionário.",
+   "A competência é sempre elemento vinculado, previsto em lei",
+   "O motivo pode ser discricionário em certos atos",
    "O objeto pode ser discricionário.",
    "A finalidade é elemento sempre discricionário."
   ],
@@ -338,7 +338,7 @@
   "dif": 2
  },
  {
-  "q": "Exemplo de serviço público geral (uti universi), indivisível e custeado por impostos:",
+  "q": "Exemplo de serviço público geral (uti universi), indivisível e usufruído por toda a coletividade, sem usuário determinado:",
   "opts": [
    "Iluminação pública",
    "Fornecimento domiciliar de água",
@@ -393,9 +393,9 @@
   "q": "Para ser indenizada por dano causado por agente público, a vítima precisa provar, em regra:",
   "opts": [
    "A culpa ou o dolo do agente público",
-   "A conduta, o dano e o nexo causal, sem precisar provar culpa",
-   "Que o servidor agiu com dolo, e não com culpa",
-   "Que a Administração agiu com ilicitude e má-fé"
+   "A conduta, o dano e o nexo causal, sem provar culpa",
+   "Que o servidor agiu com dolo, e não apenas com culpa",
+   "Que a Administração agiu com ilicitude e com má-fé"
   ],
   "a": 1,
   "exp": "A responsabilidade do Estado é objetiva (art. 37, §6º, CF). A culpa do agente só interessa à ação regressiva.",
@@ -405,7 +405,7 @@
  {
   "q": "Um pedestre atravessa fora da faixa e é atingido por uma viatura. A perícia conclui que ele e o motorista concorreram para o acidente. Nesse caso:",
   "opts": [
-   "A indenização pode ser reduzida, pois a culpa concorrente não exclui a responsabilidade",
+   "A indenização pode ser reduzida, pois a culpa é apenas concorrente",
    "O Estado fica isento, pois qualquer culpa da vítima exclui a responsabilidade",
    "O Estado paga integralmente, pois a conduta da vítima é irrelevante",
    "Só o motorista responde, sem responsabilidade do Estado"
@@ -446,8 +446,8 @@
   "opts": [
    "Órgão do Poder Judiciário, com decisões de coisa julgada",
    "Órgão subordinado hierarquicamente ao Poder Executivo",
-   "Órgão auxiliar do Congresso Nacional, que não integra o Judiciário",
-   "Órgão de controle interno do Poder Executivo"
+   "Órgão auxiliar do Congresso Nacional, fora do Judiciário",
+   "Órgão de controle interno do Poder Executivo federal"
   ],
   "a": 2,
   "exp": "O TCU auxilia o Congresso no controle externo (arts. 70 a 75, CF). Só o Judiciário decide com força de coisa julgada, pela jurisdição una.",
@@ -522,10 +522,10 @@
  {
   "q": "Na modalidade em que a Administração conversa com licitantes previamente selecionados para desenvolver a solução, porque o objeto é inovador ou complexo, tem-se:",
   "opts": [
-   "O concurso",
-   "O pregão",
+   "O concurso, para trabalhos técnicos ou artísticos",
+   "O pregão, para bens e serviços comuns",
    "O diálogo competitivo",
-   "A concorrência"
+   "A concorrência, para bens e serviços especiais"
   ],
   "a": 2,
   "exp": "No diálogo competitivo há uma fase de diálogo para construir a solução e depois uma fase competitiva, com propostas finais. A condução cabe a comissão com no mínimo 3 servidores.",
@@ -587,10 +587,10 @@
  {
   "q": "Assinale a alternativa INCORRETA sobre as sanções da Lei 14.133/2021.",
   "opts": [
-   "A declaração de inidoneidade tem prazo de 3 a 6 anos.",
-   "O impedimento de licitar e contratar vale por até 3 anos.",
-   "A multa, de 0,5% a 30% do valor do contrato, não pode ser aplicada junto com outra sanção.",
-   "A advertência é aplicada a infrações menos graves."
+   "A declaração de inidoneidade tem prazo de 3 a 6 anos, em todos os entes.",
+   "O impedimento de licitar e contratar vale por até 3 anos, só no ente que o aplicou.",
+   "A multa, de 0,5% a 30% do contrato, não pode ser cumulada com outra sanção.",
+   "A advertência é aplicada a infrações menos graves, sem prazo nem valor."
   ],
   "a": 2,
   "exp": "A multa pode ser cumulada com outra sanção. As demais afirmações trazem o regime correto das sanções.",
@@ -678,10 +678,10 @@
  {
   "q": "A garantia contratual, quando exigida no edital, tem como limite geral:",
   "opts": [
-   "10% do valor inicial do contrato, sem hipótese de elevação",
-   "5% do valor inicial do contrato, podendo chegar a 10% em objetos complexos, com justificativa",
-   "5% do valor inicial do contrato, sem hipótese de elevação",
-   "20% do valor inicial do contrato, em qualquer caso"
+   "10% do valor inicial do contrato, como regra, e 5% só em compras simples",
+   "5% do valor inicial, podendo chegar a 10% em objetos complexos, com justificativa",
+   "5% do valor inicial do contrato, sem hipótese de elevação, mesmo em obras complexas",
+   "20% do valor inicial do contrato, em qualquer caso, a critério do agente"
   ],
   "a": 1,
   "exp": "O limite geral é 5% do valor inicial. Em contratações de grande complexidade e risco, pode chegar a 10%, mediante justificativa (art. 98).",
@@ -730,10 +730,10 @@
  {
   "q": "O critério de julgamento 'maior retorno econômico' é próprio dos:",
   "opts": [
-   "Leilões de bens móveis, em que vence o maior lance",
-   "Concursos de projeto, em que vence a melhor técnica",
-   "Contratos de eficiência, em que o pagamento vem da economia gerada",
-   "Pregões de bens comuns, em que vence o menor preço"
+   "Leilões de bens móveis, em que vence o maior lance ofertado",
+   "Concursos de projeto, em que vence a melhor técnica avaliada",
+   "Contratos de eficiência, com pagamento pela economia gerada",
+   "Pregões de bens comuns, em que vence o menor preço de mercado"
   ],
   "a": 2,
   "exp": "No contrato de eficiência o contratado é remunerado com parte da economia que gera à Administração. Maior lance é do leilão; melhor técnica, de serviços intelectuais e concursos.",
@@ -743,10 +743,10 @@
  {
   "q": "Na contratação direta indevida, com dolo, fraude ou erro grosseiro, respondem pelo dano ao erário:",
   "opts": [
-   "Apenas o contratado",
+   "Apenas o contratado, que se beneficiou da contratação",
    "Solidariamente, o agente público e o contratado",
    "Apenas o agente que homologou o processo",
-   "Somente a pessoa jurídica da Administração"
+   "Somente a pessoa jurídica da Administração contratante"
   ],
   "a": 1,
   "exp": "Art. 73: o agente público e o contratado respondem solidariamente. A banca costuma apontar só um deles.",

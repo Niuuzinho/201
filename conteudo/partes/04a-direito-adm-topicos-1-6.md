@@ -272,7 +272,7 @@ Dois pilares, que não estão escritos no art. 37, mas sustentam todo o resto.
 
 - **Conceito:** atividade material de utilidade ou comodidade para a coletividade, sob regime de direito público, prestada pelo Estado ou por delegatário (art. 175, CF).
 - **Titularidade × execução:** o Estado é o titular; pode delegar a execução.
-- **Gerais (*uti universi*):** indivisíveis, usufruídos por toda a coletividade (iluminação pública, segurança). Custeados por impostos.
+- **Gerais (*uti universi*):** indivisíveis, usufruídos por toda a coletividade (segurança pública, limpeza de vias; a iluminação pública costuma ser citada como exemplo). Pela doutrina, são mantidos, em regra, com a arrecadação geral de impostos (a iluminação pública tem a contribuição própria, a COSIP).
 - **Individuais (*uti singuli*):** divisíveis, com usuário determinado (água, energia, transporte). Remunerados por taxa (tributo; em regra serviço compulsório prestado pelo Estado) ou tarifa (preço público; em regra serviço facultativo ou delegado).
 
 #### Serviço adequado (Lei 8.987/1995, art. 6º, §1º)

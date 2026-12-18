@@ -212,6 +212,8 @@ h1, h2 { text-wrap: balance; }
 .read li { margin-bottom: .45em; }
 .read li > p { margin: 0; }
 .read strong { font-weight: 600; background: linear-gradient(transparent 58%, var(--hl) 58%); padding: 0 1px; }
+/* rótulos no começo de item, de parágrafo e de tabela ficam só em negrito; o amarelo fica nos termos no meio da frase */
+.read li > strong:first-child, .read td strong, .read th strong, .read p > strong:first-child { background: none; padding: 0; }
 .read em { font-style: italic; }
 .read a { color: var(--accent); }
 .read code { font-family: var(--f-mono); font-size: .88em; background: var(--soft); padding: 1px 5px; border-radius: 4px; }

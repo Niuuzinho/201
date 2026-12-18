@@ -28,10 +28,10 @@
  {
   "q": "Qual dos dispositivos a seguir é, ao mesmo tempo, de entrada e de saída de dados?",
   "opts": [
-   "Scanner",
+   "Scanner de documentos de mesa",
    "Impressora multifuncional",
-   "Projetor",
-   "Microfone"
+   "Projetor multimídia de sala",
+   "Microfone com fio"
   ],
   "a": 1,
   "exp": "A impressora multifuncional imprime (saída) e digitaliza (entrada). Scanner e microfone são só de entrada; o projetor é só de saída.",
@@ -56,8 +56,8 @@
   "opts": [
    "Ctrl+Shift+Esc",
    "Ctrl+Alt+Del",
-   "Win+L",
-   "Alt+F4"
+   "Win+Pause/Break",
+   "Ctrl+Shift+Del"
   ],
   "a": 0,
   "exp": "Ctrl+Shift+Esc vai direto ao Gerenciador de Tarefas. Ctrl+Alt+Del abre antes uma tela de segurança com várias opções, e é a tentação típica.",
@@ -80,8 +80,8 @@
  {
   "q": "Um servidor arrasta com o mouse, sem usar nenhuma tecla, um arquivo da pasta Documentos do HD (C:) para um pen drive (E:). O que acontece com o arquivo?",
   "opts": [
-   "É copiado: permanece em C: e surge uma cópia em E:",
-   "É movido: some de C: e passa a existir só em E:",
+   "É copiado: fica em C: e em E:",
+   "É movido: sai de C: e fica só em E:",
    "É criado apenas um atalho em E:",
    "É compactado e enviado para a Lixeira"
   ],
@@ -93,7 +93,7 @@
  {
   "q": "Um servidor tenta copiar um arquivo de vídeo de 6 GB para um pen drive formatado em FAT32, mas o Windows recusa. O motivo é que o sistema de arquivos FAT32:",
   "opts": [
-   "limita cada arquivo a, no máximo, 4 GB",
+   "limita cada arquivo a 4 GB",
    "não permite gravar arquivos de vídeo",
    "só reconhece unidades de rede",
    "aceita no máximo 6 pastas por unidade"
@@ -247,17 +247,17 @@
   "dif": 2
  },
  {
-  "q": "Sobre o correio eletrônico, assinale a alternativa INCORRETA.",
+  "q": "Maria recebeu de João uma mensagem com um anexo e quer enviá-la a Pedro, que não participava da conversa, mantendo o anexo. Ela deve usar o recurso:",
   "opts": [
-   "Os destinatários em Cco não são vistos pelos demais destinatários.",
-   "Encaminhar uma mensagem mantém os anexos da original.",
-   "O protocolo SMTP é usado no envio de mensagens.",
-   "Quem estava em Cco recebe a resposta quando o remetente usa \"Responder a todos\"."
+   "Encaminhar a mensagem",
+   "Responder ao remetente",
+   "Responder a todos os destinatários",
+   "Salvar a mensagem como rascunho"
   ],
-  "a": 3,
-  "exp": "Responder a todos alcança o remetente e os destinatários de Para e Cc, nunca os de Cco. As outras afirmações estão corretas.",
+  "a": 0,
+  "exp": "Encaminhar envia a mensagem a outras pessoas e mantém os anexos da original. Responder se dirige a quem já participava e, em geral, não leva o anexo.",
   "t": "5",
-  "dif": 2
+  "dif": 1
  },
  {
   "q": "Sobre a navegação anônima (janela InPrivate/anônima) de um navegador, analise as afirmativas:\n\nI. Não salva no computador o histórico, os cookies nem os dados de formulário da sessão.\nII. Impede que o provedor de internet e o site visitado saibam o que o usuário acessou.\nIII. Os arquivos baixados durante a sessão continuam no computador após o fechamento da janela.\n\nEstá correto o que se afirma em:",
@@ -301,10 +301,10 @@
  {
   "q": "Em um buscador como o Google, a pesquisa site:ufba.br edital tem como objetivo:",
   "opts": [
-   "encontrar páginas que mencionem o termo edital somente dentro do site ufba.br",
-   "excluir o site ufba.br dos resultados sobre edital",
-   "buscar apenas arquivos do tipo edital",
-   "encontrar a frase exata \"ufba.br edital\""
+   "achar páginas com o termo edital só dentro de ufba.br",
+   "excluir os resultados do site ufba.br que citem edital",
+   "buscar somente arquivos cujo formato seja edital",
+   "encontrar a frase exata \"ufba.br edital\" na internet"
   ],
   "a": 0,
   "exp": "O operador site: limita a busca a um endereço. Para excluir um site seria preciso usar -site:, e para frase exata, aspas.",
@@ -314,10 +314,10 @@
  {
   "q": "Ao pesquisar no Google por edital UFBA filetype:pdf -2019, o usuário obtém resultados que:",
   "opts": [
-   "são arquivos PDF sobre edital UFBA que não contêm o termo 2019",
+   "são PDFs sobre edital UFBA que não contêm o termo 2019",
    "são páginas do site pdf sobre edital UFBA publicadas em 2019",
    "são arquivos de qualquer tipo, exceto PDF, sobre edital UFBA",
-   "contêm a frase exata \"edital UFBA pdf 2019\""
+   "contêm a frase exata \"edital UFBA pdf 2019\" no texto"
   ],
   "a": 0,
   "exp": "filetype:pdf restringe a PDFs e o hífen colado em 2019 exclui o termo. A banca costuma misturar operadores para ver se o candidato lê cada um separadamente.",
@@ -340,10 +340,10 @@
  {
   "q": "Um ransomware criptografou os arquivos de uma pasta que estava sincronizada com a nuvem, e as versões criptografadas também foram enviadas para lá. Esse caso mostra que a sincronização com a nuvem:",
   "opts": [
-   "pode replicar a alteração indesejada e, por isso, não substitui o backup",
-   "impede qualquer alteração de arquivos sem autorização",
+   "pode replicar a alteração indesejada e não substitui o backup",
+   "impede qualquer alteração de arquivos sem autorização do usuário",
    "funciona como backup, pois guarda sempre a versão original",
-   "protege os arquivos, pois a nuvem não sofre ataques"
+   "protege os arquivos, pois a nuvem não sofre ataques externos"
   ],
   "a": 0,
   "exp": "A sincronização deixa a nuvem igual ao computador, inclusive nos arquivos apagados ou criptografados. Por isso não é backup, embora lixeira e histórico de versões ajudem em alguns serviços.",
@@ -405,10 +405,10 @@
  {
   "q": "Qual das combinações a seguir caracteriza uma autenticação em dois fatores verdadeira, ou seja, com fatores de categorias diferentes?",
   "opts": [
-   "Senha e código gerado no celular do usuário",
-   "Senha e pergunta secreta",
-   "Senha e PIN",
-   "Duas senhas diferentes"
+   "Senha e código gerado no celular",
+   "Senha e pergunta secreta de segurança",
+   "Senha e PIN numérico do cartão",
+   "Duas senhas diferentes e longas"
   ],
   "a": 0,
   "exp": "Senha é algo que se sabe, e o código do celular é algo que se tem: são duas categorias. Senha, PIN e pergunta secreta são todos conhecimento, o mesmo fator.",
@@ -445,9 +445,9 @@
   "q": "Um servidor recebeu um arquivo que se apresentava como uma foto, mas, ao abri-lo, um programa malicioso passou a dar acesso remoto ao computador. Esse arquivo, que se disfarça de algo legítimo e não se replica sozinho, é um:",
   "opts": [
    "cavalo de Troia (trojan)",
-   "worm",
-   "ransomware",
-   "adware"
+   "worm (verme de rede)",
+   "ransomware (sequestro de dados)",
+   "adware (exibe propaganda)"
   ],
   "a": 0,
   "exp": "Disfarce de arquivo legítimo é a marca do cavalo de Troia. O worm se espalha sozinho pela rede, e o ransomware sequestra dados mediante resgate.",
@@ -483,9 +483,9 @@
  {
   "q": "Uma empresa faz backup completo no domingo e backups incrementais de segunda a quarta. Na quinta-feira ocorre uma perda total dos dados. Para restaurar tudo, é necessário usar:",
   "opts": [
-   "apenas o backup de quarta-feira",
+   "apenas o último incremental, o de quarta-feira",
    "o completo de domingo e o incremental de quarta-feira",
-   "o completo de domingo e todos os incrementais, em ordem",
+   "o completo de domingo e os três incrementais",
    "o completo de domingo e o primeiro incremental"
   ],
   "a": 2,

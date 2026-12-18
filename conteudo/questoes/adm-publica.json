@@ -754,15 +754,15 @@
   "dif": 2
  },
  {
-  "q": "Pela Lei 14.133/2021, a garantia contratual pode ser exigida, em regra, em valor de até:",
+  "q": "Nas contratações de obras e serviços de engenharia, a Lei 14.133/2021 prevê garantia de até 5% do valor inicial do contrato, que pode ser majorada, mediante justificativa, para até:",
   "opts": [
-   "10% do valor inicial do contrato, sem necessidade de justificativa",
-   "3% do valor inicial do contrato",
-   "15% do valor inicial do contrato",
-   "5% do valor inicial do contrato"
+   "10%, se justificada pela complexidade técnica e pelos riscos envolvidos",
+   "15%, se o contratado for empresa de pequeno porte",
+   "20%, se o contrato tiver prazo superior a um ano",
+   "8%, se o contratado já tiver executado contratos anteriores com o órgão"
   ],
-  "a": 3,
-  "exp": "O limite é de 5%, podendo chegar a 10% quando justificado pela complexidade técnica e pelos riscos. O contratado escolhe a modalidade entre as previstas.",
+  "a": 0,
+  "exp": "A garantia é de até 5% e pode chegar a 10%, desde que a majoração seja justificada pela complexidade técnica e pelos riscos. As outras justificativas não existem na lei.",
   "t": "10",
   "dif": 2
  },
@@ -910,7 +910,7 @@
   "dif": 1
  },
  {
-  "q": "Um servidor, ao atender um cidadão, exige reconhecimento de firma em uma declaração, sem haver dúvida sobre a autenticidade do documento. Segundo a Lei 13.460/2017, a exigência é:",
+  "q": "Um servidor, ao atender um cidadão, exige reconhecimento de firma em uma declaração, sem haver dúvida sobre a autenticidade do documento. Segundo as regras de simplificação do atendimento aos usuários (Decreto 9.094/2017 e Lei 13.726/2018), a exigência é:",
   "opts": [
    "devida, pois toda declaração particular exige reconhecimento de firma",
    "devida, desde que o cidadão seja maior de 18 anos",
@@ -918,7 +918,7 @@
    "indevida, pois só se pode exigir reconhecimento de firma havendo dúvida de autenticidade"
   ],
   "a": 3,
-  "exp": "O agente deve autenticar a cópia à vista do original e é proibido exigir reconhecimento de firma, salvo dúvida de autenticidade.",
+  "exp": "Nessas regras, o agente confere a cópia com o original e só pode exigir reconhecimento de firma havendo dúvida de autenticidade. A exigência sem dúvida é indevida.",
   "t": "16",
   "dif": 2
  },

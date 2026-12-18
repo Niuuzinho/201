@@ -2,10 +2,10 @@
  {
   "q": "Em um órgão público, o setor de pessoal limita-se a calcular a folha, controlar o ponto e arquivar a pasta funcional dos servidores, preocupado sobretudo em cumprir a lei. Esse modelo corresponde a:",
   "opts": [
-   "gestão estratégica de pessoas",
+   "gestão estratégica de pessoas, alinhada aos objetivos do órgão",
    "administração de pessoal (departamento pessoal)",
-   "gestão por competências",
-   "desenvolvimento de talentos"
+   "gestão por competências, com mapeamento de lacunas",
+   "desenvolvimento de talentos e aprendizagem contínua"
   ],
   "a": 1,
   "exp": "Folha, ponto e cumprimento da lei caracterizam a administração de pessoal, que vê a pessoa como custo. A gestão estratégica, ao contrário, alinha as pessoas aos objetivos do órgão.",
@@ -54,8 +54,8 @@
  {
   "q": "Assinale a alternativa **incorreta** sobre a evolução da área de gestão de pessoas.",
   "opts": [
-   "Na administração de pessoal, o foco está no cumprimento da lei e no controle de ponto e folha.",
-   "Na gestão estratégica de pessoas, o servidor é visto principalmente como um custo a ser controlado.",
+   "Na administração de pessoal, o foco está no cumprimento da lei e no controle de ponto, folha e documentos.",
+   "Na gestão estratégica de pessoas, o servidor é visto como custo a ser controlado.",
    "Na gestão estratégica, as pessoas são vistas como parceiras e fonte de vantagem para a instituição.",
    "A Escola de Relações Humanas, de Mayo, destacou o peso do grupo e dos fatores emocionais."
   ],
@@ -68,9 +68,9 @@
   "q": "O Decreto 9.991/2019 instituiu a Política Nacional de Desenvolvimento de Pessoas (PNDP). O instrumento em que cada órgão registra suas necessidades de capacitação é o:",
   "opts": [
    "Plano de Desenvolvimento de Pessoas (PDP)",
-   "Plano Plurianual (PPA)",
-   "Plano Anual de Contratações (PAC)",
-   "Plano de Logística Sustentável (PLS)"
+   "Plano Plurianual (PPA), do orçamento federal",
+   "Plano Anual de Contratações (PAC) do órgão",
+   "Plano de Logística Sustentável (PLS) do órgão"
   ],
   "a": 0,
   "exp": "A PNDP trabalha com desenvolvimento por competências e cada órgão elabora o seu PDP, com as necessidades de capacitação. Os demais planos pertencem a outras áreas da gestão pública.",
@@ -81,7 +81,7 @@
   "q": "No governo federal, o conjunto das unidades de gestão de pessoas forma o:",
   "opts": [
    "Sistema Integrado de Administração de Serviços Gerais (SIASG)",
-   "Sistema Nacional de Arquivos (SINAR)",
+   "Sistema Nacional de Arquivos (SINAR), do Arquivo Nacional",
    "Sistema de Planejamento e de Orçamento Federal",
    "Sistema de Pessoal Civil da Administração Federal (SIPEC)"
   ],
@@ -94,7 +94,7 @@
   "q": "A realização de concurso público para preencher vagas de Assistente em Administração é uma atividade do processo de gestão de pessoas que Chiavenato chama de:",
   "opts": [
    "aplicar pessoas",
-   "manter pessoas",
+   "recompensar pessoas",
    "agregar pessoas",
    "monitorar pessoas"
   ],
@@ -114,10 +114,10 @@
   "a": 1,
   "exp": "Desenho de cargos, orientação e avaliação de desempenho compõem o processo de aplicar. A tentação é colocá-la em desenvolver, que cuida de treinamento.",
   "t": "2",
-  "dif": 3
+  "dif": 2
  },
  {
-  "q": "Um banco de dados de pessoal, um sistema de informações gerenciais e a auditoria de recursos humanos fazem parte do processo de:",
+  "q": "Segundo a classificação de Chiavenato, um banco de dados de pessoal, um sistema de informações gerenciais e a auditoria de recursos humanos fazem parte do processo de:",
   "opts": [
    "monitorar pessoas",
    "recompensar pessoas",
@@ -145,10 +145,10 @@
  {
   "q": "O documento que informa o que o ocupante de um cargo precisa ter, como escolaridade, experiência e competências, é denominado:",
   "opts": [
-   "descrição do cargo",
-   "análise do cargo",
+   "descrição das atribuições do cargo",
+   "análise e levantamento do cargo",
    "especificação do cargo",
-   "avaliação do cargo"
+   "avaliação de desempenho do cargo"
   ],
   "a": 2,
   "exp": "A especificação trata dos requisitos exigidos do ocupante. A descrição trata do que ele faz (atribuições).",
@@ -158,10 +158,10 @@
  {
   "q": "Sobre a diferença entre treinamento e desenvolvimento, é correto afirmar que o treinamento:",
   "opts": [
-   "tem foco na carreira futura e no longo prazo, de forma ampla",
-   "tem foco no cargo atual e no curto prazo, corrigindo uma lacuna específica",
-   "é responsabilidade exclusiva do próprio servidor, sem apoio do órgão",
-   "substitui a necessidade de levantar as necessidades de capacitação"
+   "tem foco na carreira futura e no longo prazo, de forma ampla e geral",
+   "tem foco no cargo atual e no curto prazo, corrigindo uma lacuna",
+   "é responsabilidade exclusiva do servidor, sem apoio nem planejamento do órgão",
+   "dispensa o levantamento de necessidades, pois parte de cursos prontos"
   ],
   "a": 1,
   "exp": "Treinamento atende ao cargo atual e é pontual; desenvolvimento olha a carreira e o futuro. A banca costuma inverter as duas definições.",
@@ -172,9 +172,9 @@
   "q": "Meses após um curso de registro de processos, o órgão verifica se os servidores passaram a aplicar o que aprenderam em suas tarefas diárias. No modelo de Kirkpatrick, trata-se de avaliar o nível de:",
   "opts": [
    "comportamento",
-   "reação",
-   "aprendizagem",
-   "resultados"
+   "reação dos participantes",
+   "aprendizagem dos participantes",
+   "resultados do órgão"
   ],
   "a": 0,
   "exp": "Comportamento é a mudança na prática do trabalho. Reação mede a satisfação; aprendizagem, o que foi assimilado; resultados, o efeito no desempenho do órgão.",
@@ -197,10 +197,10 @@
  {
   "q": "Um avaliador, para evitar extremos, atribui a todos os servidores da equipe notas medianas, sem diferenciar quem se destaca ou quem tem dificuldades. Esse erro é denominado:",
   "opts": [
-   "efeito halo",
-   "leniência",
+   "efeito halo (auréola)",
+   "leniência (condescendência)",
    "tendência central",
-   "recenticidade"
+   "recenticidade (efeito recente)"
   ],
   "a": 2,
   "exp": "Dar a todos a nota \"do meio\" é tendência central. Leniência é dar notas altas demais; recenticidade é pesar só os fatos recentes.",
@@ -210,13 +210,13 @@
  {
   "q": "Na avaliação de desempenho 360 graus, o servidor é avaliado por:",
   "opts": [
-   "apenas pelo chefe imediato, em formulário de escala gráfica",
-   "chefe, pares, subordinados, clientes e ele próprio (autoavaliação)",
-   "apenas por um especialista de recursos humanos, em entrevista",
-   "apenas pelos colegas de mesmo nível hierárquico"
+   "o chefe imediato, em escala gráfica, e o órgão de recursos humanos",
+   "chefe, pares, subordinados, clientes e ele próprio",
+   "um especialista de recursos humanos, que entrevista os chefes sobre cada servidor",
+   "colegas de mesmo nível, por comparação de pares e incidentes críticos"
   ],
   "a": 1,
-  "exp": "A avaliação 360 graus reúne várias fontes: chefe, pares, subordinados, clientes e autoavaliação. Avaliação só pelo chefe é o modelo tradicional.",
+  "exp": "A avaliação 360 graus reúne várias fontes: chefe, pares, subordinados, clientes e autoavaliação. Avaliação só pelo chefe é o modelo tradicional; a entrevista de chefes por especialista é a pesquisa de campo.",
   "t": "2",
   "dif": 1
  },
@@ -263,8 +263,8 @@
   "q": "Conforme Herzberg, condições físicas do ambiente e política da instituição são fatores:",
   "opts": [
    "motivacionais, que geram satisfação duradoura",
-   "higiênicos, que evitam a insatisfação mas não geram motivação",
-   "intrínsecos, ligados ao conteúdo do cargo",
+   "higiênicos, que apenas evitam a insatisfação",
+   "intrínsecos, ligados ao conteúdo do próprio cargo",
    "de autorrealização, no topo da hierarquia"
   ],
   "a": 1,
@@ -276,9 +276,9 @@
   "q": "Na teoria dos dois fatores de Herzberg, o oposto de satisfação no trabalho é:",
   "opts": [
    "ausência de satisfação",
-   "insatisfação",
-   "desmotivação",
-   "frustração"
+   "insatisfação com o trabalho",
+   "desmotivação e desinteresse",
+   "frustração com o cargo"
   ],
   "a": 0,
   "exp": "Em Herzberg, os dois fatores atuam em eixos distintos: o oposto de satisfação é a ausência de satisfação, e o oposto de insatisfação é a ausência de insatisfação.",
@@ -301,13 +301,13 @@
  {
   "q": "A teoria que identifica três necessidades adquiridas, a de realização, a de poder e a de afiliação, é de autoria de:",
   "opts": [
-   "Alderfer",
-   "Vroom",
-   "McClelland",
-   "Adams"
+   "Clayton Alderfer",
+   "Frederick Herzberg",
+   "David McClelland",
+   "J. Stacy Adams"
   ],
   "a": 2,
-  "exp": "McClelland trata de realização, poder e afiliação. Alderfer propõe o ERG, Vroom a expectativa e Adams a equidade.",
+  "exp": "McClelland trata de realização, poder e afiliação. Alderfer propõe o ERG, Herzberg os dois fatores e Adams a equidade.",
   "t": "3",
   "dif": 1
  },
@@ -377,15 +377,15 @@
   "dif": 1
  },
  {
-  "q": "No Grid gerencial, de Blake e Mouton, o estilo que combina alta preocupação com as pessoas e baixa preocupação com a produção, produzindo clima agradável e poucos resultados, é o:",
+  "q": "Segundo o Grid gerencial, de Blake e Mouton, o estilo que combina alta preocupação com as pessoas e baixa preocupação com a produção, com clima agradável e poucos resultados, é o:",
   "opts": [
-   "country club (1,9)",
-   "autoridade-obediência (9,1)",
-   "gerência empobrecida (1,1)",
-   "equipe (9,9)"
+   "country club",
+   "autoridade-obediência",
+   "gerência empobrecida",
+   "equipe"
   ],
   "a": 0,
-  "exp": "O country club (1,9) foca nas pessoas. No 9,1 o foco é só a produção, no 1,1 há pouco de ambos e o 9,9 é o estilo ideal.",
+  "exp": "O country club foca nas pessoas. Na autoridade-obediência o foco é só a produção, na gerência empobrecida há pouco de ambos e a equipe é o estilo considerado ideal.",
   "t": "3",
   "dif": 2
  },
@@ -405,10 +405,10 @@
  {
   "q": "O líder que inspira uma visão de futuro, estimula a criatividade e dá atenção individual aos liderados, elevando os valores e a motivação da equipe, exerce liderança:",
   "opts": [
-   "transacional",
-   "autocrática",
-   "transformacional",
-   "legítima"
+   "transacional, baseada em troca e metas",
+   "autocrática, centrada nas decisões do líder",
+   "transformacional, voltada à mudança",
+   "legítima, baseada no cargo formal"
   ],
   "a": 2,
   "exp": "A liderança transformacional inspira e promove mudança. A transacional baseia-se em troca: recompensa e correção em troca do cumprimento de metas.",
@@ -418,10 +418,10 @@
  {
   "q": "Em uma reunião, os colegas seguem as orientações de uma servidora sobre orçamento por reconhecerem o seu conhecimento técnico. Segundo French e Raven, ela exerce poder:",
   "opts": [
-   "de referência",
+   "coercitivo (punição)",
    "de especialista",
-   "legítimo",
-   "coercitivo"
+   "legítimo (cargo)",
+   "de referência (admiração)"
   ],
   "a": 1,
   "exp": "Poder de especialista vem do conhecimento técnico. Poder de referência vem da admiração e da identificação com o líder, e o legítimo, do cargo.",
@@ -444,10 +444,10 @@
  {
   "q": "Uma universidade federal adota um novo sistema de processos eletrônicos e os servidores resistem por medo de errar. A reação mais adequada para reduzir a resistência à mudança é:",
   "opts": [
-   "impor o sistema, com punição para quem resistir",
-   "adiar a mudança até que ninguém demonstre receio",
-   "comunicar a mudança apenas após a implantação",
-   "explicar o motivo, treinar, ouvir dúvidas e envolver representantes de cada setor"
+   "impor o sistema por ordem de serviço, com punição para quem resistir",
+   "adiar a mudança por tempo indeterminado, até que ninguém demonstre receio",
+   "comunicar a mudança apenas após a implantação, para evitar discussões",
+   "explicar o motivo, treinar e ouvir as dúvidas dos servidores"
   ],
   "a": 3,
   "exp": "Resistência é natural, e é reduzida com comunicação clara, participação, treinamento e apoio. Imposição e silêncio aumentam o medo do desconhecido.",

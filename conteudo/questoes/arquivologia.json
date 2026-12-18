@@ -1,29 +1,29 @@
 [
  {
-  "q": "A passagem física de documentos do arquivo corrente para o arquivo intermediário é denominada:",
+  "q": "Ao ser recolhido ao arquivo permanente, o conjunto de documentos costuma ser acompanhado de:",
   "opts": [
-   "recolhimento",
-   "transferência",
-   "eliminação",
-   "arranjo"
+   "listagem de recolhimento ao arquivo permanente",
+   "termo de eliminação",
+   "edital de ciência",
+   "guia-fora de empréstimo"
   ],
-  "a": 1,
-  "exp": "Transferência vai do corrente ao intermediário. Recolhimento é a entrada no arquivo permanente, a troca que mais derruba o candidato.",
+  "a": 0,
+  "exp": "O recolhimento é formalizado por listagem de recolhimento. Termo e edital pertencem ao procedimento de eliminação, e a guia-fora marca documento emprestado na fase corrente.",
   "t": "4 e 7",
-  "dif": 1
+  "dif": 2
  },
  {
-  "q": "Os documentos do arquivo permanente são aqueles que possuem valor:",
+  "q": "Segundo a Lei 8.159/1991, os documentos de valor permanente dos arquivos públicos são:",
   "opts": [
-   "primário, de interesse exclusivo do produtor",
-   "administrativo, legal e fiscal",
-   "secundário, histórico, probatório e informativo",
-   "temporário, até o fim do prazo da TTD"
+   "inalienáveis e imprescritíveis",
+   "alienáveis, mas imprescritíveis",
+   "inalienáveis, mas sujeitos à eliminação após a TTD",
+   "prescritíveis após o prazo de guarda fixado na TTD"
   ],
-  "a": 2,
-  "exp": "Documentos permanentes têm valor secundário (histórico, probatório e informativo) e guarda definitiva. Valor administrativo, legal e fiscal é o valor primário.",
-  "t": "4 e 7",
-  "dif": 1
+  "a": 0,
+  "exp": "O art. 10 declara os documentos de valor permanente inalienáveis e imprescritíveis, e por isso não se eliminam. A TTD só serve para o que não tem guarda permanente.",
+  "t": "2",
+  "dif": 2
  },
  {
   "q": "Um processo de aposentadoria foi concluído e deixou de ser consultado com frequência, mas ainda deve ser guardado por prazo definido na tabela de temporalidade. Esse documento deve ser levado ao arquivo:",
@@ -41,10 +41,10 @@
  {
   "q": "Sobre a teoria das três idades, assinale a alternativa INCORRETA.",
   "opts": [
-   "O arquivo corrente reúne documentos de uso frequente, mantidos perto do setor produtor.",
-   "O arquivo intermediário guarda documentos que aguardam eliminação ou recolhimento.",
+   "O arquivo corrente reúne documentos de uso frequente, mantidos perto do setor produtor, para consulta administrativa.",
+   "O arquivo intermediário guarda documentos que aguardam eliminação ou recolhimento ao permanente.",
    "O arquivo permanente conserva documentos de valor secundário, que não são eliminados.",
-   "O arquivo intermediário reúne documentos de valor secundário, de interesse exclusivo da pesquisa."
+   "O arquivo intermediário guarda documentos de valor secundário, de interesse da pesquisa."
   ],
   "a": 3,
   "exp": "O valor do intermediário ainda é primário, em esgotamento. O valor secundário caracteriza o permanente. A pegadinha é trocar o valor de uma idade pelo da outra.",
@@ -54,7 +54,7 @@
  {
   "q": "A eliminação de documentos públicos, segundo a Lei 8.159/1991, depende de:",
   "opts": [
-   "decisão do chefe do setor produtor, sem outras formalidades",
+   "decisão do chefe do setor produtor, desde que a TTD preveja",
    "autorização da instituição arquivística pública, na sua esfera de competência",
    "aprovação do Conarq em todos os casos",
    "simples transferência para o arquivo intermediário"
@@ -143,12 +143,12 @@
   "dif": 2
  },
  {
-  "q": "Um setor guarda todas as folhas de ponto de seus servidores, organizadas em sequência por ano. Esse conjunto, formado por documentos de mesma espécie, constitui uma:",
+  "q": "Um setor guarda todas as folhas de ponto de seus servidores, organizadas em sequência por ano. Esse conjunto, formado por documentos de mesma espécie, constitui:",
   "opts": [
    "série documental",
-   "dossiê",
-   "biblioteca",
-   "coleção de museu"
+   "dossiê temático",
+   "fundo",
+   "coleção"
   ],
   "a": 0,
   "exp": "Série é a sequência de documentos de mesma espécie ou tipo. Dossiê agrupa por assunto ou pessoa, e não por espécie.",
@@ -158,10 +158,10 @@
  {
   "q": "Sobre arquivo, biblioteca e museu, é correto afirmar que:",
   "opts": [
-   "o arquivo reúne obras publicadas e o museu reúne objetos de arquivo",
+   "o arquivo reúne obras publicadas e o museu reúne objetos",
    "a biblioteca nasce da atividade de quem a produz e é orgânica",
    "o museu reúne objetos, e o arquivo reúne documentos orgânicos produzidos ou recebidos no exercício de atividades",
-   "o arquivo e a biblioteca reúnem documentos acumulados de forma orgânica"
+   "o arquivo e a biblioteca reúnem documentos orgânicos"
   ],
   "a": 2,
   "exp": "O arquivo é orgânico e decorre de atividades; a biblioteca reúne obras e o museu, objetos. A pegadinha é atribuir à biblioteca a organicidade do arquivo.",
@@ -223,10 +223,10 @@
  {
   "q": "Um requerente pediu a retirada de um documento já inserido em processo em andamento, e a autoridade autorizou, com registro do ato. Esse procedimento é denominado:",
   "opts": [
-   "desapensação",
+   "desapensação dos processos",
    "desentranhamento",
-   "juntada",
-   "desmembramento"
+   "juntada de documento",
+   "desmembramento do processo"
   ],
   "a": 1,
   "exp": "Desentranhar é retirar peça ou documento do processo. Desapensar é separar processos apensados; desmembrar é separar parte do processo para formar outro.",
@@ -236,10 +236,10 @@
  {
   "q": "Em relação ao protocolo, assinale a alternativa INCORRETA.",
   "opts": [
-   "Recebe, registra, distribui e controla a tramitação de documentos.",
-   "Atua, em regra, na fase corrente, no arquivo corrente.",
-   "No governo federal, o processo é identificado pelo Número Único de Protocolo.",
-   "Sua função principal é definir o destino final e os prazos de guarda dos documentos."
+   "Recebe, registra, distribui e controla a tramitação de documentos e processos.",
+   "Atua, em regra, na fase corrente, junto ao arquivo corrente do órgão.",
+   "No governo federal, o processo é identificado pelo Número Único de Protocolo (NUP).",
+   "Define o destino final e os prazos de guarda dos documentos."
   ],
   "a": 3,
   "exp": "Definir prazos e destino final é papel da avaliação (CPAD e TTD), não do protocolo.",
@@ -275,7 +275,7 @@
  {
   "q": "Na gestão documental, a ordem correta entre duas operações é:",
   "opts": [
-   "avaliar os documentos e, depois, classificá-los pelo plano",
+   "avaliar os documentos e, depois, classificá-los",
    "classificar os documentos pelo plano e, depois, avaliá-los para elaborar a TTD",
    "eliminar os documentos e, depois, classificá-los",
    "descrever os documentos e, depois, avaliá-los"
@@ -314,10 +314,10 @@
  {
   "q": "Segundo a Lei 8.159/1991, a gestão de documentos é o conjunto de procedimentos e operações técnicas referentes à produção, tramitação, uso, avaliação e arquivamento de documentos em fase:",
   "opts": [
-   "permanente, apenas",
+   "corrente e permanente, com ênfase na custódia",
    "corrente e intermediária",
-   "apenas intermediária",
-   "apenas corrente"
+   "intermediária e permanente, sem a fase corrente",
+   "apenas corrente, até o fim do uso administrativo"
   ],
   "a": 1,
   "exp": "A gestão atua nas fases corrente e intermediária, visando à eliminação ou ao recolhimento. A fase permanente é de custódia e difusão.",
@@ -329,8 +329,8 @@
   "opts": [
    "Conarq",
    "CPAD",
-   "SEI",
-   "Protocolo Geral"
+   "SIGAD",
+   "Arquivo Público Estadual"
   ],
   "a": 0,
   "exp": "O Conselho Nacional de Arquivos (Conarq) define a política nacional e é o órgão central do Sinar. A CPAD é comissão de cada instituição.",
@@ -354,9 +354,9 @@
   "q": "O levantamento da situação dos arquivos de uma instituição, feito antes de qualquer intervenção, que serve de base ao programa de gestão documental, é o:",
   "opts": [
    "diagnóstico",
-   "recolhimento",
    "arranjo",
-   "desentranhamento"
+   "classificação",
+   "recolhimento"
   ],
   "a": 0,
   "exp": "O diagnóstico levanta volume, estado, organização, instalações e pessoal. Intervir (eliminar ou reorganizar) vem depois.",
@@ -367,9 +367,9 @@
   "q": "No diagnóstico de arquivos, o volume documental costuma ser medido em:",
   "opts": [
    "metros lineares",
-   "quilos por caixa",
-   "número de pastas apenas",
-   "metros quadrados da sala"
+   "quilos de papel por caixa",
+   "número de folhas contadas uma a uma",
+   "metros quadrados da sala de guarda"
   ],
   "a": 0,
   "exp": "O volume é expresso em metros lineares, a extensão que os documentos ocupam na estante.",
@@ -444,10 +444,10 @@
  {
   "q": "Após microfilmar documentos conforme a lei, é correto afirmar que a eliminação dos originais:",
   "opts": [
-   "é vedada para todos os documentos",
-   "é obrigatória, sem exceção",
-   "pode ocorrer nos termos da lei, exceto para os de valor histórico (permanente)",
-   "pode ocorrer sem nenhuma autorização"
+   "é vedada para todos os documentos, sem exceção",
+   "é obrigatória, sem exceção, para reduzir o espaço",
+   "pode ocorrer, nos termos da lei, exceto para os de valor histórico (permanente)",
+   "pode ocorrer sem autorização, mesmo para os históricos"
   ],
   "a": 2,
   "exp": "A eliminação segue procedimento legal e não vale para documentos de valor histórico. Quem diz que todo original pode ser destruído erra.",
@@ -457,10 +457,10 @@
  {
   "q": "O sistema que aplica conceitos arquivísticos, como plano de classificação e TTD, à gestão de documentos digitais é o:",
   "opts": [
-   "GED, que sozinho garante a gestão arquivística",
+   "GED, que sozinho garante a gestão arquivística dos documentos",
    "SIGAD, modelado pelos requisitos do e-ARQ Brasil",
-   "OCR, que reconhece caracteres",
-   "emulador de formatos antigos"
+   "OCR, programa que reconhece caracteres em imagens digitalizadas",
+   "emulador de formatos antigos, usado na preservação digital"
   ],
   "a": 1,
   "exp": "O SIGAD incorpora regras arquivísticas, e o e-ARQ Brasil traz seus requisitos. GED sozinho não garante gestão arquivística.",
@@ -472,8 +472,8 @@
   "opts": [
    "emulação",
    "migração",
-   "autuação",
-   "apensação"
+   "higienização",
+   "microfilmagem"
   ],
   "a": 1,
   "exp": "Migração converte para formatos ou suportes atuais. Emulação recria o ambiente antigo para executar o formato antigo.",
@@ -496,10 +496,10 @@
  {
   "q": "Entre os fatores para a preservação de documentos em papel, o mais importante quanto ao clima é:",
   "opts": [
-   "a temperatura muito baixa",
-   "a estabilidade da temperatura e da umidade",
-   "a luz solar direta",
-   "a ausência total de ventilação"
+   "a temperatura muito baixa, mesmo que oscile ao longo do dia",
+   "a estabilidade de temperatura e umidade",
+   "a luz solar direta, que seca o papel",
+   "a ausência total de ventilação do depósito"
   ],
   "a": 1,
   "exp": "As oscilações fazem o papel dilatar e contrair. Luz solar direta e ar parado prejudicam, e não é o frio que decide.",

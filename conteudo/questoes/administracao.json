@@ -15,7 +15,7 @@
  {
   "q": "Uma universidade organizou seus setores em Compras, Gestão de Pessoas e Finanças, agrupando as atividades pela função que cada setor exerce. O critério de departamentalização adotado foi o:",
   "opts": [
-   "funcional",
+   "funcional, por atividade exercida",
    "geográfico",
    "por clientela",
    "por processo"
@@ -28,9 +28,9 @@
  {
   "q": "A universidade criou uma unidade administrativa completa em cada um dos seus campi, cada uma responsável pelos serviços da sua localidade. Esse agrupamento é a departamentalização:",
   "opts": [
-   "por produto ou serviço",
-   "por clientela",
-   "por tempo (turno)",
+   "por produto ou serviço entregue",
+   "por clientela atendida",
+   "por tempo, em turnos de trabalho",
    "geográfica (territorial)"
   ],
   "a": 3,
@@ -55,7 +55,7 @@
   "q": "Um servidor responde, ao mesmo tempo, ao chefe da sua área funcional e ao gerente do projeto em que está alocado. Essa dupla subordinação caracteriza a estrutura:",
   "opts": [
    "linear",
-   "matricial",
+   "matricial, com chefia dupla",
    "funcional",
    "por projetos"
   ],
@@ -67,10 +67,10 @@
  {
   "q": "Quando a amplitude de controle (de comando) dos gestores é larga, ou seja, cada chefe supervisiona muitos subordinados diretamente, a estrutura tende a ser:",
   "opts": [
-   "achatada, com poucos níveis hierárquicos",
-   "alta, com muitos níveis hierárquicos",
-   "matricial, com dupla subordinação",
-   "informal, sem organograma"
+   "achatada, com poucos níveis",
+   "alta, com muitos níveis hierárquicos intermediários",
+   "matricial, com dupla subordinação dos servidores",
+   "informal, sem organograma e sem hierarquia"
   ],
   "a": 0,
   "exp": "Amplitude larga reduz a necessidade de níveis intermediários e gera estrutura achatada. É a amplitude estreita que produz estrutura alta.",
@@ -80,10 +80,10 @@
  {
   "q": "Sobre estrutura e organização, assinale a alternativa INCORRETA.",
   "opts": [
-   "A organização informal nasce das relações pessoais e não aparece no organograma oficial.",
-   "No linha-staff, o staff assessora a linha, sem exercer comando sobre ela.",
-   "Na estrutura funcional, o subordinado pode receber ordens de vários chefes especialistas.",
-   "Ao delegar uma tarefa, o chefe transfere a responsabilidade final ao subordinado e deixa de responder por ela."
+   "A organização informal nasce das relações pessoais entre os servidores e não aparece no organograma oficial da instituição.",
+   "No linha-staff, o staff assessora a linha com conhecimento especializado, sem exercer comando sobre ela.",
+   "Na estrutura funcional, o subordinado pode receber ordens de vários chefes especialistas, cada um em sua área.",
+   "Ao delegar, o chefe transfere a responsabilidade final ao subordinado e deixa de responder."
   ],
   "a": 3,
   "exp": "A delegação repassa a autoridade para executar, mas a responsabilidade final continua com quem delegou. As demais afirmações estão corretas.",
@@ -93,10 +93,10 @@
  {
   "q": "Uma organização atua em ambiente muito instável, com mudanças frequentes e necessidade de respostas rápidas. Entre os modelos abaixo, o mais adequado a esse cenário é a organização:",
   "opts": [
-   "mecanicista, com regras detalhadas e decisões centralizadas",
-   "burocrática, com hierarquia rígida e normas escritas",
-   "orgânica, flexível, com comunicação horizontal e decisões descentralizadas",
-   "funcional, com especialistas que mandam cada um na sua área"
+   "mecanicista, com regras detalhadas, decisões centralizadas e hierarquia rígida",
+   "burocrática, com hierarquia rígida, normas escritas e impessoalidade nas relações",
+   "orgânica, flexível e com decisões descentralizadas",
+   "funcional, com especialistas que mandam cada um na sua área de atuação"
   ],
   "a": 2,
   "exp": "A organização orgânica serve a ambientes instáveis; a mecanicista (burocrática) serve a ambientes estáveis. A pegadinha é trocar os dois modelos.",
@@ -134,8 +134,8 @@
   "opts": [
    "estratégico",
    "operacional",
-   "institucional",
-   "tático"
+   "normativo",
+   "tático, de médio prazo"
   ],
   "a": 3,
   "exp": "O planejamento tático é feito pelas gerências, para uma área e em médio prazo. O estratégico é da cúpula e abrange a organização toda; o operacional é de curto prazo e focado em tarefas.",
@@ -145,10 +145,10 @@
  {
   "q": "Na teoria da burocracia, Max Weber defende que a organização se baseie na autoridade:",
   "opts": [
-   "tradicional, fundada nos costumes e na herança",
-   "carismática, fundada nas qualidades pessoais do líder",
-   "racional-legal, fundada em regras escritas e cargos impessoais",
-   "informal, fundada nas amizades do grupo"
+   "tradicional, fundada nos costumes, na tradição e na herança do poder",
+   "carismática, fundada nas qualidades pessoais e na devoção ao líder",
+   "racional-legal, fundada em regras escritas",
+   "informal, fundada nas amizades e na confiança do grupo"
   ],
   "a": 2,
   "exp": "A burocracia usa a dominação racional-legal. As formas tradicional e carismática também foram descritas por Weber, mas não são a base do modelo burocrático.",
@@ -172,9 +172,9 @@
   "q": "Um órgão público cumpriu todas as metas fixadas para o ano, mas, para isso, consumiu muito mais recursos do que o necessário. Pode-se afirmar que o órgão foi:",
   "opts": [
    "eficaz, mas pouco eficiente",
-   "eficiente, mas ineficaz",
-   "eficiente e eficaz",
-   "nem eficiente nem eficaz"
+   "eficiente, mas ineficaz quanto às metas fixadas",
+   "eficiente e eficaz, com uso adequado dos recursos",
+   "nem eficiente nem eficaz, pois houve desperdício"
   ],
   "a": 0,
   "exp": "Eficácia é alcançar os objetivos (fins); eficiência é usar bem os recursos (meios). Aqui as metas foram cumpridas, mas houve desperdício. Efetividade seria a mudança duradoura na realidade.",
@@ -223,10 +223,10 @@
  {
   "q": "Sobre as teorias da administração, assinale a alternativa INCORRETA.",
   "opts": [
-   "Weber propôs, como modelo de burocracia, a administração fundada na liderança carismática e nas relações informais.",
-   "Taylor estudou tempos e movimentos para aumentar a produtividade na execução das tarefas.",
-   "Mayo, a partir da experiência de Hawthorne, destacou a importância dos grupos informais.",
-   "Simon formulou a ideia de racionalidade limitada no processo de decisão."
+   "Weber propôs a burocracia fundada na liderança carismática e nas relações informais.",
+   "Taylor estudou tempos e movimentos para aumentar a produtividade na execução das tarefas operacionais.",
+   "Mayo, a partir da experiência de Hawthorne, destacou a importância dos grupos informais no trabalho.",
+   "Simon formulou a ideia de racionalidade limitada no processo de tomada de decisão."
   ],
   "a": 0,
   "exp": "A burocracia de Weber assenta-se em regras escritas, formalismo e impessoalidade (autoridade racional-legal), não em relações informais. As demais associações estão corretas.",
@@ -239,7 +239,7 @@
    "TO BE",
    "SIPOC",
    "benchmarking",
-   "AS IS"
+   "AS IS (situação atual)"
   ],
   "a": 3,
   "exp": "AS IS é \"como é hoje\"; TO BE é \"como será\", o desenho melhorado. A rotina é mapear o AS IS, desenhar o TO BE, implantar e monitorar.",
@@ -262,10 +262,10 @@
  {
   "q": "Na estrutura de uma universidade, é exemplo de processo de apoio, e não finalístico:",
   "opts": [
-   "o ensino de graduação",
+   "o ensino de graduação e de pós-graduação",
    "a compra de material de escritório",
-   "a pesquisa científica",
-   "a extensão universitária"
+   "a pesquisa científica desenvolvida nos laboratórios",
+   "a extensão universitária junto à comunidade"
   ],
   "a": 1,
   "exp": "Os processos finalísticos entregam valor ao cidadão (ensino, pesquisa e extensão). Compras e RH sustentam os demais, por isso são de apoio.",
@@ -288,10 +288,10 @@
  {
   "q": "Em um fluxograma de processo, o losango é usado, em regra, para representar:",
   "opts": [
-   "o início ou o fim do processo",
-   "uma atividade a ser executada",
-   "um documento arquivado",
-   "uma decisão, com saídas do tipo sim e não"
+   "o início ou o fim do processo mapeado",
+   "uma atividade a ser executada pela equipe",
+   "um documento arquivado ao fim da etapa",
+   "uma decisão, com saídas sim e não"
   ],
   "a": 3,
   "exp": "Oval é início e fim; retângulo é atividade; losango é decisão. Em BPMN, a decisão é chamada de gateway.",
@@ -301,10 +301,10 @@
  {
   "q": "A gestão por processos diferencia-se da gestão puramente funcional porque:",
   "opts": [
-   "otimiza o desempenho de cada área separadamente, sem preocupação com as demais",
-   "concentra as decisões em um único departamento especializado",
-   "observa o fluxo de ponta a ponta, atravessando as áreas, com foco no resultado entregue ao cliente",
-   "dispensa indicadores, por se basear apenas na experiência dos chefes"
+   "otimiza o desempenho de cada área separadamente, sem preocupação com o resultado das demais",
+   "concentra todas as decisões em um único departamento especializado da organização",
+   "observa o fluxo de ponta a ponta, atravessando as áreas, com foco no cliente",
+   "dispensa indicadores, por se basear apenas na experiência e na intuição dos chefes"
   ],
   "a": 2,
   "exp": "Na gestão funcional cada área otimiza a sua parte (os silos). Na gestão por processos, o olhar é o do fluxo completo, do fornecedor ao cliente, e há dono do processo e indicadores.",
@@ -327,7 +327,7 @@
  {
   "q": "Entre os gurus da qualidade, é associado à ideia de \"zero defeito\" e de \"fazer certo da primeira vez\":",
   "opts": [
-   "Crosby",
+   "Philip Crosby",
    "Juran",
    "Feigenbaum",
    "Ishikawa"
@@ -343,7 +343,7 @@
    "diagrama de Ishikawa",
    "histograma",
    "gráfico de controle",
-   "5W2H"
+   "5W2H (plano de ação)"
   ],
   "a": 3,
   "exp": "O 5W2H (what, why, where, when, who, how, how much) organiza o plano de ação. É comum a banca trocá-lo por ferramentas de análise de causas.",
@@ -353,10 +353,10 @@
  {
   "q": "No programa 5S, o senso de Seiton, que significa \"um lugar para cada coisa e cada coisa em seu lugar\", é o senso de:",
   "opts": [
-   "utilização",
-   "limpeza",
+   "utilização, separando o útil do inútil",
+   "limpeza do ambiente de trabalho",
    "organização (ordenação)",
-   "disciplina"
+   "disciplina e cumprimento das regras"
   ],
   "a": 2,
   "exp": "Seiri é utilização (separar o útil do inútil); Seiton é organização; Seiso é limpeza; Seiketsu é padronização; Shitsuke é disciplina.",
@@ -366,10 +366,10 @@
  {
   "q": "Uma equipe quer descobrir as causas dos atrasos na emissão de certidões e as agrupa em método, mão de obra, máquina, material, meio ambiente e medida. A ferramenta mais adequada é o diagrama de:",
   "opts": [
-   "Pareto",
+   "Pareto, com ordem decrescente de frequência",
    "Ishikawa (espinha de peixe)",
-   "dispersão",
-   "controle"
+   "dispersão, relacionando duas variáveis",
+   "controle, com limites superior e inferior"
   ],
   "a": 1,
   "exp": "O diagrama de causa e efeito, de Ishikawa, organiza as causas em categorias, os 6M. O de dispersão verifica a relação entre duas variáveis.",
@@ -379,7 +379,7 @@
  {
   "q": "Em uma melhoria feita com o ciclo PDCA, a verificação mostrou que a meta foi atingida. O passo seguinte, na fase Act, é:",
   "opts": [
-   "padronizar o procedimento e reiniciar o ciclo",
+   "padronizar o procedimento que deu certo e reiniciar o ciclo",
    "descartar o plano e redefinir a meta desde o início",
    "aplicar o plano novamente, dispensando a verificação",
    "coletar novamente os dados para comparar com a meta"
@@ -394,7 +394,7 @@
   "opts": [
    "apenas I e II",
    "apenas I e III",
-   "I, II e III",
+   "as três afirmações, I, II e III",
    "apenas II e III"
   ],
   "a": 3,
@@ -405,10 +405,10 @@
  {
   "q": "A norma ISO 9001 estabelece requisitos para um:",
   "opts": [
-   "processo de auditoria contábil, com certificação do balanço",
-   "sistema de gestão ambiental, com certificação do produto",
-   "sistema de gestão da qualidade, com certificação da organização",
-   "sistema de gestão de projetos, com certificação do gerente"
+   "processo de auditoria contábil, com certificação do balanço patrimonial anual",
+   "sistema de gestão ambiental, com certificação do produto final",
+   "sistema de gestão da qualidade, que certifica a organização",
+   "sistema de gestão de projetos, com certificação do gerente de projetos"
   ],
   "a": 2,
   "exp": "A ISO 9001 trata do sistema de gestão da qualidade e certifica a organização, não o produto. A pegadinha é achar que o selo atesta cada produto.",
@@ -418,10 +418,10 @@
  {
   "q": "O que distingue um projeto de uma operação de rotina é o fato de o projeto ser:",
   "opts": [
-   "contínuo e repetitivo",
+   "contínuo e repetitivo, como o atendimento diário",
    "temporário e gerar um resultado único",
-   "permanente e gerar o mesmo resultado",
-   "contínuo e gerar resultado único"
+   "permanente e gerar sempre o mesmo resultado",
+   "contínuo e gerar um resultado único para a instituição"
   ],
   "a": 1,
   "exp": "Projeto tem início e fim e entrega produto, serviço ou resultado único. Operação é contínua e repetitiva, como o atendimento diário.",
@@ -429,7 +429,7 @@
   "dif": 1
  },
  {
-  "q": "As três restrições clássicas de um projeto (restrição tripla), que afetam a qualidade, são:",
+  "q": "As três restrições clássicas (tríplice restrição) de um projeto (restrição tripla), que afetam a qualidade, são:",
   "opts": [
    "escopo, prazo e custo",
    "escopo, risco e comunicação",
@@ -457,10 +457,10 @@
  {
   "q": "A estrutura analítica do projeto (EAP) tem a finalidade de:",
   "opts": [
-   "mostrar as atividades em barras ao longo do tempo",
-   "indicar a sequência mais longa de atividades",
-   "decompor o escopo em partes menores, até os pacotes de trabalho",
-   "registrar as lições aprendidas ao final"
+   "mostrar as atividades em barras ao longo do calendário do projeto",
+   "indicar a sequência mais longa de atividades dependentes",
+   "decompor o escopo em pacotes de trabalho",
+   "registrar as lições aprendidas ao final do projeto"
   ],
   "a": 2,
   "exp": "A EAP mostra o que será entregue, sem datas nem responsáveis. As barras no tempo são do gráfico de Gantt; a sequência mais longa é o caminho crítico.",
@@ -470,10 +470,10 @@
  {
   "q": "O caminho crítico de um projeto corresponde à:",
   "opts": [
-   "sequência mais curta de atividades, com maior folga",
-   "sequência mais longa de atividades, que define a duração mínima do projeto",
-   "lista de riscos de maior impacto negativo",
-   "relação das atividades de maior custo"
+   "sequência mais curta de atividades, com maior folga no cronograma",
+   "sequência mais longa de atividades, que define a duração mínima",
+   "lista de riscos de maior impacto negativo sobre o projeto",
+   "relação das atividades de maior custo no orçamento"
   ],
   "a": 1,
   "exp": "As atividades do caminho crítico têm folga zero: o atraso de qualquer uma delas atrasa o projeto inteiro. A pegadinha é achar que o caminho crítico é o mais curto.",
@@ -499,7 +499,7 @@
    "preditiva (cascata)",
    "burocrática",
    "por quantidade",
-   "ágil"
+   "ágil (adaptativa)"
   ],
   "a": 3,
   "exp": "Nas metodologias ágeis, o planejamento é adaptativo, a entrega é incremental e a mudança é bem-vinda. Na preditiva, planeja-se em detalhe no início e a mudança é controlada.",
@@ -509,10 +509,10 @@
  {
   "q": "Sobre os grupos de processos do PMBOK (6ª edição), assinale a alternativa INCORRETA.",
   "opts": [
-   "O monitoramento e controle ocorre durante todo o projeto.",
-   "O encerramento formaliza a aceitação e registra as lições aprendidas.",
-   "Os grupos são fases do ciclo de vida, que ocorrem uma única vez, em sequência rígida.",
-   "O planejamento define escopo, cronograma, custos e riscos."
+   "O monitoramento e controle ocorre durante todo o projeto, acompanhando o previsto e o realizado.",
+   "O encerramento formaliza a aceitação e registra as lições aprendidas do projeto.",
+   "Os grupos são fases do ciclo de vida, ocorrendo uma só vez, em sequência rígida.",
+   "O planejamento define escopo, cronograma, custos e riscos do projeto."
   ],
   "a": 2,
   "exp": "Os grupos de processos não são fases: repetem-se e se sobrepõem dentro de cada fase do ciclo de vida. As demais afirmações estão corretas.",

@@ -2,10 +2,10 @@
  {
   "q": "Na classificação de materiais pela curva ABC, os itens são ordenados de acordo com o:",
   "opts": [
-   "grau de criticidade para a operação",
+   "grau de criticidade do item para o funcionamento da operação",
    "prazo de validade de cada item",
    "valor de consumo (consumo multiplicado pelo preço unitário)",
-   "risco de acidente no manuseio"
+   "risco de acidente no manuseio e na estocagem do item"
   ],
   "a": 2,
   "exp": "A curva ABC trata do valor. Criticidade é o critério do XYZ, perecibilidade e periculosidade são outros critérios; a armadilha é confundir ABC com importância operacional.",
@@ -16,9 +16,9 @@
   "q": "Na classificação XYZ, entendida como critério de criticidade, o material classe Z é aquele que:",
   "opts": [
    "tem criticidade baixa: sua falta causa pouco prejuízo",
-   "concentra a maior parte do valor consumido",
+   "concentra a maior parte do valor consumido no ano",
    "é perecível e deve ser usado primeiro",
-   "tem criticidade alta: sua falta para a operação e não há substituto"
+   "tem criticidade alta: sem ele a operação para"
   ],
   "a": 3,
   "exp": "Z é o mais crítico; X é o menos crítico. Quem inverte Z e X erra a questão. Concentrar valor é característica da classe A da curva ABC.",
@@ -28,8 +28,8 @@
  {
   "q": "Em um almoxarifado, um parafuso de baixo preço, de uso pouco frequente, tem fornecedor único e sua falta pararia a linha de atendimento da unidade. Esse item deve ser tratado como:",
   "opts": [
-   "de alta criticidade, ainda que possa ser classe C na curva ABC",
-   "classe A, porque é importante para a operação",
+   "de alta criticidade, mesmo sendo de baixo valor",
+   "classe A, porque é importante para a operação do setor",
    "de baixa criticidade, porque seu preço é baixo",
    "material permanente, porque dura bastante"
   ],
@@ -67,9 +67,9 @@
  {
   "q": "O CATMAT, utilizado no governo federal, é:",
   "opts": [
-   "o catálogo de materiais, com descrição padronizada e código de cada item",
-   "o sistema de cadastro unificado de fornecedores",
-   "o catálogo de serviços contratados pela Administração",
+   "o catálogo de materiais, com descrição e código padronizados",
+   "o sistema federal de cadastro unificado de fornecedores",
+   "o catálogo de serviços e contratos firmados pela Administração",
    "o registro de bens permanentes tombados"
   ],
   "a": 0,
@@ -93,8 +93,8 @@
  {
   "q": "A padronização de materiais tem como principal objetivo:",
   "opts": [
-   "atribuir um código único a cada item do catálogo",
-   "descrever o item com medidas e normas técnicas",
+   "atribuir um código único a cada item do catálogo federal",
+   "descrever o item com medidas, composição e normas técnicas",
    "reduzir a variedade de itens, escolhendo modelos e marcas-padrão",
    "separar os itens perigosos dos itens comuns"
   ],
@@ -106,10 +106,10 @@
  {
   "q": "A atribuição de um código único a cada material, que pode ser representado por código de barras, tem como principal vantagem:",
   "opts": [
-   "aumentar o estoque de segurança de todos os itens",
-   "identificar o item sem depender de nomes diferentes, evitando erros e duplicidade",
-   "dispensar a pesquisa de preços na compra",
-   "transformar material de consumo em permanente"
+   "aumentar o estoque de segurança e o giro de todos os itens",
+   "evitar erros e duplicidade na identificação do item pelo código",
+   "dispensar a pesquisa de preços e a especificação na compra",
+   "transformar material de consumo em material permanente"
   ],
   "a": 1,
   "exp": "A codificação identifica pelo código, e não pelo nome, e evita que o mesmo item seja registrado várias vezes. Ela não altera estoque nem natureza do material.",
@@ -255,17 +255,17 @@
    "625 unidades"
   ],
   "a": 2,
-  "exp": "Es = 25 × 6 = 150. Somar ou subtrair os números em vez de multiplicar não tem sentido na fórmula.",
+  "exp": "Es = consumo médio × tempo de atraso tolerado = 25 × 6 = 150. Somar ou subtrair os números (31 ou 19) é erro; a fórmula multiplica.",
   "t": "3",
   "dif": 2
  },
  {
   "q": "Quanto aos métodos de avaliação de estoque, é correto afirmar que:",
   "opts": [
-   "o PEPS não é aceito pela legislação fiscal brasileira",
-   "o UEPS é o único método aceito pela legislação fiscal",
-   "o UEPS não é aceito pela legislação fiscal brasileira, enquanto o PEPS e o custo médio são aceitos",
-   "nenhum dos três métodos é aceito pela legislação fiscal"
+   "o PEPS não é aceito pela legislação fiscal brasileira, mas o UEPS e o custo médio são",
+   "o UEPS é o único método aceito pela legislação fiscal brasileira",
+   "o UEPS não é aceito pela legislação fiscal, ao contrário do PEPS e do custo médio",
+   "o custo médio ponderado é o único método não aceito pela legislação fiscal"
   ],
   "a": 2,
   "exp": "O UEPS (LIFO) não é aceito; PEPS e custo médio ponderado são aceitos. A armadilha é trocar PEPS por UEPS.",
@@ -275,13 +275,13 @@
  {
   "q": "Sobre o inventário rotativo (cíclico), assinale a afirmativa correta.",
   "opts": [
-   "Conta todos os itens em data única do ano, com o almoxarifado parado.",
-   "Conta apenas os itens de classe C, que são a maioria.",
-   "É realizado somente quando há suspeita de desvio de material.",
-   "Conta partes do estoque ao longo do ano, sem parar a operação, e conta mais vezes os itens de classe A."
+   "Conta todos os itens em data única do ano, com o almoxarifado parado para a contagem.",
+   "Conta apenas os itens de classe C, que são a maioria dos itens do estoque.",
+   "É realizado somente quando há suspeita de desvio ou de perda de material.",
+   "Conta partes do estoque ao longo do ano, sem parar a operação."
   ],
   "a": 3,
-  "exp": "O rotativo conta por partes e dá mais frequência aos itens A, de maior valor. A contagem geral de todos os itens em data definida é o inventário geral (periódico).",
+  "exp": "O rotativo conta por partes, sem parar a operação, e dá mais frequência aos itens A, de maior valor. A contagem de todos os itens em data definida é o inventário geral (periódico).",
   "t": "3",
   "dif": 3
  },
@@ -338,12 +338,12 @@
   "dif": 2
  },
  {
-  "q": "Um órgão contrata, sem licitação, uma empresa que é a única fornecedora exclusiva do equipamento de que precisa, pois a competição é inviável. Essa hipótese é de:",
+  "q": "Um órgão contrata, sem licitação, a única empresa que fornece o equipamento de que precisa, pois a competição é inviável. Essa hipótese é de:",
   "opts": [
    "inexigibilidade de licitação",
-   "dispensa de licitação",
-   "pregão eletrônico",
-   "concurso público"
+   "dispensa de licitação por emergência",
+   "pregão eletrônico para bens comuns",
+   "concurso para escolha de trabalho técnico"
   ],
   "a": 0,
   "exp": "Na inexigibilidade a competição é inviável, como na exclusividade do fornecedor. Na dispensa a licitação seria possível, mas a lei a dispensa (valor baixo, emergência).",
@@ -353,9 +353,9 @@
  {
   "q": "Sobre o sistema de registro de preços, é correto afirmar que:",
   "opts": [
-   "a Administração fica obrigada a comprar toda a quantidade registrada",
-   "só pode ser usado para venda de bens inservíveis",
-   "os preços ficam registrados em ata, mas a Administração não é obrigada a comprar a quantidade estimada",
+   "a Administração fica obrigada a comprar toda a quantidade registrada na ata",
+   "só pode ser usado para venda de bens inservíveis da Administração",
+   "registra preços em ata, sem obrigar a Administração a comprar tudo",
    "dispensa qualquer procedimento prévio de seleção de fornecedores"
   ],
   "a": 2,
@@ -366,9 +366,9 @@
  {
   "q": "A pesquisa de preços é etapa do planejamento da contratação. Para estimar o valor com segurança, ela deve:",
   "opts": [
-   "depender de uma única cotação do fornecedor preferido",
+   "depender de uma única cotação, a do fornecedor de confiança do setor",
    "usar várias fontes, como painéis de preços, contratações similares e fornecedores",
-   "ser dispensada nas compras de menor valor sempre",
+   "ser sempre dispensada nas compras de menor valor",
    "ser feita apenas depois de assinado o contrato"
   ],
   "a": 1,
@@ -395,7 +395,7 @@
    "a maior agilidade para atender necessidades locais urgentes",
    "a autonomia de cada unidade para escolher fornecedor",
    "a eliminação do planejamento e da pesquisa de preços",
-   "o ganho de escala e a padronização, com tendência a menores preços"
+   "o ganho de escala e a padronização dos itens, com menores preços"
   ],
   "a": 3,
   "exp": "A compra centralizada ganha em escala e padronização. Agilidade para necessidades locais é vantagem da compra descentralizada.",
@@ -403,7 +403,7 @@
   "dif": 2
  },
  {
-  "q": "Observe as afirmativas sobre compras públicas na Lei 14.133/2021. I. Inexigibilidade ocorre quando a competição é inviável. II. A tomada de preços continua sendo modalidade para obras de menor valor. III. Dispensa ocorre quando a licitação seria possível, mas a lei a dispensa. Está correto o que se afirma em:",
+  "q": "Observe as afirmativas sobre licitações na Lei 14.133/2021. I. A concorrência abrange obras e serviços especiais de engenharia. II. O leilão é a modalidade usada para comprar bens comuns. III. O concurso escolhe trabalho técnico, científico ou artístico. Está correto o que se afirma em:",
   "opts": [
    "I e II, apenas",
    "II e III, apenas",
@@ -411,7 +411,7 @@
    "I, II e III"
   ],
   "a": 2,
-  "exp": "A afirmativa II é falsa: tomada de preços e convite não existem na Lei 14.133. A I e a III descrevem corretamente inexigibilidade e dispensa.",
+  "exp": "A II é falsa: o leilão serve para vender (alienar) bens; bens comuns são comprados por pregão. A I e a III descrevem corretamente a concorrência e o concurso.",
   "t": "4-6",
   "dif": 3
  },
@@ -432,25 +432,25 @@
   "q": "No almoxarifado, o cotejo documental, feito na chegada do material, consiste em comparar a nota fiscal com:",
   "opts": [
    "o inventário geral do ano anterior",
-   "o código de barras dos itens já estocados",
+   "o código de barras dos itens já estocados no almoxarifado",
    "a lista de materiais perigosos do setor",
-   "a nota de empenho (ou o pedido), conferindo fornecedor, item, quantidade e preço"
+   "a nota de empenho ou o pedido de compra feito ao fornecedor"
   ],
   "a": 3,
-  "exp": "A nota fiscal (do fornecedor) é confrontada com a nota de empenho (da Administração). Fornecedor, item, quantidade e preço precisam bater.",
+  "exp": "A nota fiscal (do fornecedor) é confrontada com a nota de empenho (da Administração) ou o pedido: fornecedor, item, quantidade e preço precisam bater.",
   "t": "7-10",
   "dif": 2
  },
  {
   "q": "Ao receber uma remessa em que veio quantidade superior à que foi pedida e empenhada, o almoxarife deve:",
   "opts": [
-   "recusar ou devolver o excedente, recebendo apenas o contratado",
+   "recusar ou devolver o excedente",
    "receber tudo e alterar a nota de empenho",
    "receber o excedente e reduzir o pedido seguinte",
    "descartar o excedente sem registro"
   ],
   "a": 0,
-  "exp": "Quantidade a mais é recusada ou devolvida; não se altera o empenho para acomodar o excesso. Quantidade a menos é recebida com registro da falta.",
+  "exp": "Quantidade a mais é recusada ou devolvida, recebendo-se apenas o contratado; não se altera o empenho para acomodar o excesso. Quantidade a menos é recebida com registro da falta.",
   "t": "7-10",
   "dif": 1
  },
@@ -471,7 +471,7 @@
   "q": "Na armazenagem de materiais, é prática recomendada:",
   "opts": [
    "guardar os materiais mais pesados nas prateleiras mais altas",
-   "guardar os materiais perigosos e inflamáveis separados, em local adequado",
+   "guardar perigosos e inflamáveis separados, em local adequado",
    "reduzir os corredores para ampliar o espaço de estocagem",
    "guardar os itens de maior saída nos fundos do galpão"
   ],
@@ -496,13 +496,13 @@
  {
   "q": "Na Lei 14.133/2021, o recebimento definitivo do objeto contratado ocorre:",
   "opts": [
-   "após a verificação de qualidade e quantidade e a emissão do aceite, por servidor ou comissão",
-   "logo após a entrega, apenas com a assinatura do transportador",
-   "antes da entrega, com base na nota de empenho",
+   "após verificar qualidade e quantidade e dar o aceite formal do objeto",
+   "logo após a entrega, apenas com a assinatura do transportador na nota",
+   "antes da entrega, com base apenas na nota de empenho emitida",
    "só depois de transcorrido o prazo de validade do material"
   ],
   "a": 0,
-  "exp": "O provisório é a verificação inicial logo após a entrega; o definitivo só vem depois de conferidas qualidade e quantidade e dado o aceite. O recebimento não afasta a responsabilidade do contratado por vícios posteriores.",
+  "exp": "O provisório é a verificação inicial logo após a entrega; o definitivo só vem depois de conferidas qualidade e quantidade e dado o aceite, por servidor ou comissão. O recebimento não afasta a responsabilidade do contratado por vícios posteriores.",
   "t": "7-10",
   "dif": 3
  },
