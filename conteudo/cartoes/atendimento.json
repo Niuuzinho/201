@@ -2,201 +2,481 @@
  {
   "f": "Quem é o **cliente externo** e o **cliente interno**?",
   "v": "Externo: usuário/cidadão que procura o serviço. Interno: colegas e setores que dependem do seu trabalho. Os dois merecem o mesmo cuidado.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Externo é o cidadão que procura o serviço; interno são colegas e setores que dependem do seu trabalho",
+   "Externo são os colegas de outros setores; interno é o cidadão que procura o serviço",
+   "Externo é o servidor terceirizado; interno é o servidor efetivo do órgão",
+   "Externo é quem atende presencialmente; interno é quem atende por telefone"
+  ],
+  "a": 0
  },
  {
   "f": "**Presteza × eficiência**",
   "v": "Presteza = disposição e **rapidez** para ajudar. Eficiência = fazer **certo**, sem desperdício de tempo e recursos.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Presteza é fazer certo, sem desperdício; eficiência é disposição e rapidez para ajudar",
+   "Presteza é disposição e rapidez para ajudar; eficiência é fazer certo, sem desperdício",
+   "Presteza é reserva sobre o caso; eficiência é paciência com quem está nervoso",
+   "Presteza é falar sem jargão; eficiência é ir direto ao assunto"
+  ],
+  "a": 1
  },
  {
   "f": "**Discrição × sigilo**",
   "v": "Discrição = postura de **reserva** (não expor o caso). Sigilo = **dever** de não revelar informação protegida.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Discrição é o dever de não revelar informação protegida; sigilo é postura de reserva",
+   "Discrição é falar sem jargão; sigilo é ir direto ao assunto",
+   "Discrição é postura de reserva; sigilo é o dever de não revelar informação protegida",
+   "Discrição é paciência com reclamação; sigilo é rapidez no atendimento"
+  ],
+  "a": 2
  },
  {
   "f": "**Cortesia × simpatia**",
   "v": "Cortesia = educação **devida a todos**. Simpatia = afinidade pessoal, que não pode definir quem é bem atendido.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Cortesia é afinidade pessoal com o usuário; simpatia é educação devida a todos",
+   "Cortesia é reservada a quem trata bem o servidor; simpatia é devida a todos",
+   "Cortesia é vontade real de resolver; simpatia é rapidez para atender",
+   "Cortesia é educação devida a todos; simpatia é afinidade pessoal, que não pode definir quem é bem atendido"
+  ],
+  "a": 3
  },
  {
   "f": "**Empatia × simpatia × pena**",
   "v": "Empatia = entender a situação do outro, sem perder a objetividade. Simpatia = agrado/afinidade. Pena = olhar de cima, com dó.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Empatia é sentir dó do outro e olhar de cima",
+   "Empatia é tratar com agrado quem tem afinidade com o servidor",
+   "Empatia é entender a situação do outro, sem perder a objetividade",
+   "Empatia é ir direto ao assunto, sem se importar com a situação do outro"
+  ],
+  "a": 2
  },
  {
   "f": "**Tolerância × permissividade**",
   "v": "Tolerância é paciência. **Não** é aceitar ofensa ou desrespeito: nesse caso, avise que só continua com respeito e acione a chefia.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Tolerância é paciência, mas não significa aceitar ofensa ou desrespeito",
+   "Tolerância é aceitar qualquer ofensa para evitar conflito",
+   "Tolerância é encerrar o atendimento ao primeiro sinal de irritação",
+   "Tolerância é ceder ao cidadão para atendê-lo fora das regras"
+  ],
+  "a": 0
  },
  {
   "f": "Atributo: \"falou sem termos técnicos\"",
   "v": "**Comunicabilidade**: falar de modo claro, sem gíria nem jargão.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Objetividade",
+   "Cortesia",
+   "Interesse",
+   "Comunicabilidade"
+  ],
+  "a": 3
  },
  {
   "f": "Atributo: \"atendeu imediatamente\"",
   "v": "**Presteza**.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Eficiência",
+   "Presteza",
+   "Atenção",
+   "Tolerância"
+  ],
+  "a": 1
  },
  {
   "f": "Atributo: \"não comentou o caso na copa\"",
   "v": "**Discrição**.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Objetividade",
+   "Discrição",
+   "Empatia",
+   "Cortesia"
+  ],
+  "a": 1
  },
  {
   "f": "Atributo: \"largou o celular e olhou para quem falava\"",
   "v": "**Atenção**: foco total na pessoa.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Presteza",
+   "Interesse",
+   "Apresentação",
+   "Atenção"
+  ],
+  "a": 3
  },
  {
   "f": "Etiqueta ao telefone: o que fazer?",
   "v": "Atender sem demora; identificar **órgão, setor e nome**; **pedir licença** antes da espera e agradecer; anotar recado completo (quem, assunto, telefone). Nunca deixar em silêncio.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Atender sem demora, identificar órgão, setor e nome, e pedir licença antes de colocar em espera",
+   "Atender só após o terceiro toque, informar apenas o nome e colocar em espera sem avisar",
+   "Atender sem demora, identificar só o nome e manter silêncio durante a espera",
+   "Atender sem demora, anotar só o telefone do recado e desligar após a explicação"
+  ],
+  "a": 0
  },
  {
-  "f": "Pessoa irritada: roteiro de atendimento",
+  "f": "Pessoa irritada: qual é a ordem correta do atendimento?",
   "v": "Calma e tom baixo → deixar desabafar → reconhecer o incômodo → entender (parafrasear) → resolver ou encaminhar → dar retorno. Ofensa: urbanidade e chefia.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Pedir calma, explicar as regras do órgão, negar o pedido e encerrar o atendimento",
+   "Manter a calma, culpar o setor responsável, prometer prazo curto e registrar depois",
+   "Manter a calma, deixar desabafar, reconhecer o incômodo, entender o fato, resolver ou encaminhar e dar retorno",
+   "Deixar desabafar, rebater as acusações, encaminhar à chefia e encerrar o atendimento"
+  ],
+  "a": 2
  },
  {
-  "f": "A reclamação é um ataque?",
+  "f": "Como a reclamação deve ser vista no atendimento?",
   "v": "Não. É **oportunidade de melhoria** e fonte de informação para o órgão.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Como oportunidade de melhoria e fonte de informação para o órgão",
+   "Como ataque pessoal ao servidor que atendeu",
+   "Como falha do cidadão, que deveria conhecer as regras",
+   "Como assunto a ser resolvido só com a chefia, sem registro"
+  ],
+  "a": 0
  },
  {
-  "f": "Com quem se fala ao atender pessoa com deficiência acompanhada?",
+  "f": "No atendimento a pessoa com deficiência acompanhada, com quem se fala?",
   "v": "**Diretamente com a pessoa**, não com o acompanhante ou intérprete. Pergunte como ajudar e não toque em bengala, cão-guia ou cadeira sem permissão.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Com o acompanhante, para agilizar o atendimento",
+   "Diretamente com a pessoa com deficiência, não com o acompanhante",
+   "Com o intérprete, se houver, e só depois com a pessoa",
+   "Com quem estiver mais próximo do balcão"
+  ],
+  "a": 1
  },
  {
-  "f": "**Lei 10.436/2002**",
+  "f": "Qual lei reconhece a Libras como meio legal de comunicação e expressão?",
   "v": "Reconhece a **Libras** como meio legal de comunicação e expressão. **Não substitui** o português escrito.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Lei 10.048/2000, e a Libras substitui o português escrito",
+   "Lei 10.741/2003, e a Libras é obrigatória em todo documento",
+   "Lei 10.436/2002, e a Libras não substitui o português escrito",
+   "Lei 13.460/2017, e a Libras substitui o português escrito"
+  ],
+  "a": 2
  },
  {
-  "f": "**Lei 13.146/2015**",
+  "f": "Qual lei é o Estatuto da Pessoa com Deficiência (Lei Brasileira de Inclusão)?",
   "v": "Estatuto da Pessoa com Deficiência (Lei Brasileira de Inclusão): garante igualdade e acessibilidade.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Lei 10.436/2002",
+   "Lei 10.741/2003",
+   "Lei 13.460/2017",
+   "Lei 13.146/2015"
+  ],
+  "a": 3
  },
  {
   "f": "**Grupo × equipe**",
   "v": "Equipe: objetivo **comum**, membros **interdependentes**, responsabilidade individual e coletiva. Grupo: objetivo individual/difuso, membros independentes.",
-  "t": "2"
+  "t": "2",
+  "opts": [
+   "Na equipe, a responsabilidade é só individual; no grupo, é coletiva",
+   "Na equipe, o objetivo é difuso; no grupo, é comum e claro",
+   "Na equipe, o objetivo é comum e os membros são interdependentes; no grupo, os membros são independentes",
+   "Na equipe, o resultado é a soma das partes; no grupo, é maior que a soma"
+  ],
+  "a": 2
  },
  {
-  "f": "O que é **sinergia**?",
+  "f": "O que é sinergia no trabalho em equipe?",
   "v": "Resultado coletivo **maior que a soma** dos esforços individuais.",
-  "t": "2"
+  "t": "2",
+  "opts": [
+   "Resultado coletivo maior que a soma dos esforços individuais",
+   "Resultado coletivo igual à soma dos esforços individuais",
+   "Divisão do trabalho de modo que cada um faça só a sua parte",
+   "Disputa saudável entre os membros para premiar o melhor"
+  ],
+  "a": 0
  },
  {
-  "f": "Pilares da boa equipe",
+  "f": "Quais são os pilares da boa equipe?",
   "v": "**Confiança, comunicação aberta, objetivos claros e respeito às diferenças.**",
-  "t": "2"
+  "t": "2",
+  "opts": [
+   "Competição, hierarquia rígida, metas individuais e sigilo entre os membros",
+   "Confiança, autonomia total, metas individuais e comunicação restrita",
+   "Obediência, uniformidade, objetivos difusos e respeito à chefia",
+   "Confiança, comunicação aberta, objetivos claros e respeito às diferenças"
+  ],
+  "a": 3
  },
  {
-  "f": "Vícios de equipe: \"carona\" e individualismo",
+  "f": "O que significa \"carona\" numa equipe?",
   "v": "**Carona** = deixar o trabalho para os outros. **Individualismo** = \"cada um por si\". Os dois enfraquecem a equipe.",
-  "t": "2"
+  "t": "2",
+  "opts": [
+   "Dividir tarefas de forma igual entre todos",
+   "Deixar o trabalho para os outros membros",
+   "Assumir sozinho todas as tarefas do grupo",
+   "Disputar o crédito pelo resultado da equipe"
+  ],
+  "a": 1
  },
  {
-  "f": "Como gerir um conflito?",
+  "f": "Qual é a melhor forma de gerir um conflito na equipe?",
   "v": "Dialogar, ouvir os dois lados, focar no **problema e não na pessoa**, buscar solução boa para ambos e, se preciso, recorrer à chefia. Conflito é natural.",
-  "t": "2"
+  "t": "2",
+  "opts": [
+   "Evitar o assunto até que os envolvidos o esqueçam",
+   "Dialogar e ouvir os dois lados, com foco no problema e não na pessoa",
+   "Decidir de imediato a favor de quem tem mais tempo de casa",
+   "Discutir o caso diante da equipe para buscar apoio"
+  ],
+  "a": 1
  },
  {
-  "f": "Os três estilos de comportamento",
+  "f": "Qual estilo de comportamento é o ideal numa equipe?",
   "v": "**Assertivo** (firme e respeitoso: o ideal), **passivo** (cala-se, cede sempre), **agressivo** (impõe-se, ofende).",
-  "t": "2"
+  "t": "2",
+  "opts": [
+   "Passivo: cala-se e cede sempre para evitar conflito",
+   "Agressivo: impõe-se para garantir resultados",
+   "Reativo: só se manifesta quando é criticado",
+   "Assertivo: expressa opinião com firmeza e respeito"
+  ],
+  "a": 3
  },
  {
-  "f": "Feedback eficaz (equipe): características",
+  "f": "Qual é o melhor exemplo de feedback eficaz?",
   "v": "**Específico, descritivo** (comportamento, não rótulo), **oportuno**, **privado** se for crítica, equilibrado e voltado à melhoria.",
-  "t": "2"
+  "t": "2",
+  "opts": [
+   "Citar fatos observados, em particular, e voltar-se à melhoria",
+   "Rotular a pessoa, em público, para servir de exemplo",
+   "Falar de modo genérico, só ao final do ano",
+   "Comparar o desempenho com o de um colega, diante da equipe"
+  ],
+  "a": 0
  },
  {
-  "f": "Liderança × chefia formal",
+  "f": "Qual a diferença entre liderança e chefia formal?",
   "v": "Chefia vem do **cargo**; liderança vem da **influência**. O líder dá exemplo, comunica metas, delega e ouve; não faz tudo sozinho.",
-  "t": "2"
+  "t": "2",
+  "opts": [
+   "Liderança vem do cargo; a chefia vem da influência sobre as pessoas",
+   "Liderança exige fazer tudo sozinho; a chefia, delegar",
+   "Liderança vem da influência sobre as pessoas; a chefia vem do cargo",
+   "Liderança dispensa dar exemplo; a chefia o exige"
+  ],
+  "a": 2
  },
  {
-  "f": "Quem tem prioridade pela **Lei 10.048/2000**?",
+  "f": "Quem tem prioridade de atendimento pela Lei 10.048/2000?",
   "v": "Pessoas com **deficiência**, idosos **60+**, **gestantes**, **lactantes**, pessoas com **criança de colo** e **obesos**.",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "Pessoas com deficiência, idosos com 60 anos ou mais, gestantes, lactantes, pessoas com criança de colo e obesos",
+   "Só pessoas com deficiência, idosos com 65 anos ou mais e gestantes",
+   "Pessoas com deficiência, idosos com 70 anos ou mais, gestantes e servidores públicos",
+   "Só pessoas com deficiência e idosos com 80 anos ou mais"
+  ],
+  "a": 0
  },
  {
-  "f": "Idosos: **60 × 80 anos**",
+  "f": "A partir de que idade se é idoso, e quem tem prioridade especial entre eles?",
   "v": "Idoso = **60 anos ou mais** (Lei 10.741/2003). **80+** = prioridade **especial** entre os idosos.",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "Idoso tem 65 anos ou mais; os maiores de 80 anos têm prioridade especial",
+   "Idoso tem 60 anos ou mais; os maiores de 80 anos têm prioridade especial",
+   "Idoso tem 60 anos ou mais; os maiores de 70 anos têm prioridade especial",
+   "Idoso tem 65 anos ou mais; os maiores de 75 anos têm prioridade especial"
+  ],
+  "a": 1
  },
  {
-  "f": "A prioridade dispensa documentos?",
+  "f": "A prioridade de atendimento dispensa documentos e etapas do serviço?",
   "v": "**Não.** Dispensa só a espera na fila; documentos e etapas do serviço continuam exigidos.",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "Sim, dispensa os documentos, mas não a espera",
+   "Sim, dispensa documentos e etapas do serviço",
+   "Não, dispensa apenas a espera na fila",
+   "Sim, dispensa as etapas, mas exige os documentos"
+  ],
+  "a": 2
  },
  {
-  "f": "Sigilo profissional",
+  "f": "O que é o sigilo profissional do servidor?",
   "v": "Não divulgar informação obtida por causa do cargo. Só se repassa a quem tem **direito de acesso**.",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "Não divulgar a informação a ninguém, nem à chefia",
+   "Divulgar a informação a quem a pedir com educação",
+   "Não divulgar a informação apenas fora do horário de expediente",
+   "Não divulgar informação obtida por causa do cargo, repassando só a quem tem direito de acesso"
+  ],
+  "a": 3
  },
  {
-  "f": "Imparcialidade e conflito de interesses",
+  "f": "O que fazer ao ter de atender um parente no serviço?",
   "v": "Tratar todos igualmente, sem favoritismo nem preconceito. Atender parente? **Declarar à chefia.**",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "Atender normalmente, com mais atenção por ser parente",
+   "Atender rápido para não prejudicar o parente",
+   "Declarar o conflito de interesses à chefia",
+   "Atender sem comentar com ninguém, para evitar fofoca"
+  ],
+  "a": 2
  },
  {
-  "f": "Pode aceitar \"agrado\" ou \"jeitinho\"?",
+  "f": "O servidor pode aceitar um \"agrado\" ou \"jeitinho\" do cidadão?",
   "v": "**Não.** É proibido pedir ou aceitar vantagem, mesmo de pouco valor.",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "Não, é proibido pedir ou aceitar vantagem",
+   "Sim, desde que o valor seja pequeno",
+   "Sim, desde que o atendimento já tenha terminado",
+   "Sim, desde que a chefia seja avisada depois"
+  ],
+  "a": 0
  },
  {
-  "f": "**Assédio moral**",
+  "f": "Como se caracteriza o assédio moral?",
   "v": "Conduta abusiva, **repetida e prolongada**, que atinge a **dignidade** no trabalho. Um episódio isolado tende a não configurar.",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "Um único episódio de grosseria entre colegas",
+   "Constrangimento para obter vantagem sexual, por superioridade hierárquica",
+   "Cobrança de metas dentro do prazo, com respeito",
+   "Conduta abusiva, repetida e prolongada, que atinge a dignidade da pessoa no trabalho"
+  ],
+  "a": 3
  },
  {
-  "f": "**Assédio sexual** (art. 216-A, CP)",
+  "f": "Como se caracteriza o assédio sexual (art. 216-A do Código Penal)?",
   "v": "**Constranger** alguém para obter vantagem ou favorecimento **sexual**, prevalecendo-se de **superioridade hierárquica** ou ascendência.",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "Humilhar alguém de forma repetida e prolongada no trabalho",
+   "Constranger alguém para obter vantagem sexual, prevalecendo-se de superioridade hierárquica",
+   "Fazer elogio isolado ao trabalho de um colega",
+   "Isolar um servidor da equipe, por tempo prolongado"
+  ],
+  "a": 1
  },
  {
-  "f": "Vítima de assédio: o que fazer?",
+  "f": "O que a vítima de assédio deve fazer?",
   "v": "**Registrar** os fatos, **guardar provas** e **comunicar** ouvidoria, corregedoria ou comissão de ética.",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "Aguardar que o assédio cesse, para evitar conflito",
+   "Registrar os fatos, guardar provas e comunicar a ouvidoria, a corregedoria ou a comissão de ética",
+   "Confrontar o assediador diante da equipe",
+   "Pedir transferência, sem registrar os fatos"
+  ],
+  "a": 1
  },
  {
-  "f": "Elementos da comunicação",
+  "f": "Quais são os elementos da comunicação?",
   "v": "Emissor, mensagem, canal, código, receptor, **feedback**, contexto e **ruído**.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Emissor, mensagem, canal, código, receptor, sigilo, contexto e ruído",
+   "Emissor, mensagem, canal, código, receptor, feedback, hierarquia e ruído",
+   "Emissor, mensagem, canal, ordem, receptor, feedback, contexto e ruído",
+   "Emissor, mensagem, canal, código, receptor, feedback, contexto e ruído"
+  ],
+  "a": 3
  },
  {
-  "f": "**Feedback** na comunicação × na equipe",
+  "f": "Na comunicação, o que é feedback?",
   "v": "Comunicação: **resposta do receptor** que confirma o entendimento. Equipe: retorno sobre o **desempenho**.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "A resposta do receptor, que confirma o entendimento da mensagem",
+   "O retorno do chefe sobre o desempenho do servidor",
+   "A interferência que atrapalha a mensagem",
+   "O conjunto de signos e regras compartilhado pelos participantes"
+  ],
+  "a": 0
  },
  {
-  "f": "Tipos de ruído",
+  "f": "Quais são os tipos de ruído?",
   "v": "**Físico** (chiado, barulho), **semântico** (palavra/sigla desconhecida), **psicológico** (nervosismo, preconceito).",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Físico, formal e informal",
+   "Semântico, verbal e não verbal",
+   "Físico, semântico e psicológico",
+   "Psicológico, interno e externo"
+  ],
+  "a": 2
  },
  {
-  "f": "Barreiras: percepção seletiva, filtragem, sobrecarga",
+  "f": "Qual barreira consiste em passar adiante só parte da informação?",
   "v": "**Seletiva** = ouvir só o que se quer. **Filtragem** = passar só parte da informação. **Sobrecarga** = informação demais de uma vez.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Filtragem",
+   "Percepção seletiva",
+   "Sobrecarga",
+   "Ruído físico"
+  ],
+  "a": 0
  },
  {
-  "f": "**Ouvir × escutar**",
+  "f": "O que distingue escutar de ouvir?",
   "v": "Ouvir = captar sons. **Escutar** = dar atenção e buscar o sentido. Técnicas: não interromper, **parafrasear**, perguntar, resumir.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Escutar é só captar sons; ouvir é dar atenção e buscar o sentido",
+   "Escutar é dar atenção e buscar o sentido; ouvir é só captar sons",
+   "Escutar é terminar a frase do outro; ouvir é esperar a vez de falar",
+   "Escutar é dar conselho pronto; ouvir é fazer perguntas"
+  ],
+  "a": 1
  },
  {
-  "f": "Verbal, não verbal e paraverbal",
+  "f": "Qual é o nome do tom, volume e ritmo da voz na comunicação?",
   "v": "Verbal = palavras. Não verbal = gestos, olhar, postura. **Paraverbal** = tom, volume e ritmo da voz. Se corpo e palavra divergem, vale o corpo.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Verbal",
+   "Não verbal",
+   "Paraverbal",
+   "Semântico"
+  ],
+  "a": 2
  },
  {
-  "f": "**Carta de Serviços** × **ouvidoria** (Lei 13.460/2017)",
+  "f": "Qual é o papel da ouvidoria na Lei 13.460/2017?",
   "v": "Carta: informa serviços, acesso e padrões de qualidade. Ouvidoria: **recebe e trata manifestações**, sem prestar o serviço. Conselho de Usuários: consultivo.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Prestar o serviço público e responder às reclamações",
+   "Informar os serviços do órgão, seu acesso e padrões de qualidade",
+   "Acompanhar a prestação do serviço, em caráter consultivo",
+   "Receber e tratar as manifestações dos usuários, sem prestar o serviço"
+  ],
+  "a": 3
  }
 ]

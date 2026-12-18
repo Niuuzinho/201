@@ -2,201 +2,481 @@
  {
   "f": "Curva ABC: classifica por qual critério?",
   "v": "**Valor de consumo** (consumo × preço unitário). Não é criticidade.",
-  "t": "1-2"
+  "t": "1-2",
+  "opts": [
+   "Valor de consumo (consumo × preço)",
+   "Criticidade do item para a operação",
+   "Perecibilidade e prazo de validade",
+   "Frequência de uso no almoxarifado"
+  ],
+  "a": 0
  },
  {
-  "f": "Classes A, B e C: % de itens e % do valor",
+  "f": "Na curva ABC, qual classe concentra cerca de 80% do valor com ~20% dos itens?",
   "v": "**A:** ~20% dos itens, ~80% do valor.\n**B:** ~30% dos itens, ~15% do valor.\n**C:** ~50% dos itens, ~5% do valor.",
-  "t": "1-2"
+  "t": "1-2",
+  "opts": [
+   "Classe B",
+   "Classe A",
+   "Classe C",
+   "Classe Z"
+  ],
+  "a": 1
  },
  {
   "f": "XYZ: qual critério e qual letra é a mais crítica?",
   "v": "**Criticidade.** **Z** = alta (sem substituto, para a operação); **X** = baixa.",
-  "t": "1-2"
+  "t": "1-2",
+  "opts": [
+   "Criticidade; X é a mais crítica",
+   "Valor de consumo; Z é a mais cara",
+   "Criticidade; Z é a mais crítica",
+   "Perecibilidade; Z é a que vence antes"
+  ],
+  "a": 2
  },
  {
   "f": "ABC × XYZ: qual a diferença?",
   "v": "ABC = **valor**; XYZ = **criticidade**. Item barato (C) pode ser Z.",
-  "t": "1-2"
+  "t": "1-2",
+  "opts": [
+   "ABC mede criticidade; XYZ mede valor",
+   "ABC mede demanda; XYZ mede validade",
+   "ABC e XYZ medem o mesmo critério",
+   "ABC mede valor; XYZ mede criticidade"
+  ],
+  "a": 3
  },
  {
-  "f": "Como achar a classe pela curva ABC?",
+  "f": "Qual é o procedimento para achar a classe de um item pela curva ABC?",
   "v": "Ordene do maior para o menor, calcule o % de cada um e **acumule**. Corte: A até ~80%, B até ~95%, C o resto.",
-  "t": "1-2"
+  "t": "1-2",
+  "opts": [
+   "Ordenar por criticidade e contar os itens",
+   "Ordenar por valor, calcular o % e acumular",
+   "Somar os preços unitários e tirar a média",
+   "Dividir o estoque pelo consumo médio"
+  ],
+  "a": 1
  },
  {
   "f": "Consumo × permanente",
   "v": "Consumo: esgota-se ou perde a identidade (papel, toner). Permanente: dura e mantém identidade, é **tombado** (computador, mesa).",
-  "t": "1-2"
+  "t": "1-2",
+  "opts": [
+   "Consumo dura e é tombado; permanente se esgota",
+   "Ambos são tombados ao entrar no almoxarifado",
+   "Permanente dura e é tombado; consumo se esgota",
+   "Ambos se esgotam no primeiro uso"
+  ],
+  "a": 2
  },
  {
   "f": "Para que serve classificar materiais?",
   "v": "Agrupar por características, facilitar o controle e **evitar duplicidade**: um item, um grupo, um código.",
-  "t": "1-2"
+  "t": "1-2",
+  "opts": [
+   "Aumentar a variedade de modelos em estoque",
+   "Permitir um item em vários grupos",
+   "Dispensar a especificação do material",
+   "Evitar duplicidade: um item, um grupo, um código"
+  ],
+  "a": 3
  },
  {
   "f": "Padronização × especificação",
   "v": "Padronização: **reduz a variedade** (modelos e marcas-padrão). Especificação: **descreve** o item com precisão, sem direcionar marca.",
-  "t": "1-2"
+  "t": "1-2",
+  "opts": [
+   "Padronização reduz variedade; especificação descreve o item",
+   "Padronização descreve o item; especificação reduz variedade",
+   "Ambas servem para indicar uma marca preferida",
+   "Ambas atribuem o código numérico ao item"
+  ],
+  "a": 0
  },
  {
   "f": "CATMAT × CATSER",
   "v": "**CATMAT:** catálogo de materiais. **CATSER:** catálogo de serviços (governo federal).",
-  "t": "1-2"
+  "t": "1-2",
+  "opts": [
+   "CATMAT é de serviços; CATSER é de materiais",
+   "CATMAT é de fornecedores; CATSER é de preços",
+   "CATMAT é de materiais; CATSER é de serviços",
+   "Ambos são catálogos apenas de materiais"
+  ],
+  "a": 2
  },
  {
-  "f": "Codificação",
+  "f": "O que faz a codificação de materiais?",
   "v": "Atribui **código único** ao item (numérico, alfabético, alfanumérico, código de barras). Identifique pelo código, não pelo nome.",
-  "t": "1-2"
+  "t": "1-2",
+  "opts": [
+   "Reduz a variedade de marcas em estoque",
+   "Descreve o item sem indicar marca",
+   "Define o prazo de reposição do item",
+   "Atribui código único a cada item"
+  ],
+  "a": 3
  },
  {
   "f": "Material de estoque × de não estoque",
   "v": "Estoque: uso regular. Não estoque: compra **sob demanda**, uso eventual.",
-  "t": "1-2"
+  "t": "1-2",
+  "opts": [
+   "Estoque: uso regular; não estoque: compra sob demanda",
+   "Estoque: compra sob demanda; não estoque: uso regular",
+   "Estoque: só perecíveis; não estoque: só permanentes",
+   "Estoque: itens de classe C; não estoque: de classe A"
+  ],
+  "a": 0
  },
  {
   "f": "Fórmula do ponto de pedido",
   "v": "**PP = C × TR + Es** (consumo × tempo de reposição + estoque de segurança). Não esqueça de somar o Es.",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "PP = C × TR",
+   "PP = C × TR + Es",
+   "PP = Es + LC",
+   "PP = (Emín + Emáx) ÷ 2"
+  ],
+  "a": 1
  },
  {
   "f": "Fórmula do estoque máximo",
   "v": "**Emáx = Es + LC** (estoque de segurança + lote de compra).",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "Emáx = C × TR + Es",
+   "Emáx = Es + LC ÷ 2",
+   "Emáx = C × Es",
+   "Emáx = Es + LC"
+  ],
+  "a": 3
  },
  {
-  "f": "Estoque médio (duas formas)",
+  "f": "Qual é a fórmula do estoque médio pelo estoque de segurança e lote de compra?",
   "v": "**Es + LC ÷ 2** ou **(Emín + Emáx) ÷ 2**.",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "Es + LC ÷ 2",
+   "Es + LC",
+   "(Es + LC) × 2",
+   "C × TR + Es"
+  ],
+  "a": 0
  },
  {
   "f": "Estoque de segurança (mínimo)",
   "v": "Reserva contra atraso e pico de consumo: **C × tempo de atraso tolerado**.",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "Consumo médio × tempo de reposição, mais o lote",
+   "Consumo médio × tempo de atraso tolerado",
+   "Lote de compra ÷ consumo médio",
+   "Estoque máximo menos estoque médio"
+  ],
+  "a": 1
  },
  {
   "f": "Ponto de pedido × estoque máximo",
   "v": "PP = **gatilho** que dispara a compra. Emáx = **teto** do estoque. Não confunda.",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "PP é o teto do estoque; Emáx dispara a compra",
+   "PP e Emáx são o mesmo ponto do estoque",
+   "PP dispara a compra; Emáx é o teto do estoque",
+   "PP é a reserva de segurança; Emáx é o consumo"
+  ],
+  "a": 2
  },
  {
-  "f": "Fórmula do lote econômico (LEC)",
+  "f": "Qual é a fórmula do lote econômico de compra (LEC)?",
   "v": "**LEC = raiz de (2 × D × S ÷ H)**. D = demanda, S = custo do pedido, H = custo de manter 1 unidade.",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "Raiz de (2 × D × S ÷ H)",
+   "Raiz de (D × S ÷ 2H)",
+   "2 × D × S ÷ H, sem raiz",
+   "C × TR + Es"
+  ],
+  "a": 0
  },
  {
   "f": "O que o LEC equilibra?",
   "v": "Custo de **pedir** (cai com lotes grandes) × custo de **manter** (sobe com lotes grandes). Minimiza o custo total.",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "Custo de comprar × custo de vender",
+   "Custo de pedir × custo de manter estoque",
+   "Valor do estoque × consumo anual",
+   "Prazo de entrega × prazo de pagamento"
+  ],
+  "a": 1
  },
  {
-  "f": "Giro e cobertura",
+  "f": "Como se calcula o giro de estoque?",
   "v": "**Giro = consumo ÷ estoque médio.** **Cobertura = estoque ÷ consumo médio** (ou período ÷ giro).",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "Estoque ÷ consumo médio",
+   "Consumo × estoque médio",
+   "Consumo ÷ estoque médio",
+   "Estoque máximo ÷ estoque mínimo"
+  ],
+  "a": 2
  },
  {
   "f": "PEPS × UEPS",
   "v": "PEPS (FIFO): sai primeiro o que entrou primeiro. UEPS (LIFO): sai o último que entrou. **UEPS não é aceito** pela legislação fiscal.",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "PEPS: sai o último que entrou; UEPS é o mais aceito",
+   "Ambos são vedados pela legislação fiscal",
+   "Ambos são aceitos pela legislação fiscal",
+   "PEPS: sai o que entrou primeiro; UEPS não é aceito fiscalmente"
+  ],
+  "a": 3
  },
  {
   "f": "Preços subindo: PEPS dá qual resultado?",
   "v": "**Menor custo de saída** e **maior valor do estoque final** (preços mais recentes ficam no estoque).",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "Maior custo de saída e menor valor do estoque final",
+   "Menor custo de saída e maior valor do estoque final",
+   "Menor custo de saída e menor valor do estoque final",
+   "Maior custo de saída e maior valor do estoque final"
+  ],
+  "a": 1
  },
  {
   "f": "Custo médio ponderado: como calcular?",
   "v": "**Valor total em estoque ÷ quantidade total.** Não é a média simples dos preços.",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "Média simples dos preços de compra",
+   "Último preço pago pelo item",
+   "Valor total em estoque ÷ quantidade total",
+   "Preço da primeira compra do período"
+  ],
+  "a": 2
  },
  {
-  "f": "Inventário geral × rotativo",
+  "f": "Qual é a diferença entre inventário geral e rotativo?",
   "v": "Geral: conta **tudo** em data definida, em geral com o almoxarifado parado. Rotativo (cíclico): conta **partes** ao longo do ano; itens **A** com mais frequência.",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "Geral conta partes ao longo do ano; rotativo conta tudo de uma vez",
+   "Geral conta só itens A; rotativo conta só itens C",
+   "Ambos contam tudo, mas em datas diferentes",
+   "Geral conta tudo de uma vez; rotativo conta partes ao longo do ano"
+  ],
+  "a": 3
  },
  {
-  "f": "JIT, Kanban e MRP",
+  "f": "Qual técnica de estoque sinaliza a reposição por cartões, em sistema puxado?",
   "v": "**JIT:** recebe só na hora de usar. **Kanban:** cartões sinalizam a reposição (puxado). **MRP:** planeja necessidades pela demanda e lista de componentes.",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "Kanban",
+   "JIT",
+   "MRP",
+   "Curva ABC"
+  ],
+  "a": 0
  },
  {
   "f": "Lei que rege as compras públicas",
   "v": "**Lei 14.133/2021**, que revogou a Lei 8.666/1993. Regra: licitar; exceção: contratação direta.",
-  "t": "4-6"
+  "t": "4-6",
+  "opts": [
+   "Lei 8.666/1993, ainda vigente sem alterações",
+   "Lei 8.112/1990, do regime dos servidores",
+   "Lei 14.133/2021, que revogou a Lei 8.666/1993",
+   "Lei 13.460/2017, da defesa do usuário"
+  ],
+  "a": 2
  },
  {
   "f": "Modalidades da Lei 14.133",
   "v": "**Pregão, concorrência, concurso, leilão e diálogo competitivo.** Convite e tomada de preços **não existem** mais.",
-  "t": "4-6"
+  "t": "4-6",
+  "opts": [
+   "Pregão, concorrência, convite, leilão e concurso",
+   "Pregão, tomada de preços, concurso e leilão",
+   "Concorrência, convite, tomada de preços e diálogo",
+   "Pregão, concorrência, concurso, leilão e diálogo competitivo"
+  ],
+  "a": 3
  },
  {
   "f": "Pregão serve para quê?",
   "v": "Bens e serviços **comuns** (padrão de desempenho definido por especificações usuais de mercado).",
-  "t": "4-6"
+  "t": "4-6",
+  "opts": [
+   "Bens e serviços comuns, com padrão definido no mercado",
+   "Obras e serviços de engenharia complexos",
+   "Venda de bens inservíveis da Administração",
+   "Trabalhos técnicos de natureza artística"
+  ],
+  "a": 0
  },
  {
   "f": "Leilão serve para quê?",
   "v": "**Vender** (alienar) bens. Não é modalidade de compra.",
-  "t": "4-6"
+  "t": "4-6",
+  "opts": [
+   "Comprar bens e serviços comuns",
+   "Vender (alienar) bens da Administração",
+   "Escolher trabalho técnico ou artístico",
+   "Contratar obras de grande vulto"
+  ],
+  "a": 1
  },
  {
   "f": "Dispensa × inexigibilidade",
   "v": "**Dispensa:** licitação possível, mas a lei a dispensa (valor baixo, emergência). **Inexigibilidade:** competição **inviável** (fornecedor exclusivo).",
-  "t": "4-6"
+  "t": "4-6",
+  "opts": [
+   "Dispensa: competição inviável; inexigibilidade: licitar é possível",
+   "Ambas exigem licitação na modalidade pregão",
+   "Ambas existem apenas para emergências",
+   "Dispensa: licitar é possível; inexigibilidade: competição inviável"
+  ],
+  "a": 3
  },
  {
   "f": "Registro de preços",
   "v": "Preços registrados em **ata**; o fornecedor mantém o preço na vigência, mas a Administração **não é obrigada** a comprar. Bom para demanda incerta.",
-  "t": "4-6"
+  "t": "4-6",
+  "opts": [
+   "Preços em ata, sem obrigação de a Administração comprar",
+   "Preços em ata, com obrigação de comprar tudo",
+   "Preço único fixado para um só pedido",
+   "Compra imediata do estoque total do fornecedor"
+  ],
+  "a": 0
  },
  {
   "f": "Pesquisa de preços",
   "v": "Etapa do **planejamento**; usa **várias fontes** (painéis, contratações similares, fornecedores). Não basta uma cotação.",
-  "t": "4-6"
+  "t": "4-6",
+  "opts": [
+   "Uma única cotação, na fase de habilitação",
+   "Várias fontes, no planejamento da contratação",
+   "Apenas o preço do último contrato, após a assinatura",
+   "Somente tabela do fornecedor preferido"
+  ],
+  "a": 1
  },
  {
   "f": "Compra centralizada × descentralizada",
   "v": "Centralizada: **escala** e padronização. Descentralizada: **agilidade** e atendimento local.",
-  "t": "4-6"
+  "t": "4-6",
+  "opts": [
+   "Centralizada: agilidade local; descentralizada: escala",
+   "Ambas oferecem o mesmo ganho de escala",
+   "Centralizada: escala; descentralizada: agilidade local",
+   "Ambas eliminam a necessidade de planejamento"
+  ],
+  "a": 2
  },
  {
   "f": "SICAF",
   "v": "Sistema de Cadastramento Unificado de Fornecedores: cadastro federal, agiliza a habilitação e ajuda a evitar contratar empresa impedida.",
-  "t": "4-6"
+  "t": "4-6",
+  "opts": [
+   "Cadastro unificado federal de fornecedores",
+   "Catálogo federal de materiais e serviços",
+   "Sistema de controle de estoque do almoxarifado",
+   "Registro de notas fiscais eletrônicas"
+  ],
+  "a": 0
  },
  {
   "f": "Conferência quantitativa × qualitativa",
   "v": "Quantitativa: **quanto** (conta, pesa, mede). Qualitativa: **como** (especificação, validade, marca, avarias).",
-  "t": "7-10"
+  "t": "7-10",
+  "opts": [
+   "Quantitativa verifica como; qualitativa conta quanto",
+   "Quantitativa conta quanto; qualitativa verifica como",
+   "Ambas só conferem a nota fiscal",
+   "Ambas só conferem o prazo de validade"
+  ],
+  "a": 1
  },
  {
   "f": "Recebimento provisório × definitivo",
   "v": "**Provisório:** logo após a entrega, verificação inicial. **Definitivo:** após conferir **qualidade e quantidade**, com **aceite** (Lei 14.133, art. 140).",
-  "t": "7-10"
+  "t": "7-10",
+  "opts": [
+   "Definitivo é inicial; provisório vem após o aceite",
+   "Ambos ocorrem no mesmo ato, sem conferência",
+   "Provisório é inicial; definitivo vem após conferir e aceitar",
+   "Ambos dispensam a conferência de quantidade"
+  ],
+  "a": 2
  },
  {
   "f": "Nota fiscal × nota de empenho",
   "v": "NF: documento do **fornecedor** (venda/entrega; NF-e tem chave de 44 dígitos). Empenho: documento da **Administração** que reserva a dotação.",
-  "t": "7-10"
+  "t": "7-10",
+  "opts": [
+   "NF é da Administração; empenho é do fornecedor",
+   "Ambos são emitidos pelo fornecedor",
+   "Ambos são emitidos pelo almoxarifado",
+   "NF é do fornecedor; empenho é da Administração"
+  ],
+  "a": 3
  },
  {
   "f": "Estágios da despesa",
   "v": "**Empenho → liquidação → pagamento.** A liquidação confere a entrega (nota fiscal e recebimento).",
-  "t": "7-10"
+  "t": "7-10",
+  "opts": [
+   "Liquidação → empenho → pagamento",
+   "Empenho → liquidação → pagamento",
+   "Pagamento → empenho → liquidação",
+   "Empenho → pagamento → liquidação"
+  ],
+  "a": 1
  },
  {
-  "f": "Quantidade a mais ou a menos no recebimento",
+  "f": "Ao receber quantidade maior que a empenhada, o que se faz com o excedente?",
   "v": "A menos: recebe e registra a falta. A mais: **recusa ou devolve** o excedente. Fora da especificação: recusa.",
-  "t": "7-10"
+  "t": "7-10",
+  "opts": [
+   "Incorpora o excedente ao estoque sem registro",
+   "Paga o excedente ao valor de mercado",
+   "Recusa ou devolve o excedente",
+   "Armazena o excedente como estoque de segurança"
+  ],
+  "a": 2
  },
  {
   "f": "PEPS × FEFO",
   "v": "PEPS: ordem de **entrada**. FEFO: ordem de **validade** (primeiro que vence sai primeiro), para perecíveis.",
-  "t": "7-10"
+  "t": "7-10",
+  "opts": [
+   "PEPS segue a validade; FEFO segue a entrada",
+   "Ambos seguem a validade do item",
+   "Ambos seguem o valor do item",
+   "PEPS segue a entrada; FEFO segue a validade"
+  ],
+  "a": 3
  },
  {
-  "f": "Regras práticas de armazenagem",
+  "f": "Qual regra prática de armazenagem está correta?",
   "v": "Pesados **embaixo**; perigosos e inflamáveis **separados**; maior saída perto da porta; **corredores livres**.",
-  "t": "7-10"
+  "t": "7-10",
+  "opts": [
+   "Pesados embaixo e corredores livres",
+   "Pesados no alto e corredores ocupados",
+   "Inflamáveis junto de materiais comuns",
+   "Maior saída no fundo do almoxarifado"
+  ],
+  "a": 0
  }
 ]

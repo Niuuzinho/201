@@ -518,5 +518,44 @@
   "exp": "O diferencial acumula tudo o que mudou desde o último completo e não desmarca o atributo. O incremental copia o que mudou desde o último backup de qualquer tipo e desmarca.",
   "t": "12",
   "dif": 2
+ },
+ {
+  "q": "Um servidor apaga da Área de Trabalho o atalho (ícone com seta) que aponta para um relatório guardado em outra pasta. O que acontece com o relatório original?",
+  "opts": [
+   "Permanece na pasta de origem, sem alteração",
+   "É apagado junto com o atalho",
+   "É movido para a Lixeira em outra pasta",
+   "É compactado automaticamente no mesmo lugar"
+  ],
+  "a": 0,
+  "exp": "O atalho é apenas um ponteiro para o arquivo. Apagar o atalho não apaga o original, que continua onde estava; a pegadinha é achar que os dois somem juntos.",
+  "t": "3",
+  "dif": 1
+ },
+ {
+  "q": "Para pesquisar no Google a palavra licitação e excluir dos resultados as páginas que contenham a palavra pregão, deve-se digitar:",
+  "opts": [
+   "licitação -pregão",
+   "licitação +pregão",
+   "licitação OR pregão",
+   "licitação \"pregão\""
+  ],
+  "a": 0,
+  "exp": "O sinal de menos colado à palavra exclui as páginas que a contêm. OR traz um termo ou outro e as aspas buscam a frase exata, nenhum dos dois exclui.",
+  "t": "7",
+  "dif": 2
+ },
+ {
+  "q": "Uma organização aluga servidores, rede e armazenamento virtuais de um provedor e instala neles o sistema operacional e os programas que quiser. Esse modelo de serviço em nuvem é o:",
+  "opts": [
+   "IaaS",
+   "SaaS",
+   "PaaS",
+   "DaaS"
+  ],
+  "a": 0,
+  "exp": "Em IaaS o cliente recebe a infraestrutura e administra o que roda nela. No SaaS recebe o programa pronto e no PaaS, uma plataforma para desenvolver, sem cuidar dos servidores.",
+  "t": "8",
+  "dif": 2
  }
 ]

@@ -1,252 +1,602 @@
 [
  {
-  "f": "LIMPE: quais são os princípios expressos no art. 37, caput, da CF?",
+  "f": "Qual opção traz exatamente os princípios expressos no art. 37, caput, da CF?",
   "v": "**L**egalidade, **I**mpessoalidade, **M**oralidade, **P**ublicidade e **E**ficiência (esta, pela EC 19/1998). Razoabilidade e motivação são implícitos.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Legalidade, impessoalidade, moralidade, publicidade e eficiência",
+   "Legalidade, razoabilidade, moralidade, publicidade e eficiência",
+   "Legalidade, impessoalidade, moralidade, publicidade e motivação",
+   "Legalidade, impessoalidade, finalidade, publicidade e eficiência"
+  ],
+  "a": 0
  },
  {
-  "f": "Supremacia × indisponibilidade do interesse público.",
+  "f": "Qual princípio impõe limites ao agente, que apenas cuida do interesse público e não é dono dele?",
   "v": "**Supremacia** dá prerrogativas (cláusulas exorbitantes, polícia). **Indisponibilidade** impõe limites: o agente só cuida do interesse público, não é dono dele.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Supremacia do interesse público",
+   "Indisponibilidade do interesse público",
+   "Autotutela administrativa",
+   "Continuidade do serviço público"
+  ],
+  "a": 1
  },
  {
-  "f": "Legalidade para o particular × para a Administração.",
+  "f": "Como funciona a legalidade para a Administração Pública?",
   "v": "Particular: pode tudo o que a lei **não proíbe**. Administração: só o que a lei **autoriza ou determina**.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Pode fazer tudo o que a lei não proíbe",
+   "Pode agir livremente quando houver interesse público",
+   "Só pode fazer o que a lei autoriza ou determina",
+   "Só precisa de lei para impor obrigações a terceiros"
+  ],
+  "a": 2
  },
  {
-  "f": "O que é autotutela e qual súmula a consagra?",
+  "f": "Qual poder-dever permite à Administração anular os atos ilegais e revogar os inconvenientes (Súmula 473 do STF)?",
   "v": "A Administração corrige os próprios atos sem ir ao juiz: anula os ilegais e revoga os inconvenientes (**Súmula 473 do STF**; Súmula 346).",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Poder de polícia",
+   "Tutela ministerial",
+   "Poder hierárquico",
+   "Autotutela"
+  ],
+  "a": 3
  },
  {
-  "f": "Quem integra a Administração direta × indireta?",
+  "f": "Qual conjunto integra a Administração indireta?",
   "v": "**Direta:** Presidência e ministérios (órgãos, sem personalidade). **Indireta:** autarquia, fundação pública, empresa pública e sociedade de economia mista (com personalidade).",
-  "t": "2"
+  "t": "2",
+  "opts": [
+   "Ministérios, autarquias, fundações públicas e empresas públicas",
+   "Autarquias, fundações públicas, empresas públicas e sociedades de economia mista",
+   "Presidência, ministérios, autarquias e fundações públicas",
+   "Autarquias, fundações, empresas públicas e concessionárias"
+  ],
+  "a": 1
  },
  {
-  "f": "Descentralização × desconcentração.",
+  "f": "Como se chama a distribuição de competências entre órgãos da mesma pessoa jurídica, com hierarquia?",
   "v": "**Descentralizar:** passa a execução a **outra pessoa jurídica** (sem hierarquia, só supervisão). **Desconcentrar:** distribui competências entre órgãos da **mesma pessoa** (há hierarquia).",
-  "t": "2"
+  "t": "2",
+  "opts": [
+   "Descentralização",
+   "Supervisão ministerial",
+   "Desconcentração",
+   "Delegação por concessão"
+  ],
+  "a": 2
  },
  {
-  "f": "Quais entidades da Administração indireta são criadas e quais são autorizadas por lei?",
+  "f": "Qual entidade da Administração indireta é criada diretamente por lei?",
   "v": "Só a **autarquia** é criada por lei. Fundação, empresa pública e sociedade de economia mista têm a criação **autorizada** por lei (art. 37, XIX).",
-  "t": "2"
+  "t": "2",
+  "opts": [
+   "Fundação pública",
+   "Empresa pública",
+   "Sociedade de economia mista",
+   "Autarquia"
+  ],
+  "a": 3
  },
  {
-  "f": "Empresa pública × sociedade de economia mista.",
+  "f": "Qual entidade tem capital público e privado, controle público e forma obrigatória de S.A.?",
   "v": "**Empresa pública:** capital 100% público, qualquer forma societária. **Sociedade de economia mista:** capital público e privado, controle público, **sempre S.A.** Ambas: direito privado, empregados da CLT.",
-  "t": "2"
+  "t": "2",
+  "opts": [
+   "Sociedade de economia mista",
+   "Empresa pública",
+   "Autarquia",
+   "Fundação pública"
+  ],
+  "a": 0
  },
  {
-  "f": "Ministério e autarquia vinculada: hierarquia?",
+  "f": "Qual é a relação entre um ministério e uma autarquia a ele vinculada?",
   "v": "**Não.** Há **supervisão ministerial** (controle finalístico, tutela). Hierarquia só existe dentro de cada pessoa jurídica.",
-  "t": "2"
+  "t": "2",
+  "opts": [
+   "Hierarquia, com poder de ordenar e rever os atos",
+   "Subordinação total, como entre órgãos do ministério",
+   "Supervisão ministerial (controle finalístico), sem hierarquia",
+   "Nenhum controle, por causa da autonomia da autarquia"
+  ],
+  "a": 2
  },
  {
-  "f": "Cargo × emprego × função.",
+  "f": "Como se chama a posição estatutária, criada por lei, ocupada por servidor público?",
   "v": "**Cargo:** estatutário, criado por lei. **Emprego:** CLT, com concurso. **Função:** conjunto de atribuições. Função de confiança só para servidor **efetivo**.",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "Emprego público",
+   "Função pública",
+   "Função de confiança",
+   "Cargo público"
+  ],
+  "a": 3
  },
  {
-  "f": "Cargo em comissão × função de confiança.",
+  "f": "Qual a diferença entre cargo em comissão e função de confiança?",
   "v": "Ambos só para direção, chefia e assessoramento. **Cargo em comissão:** livre nomeação, pode ser de fora. **Função de confiança:** só de servidor efetivo.",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "O cargo em comissão pode ser ocupado por quem é de fora; a função de confiança, só por servidor efetivo",
+   "Ambos só podem ser ocupados por pessoas de fora da carreira",
+   "O cargo em comissão é só de servidor efetivo; a função, de qualquer pessoa",
+   "Ambos exigem concurso público e dão direito à estabilidade"
+  ],
+  "a": 0
  },
  {
-  "f": "Validade do concurso público.",
+  "f": "Qual a validade do concurso público (art. 37, III)?",
   "v": "Até **2 anos**, prorrogável **uma vez** por igual período (art. 37, III).",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "Até 3 anos, prorrogável uma vez por igual período",
+   "Até 2 anos, prorrogável uma vez por igual período",
+   "Até 1 ano, prorrogável uma vez por igual período",
+   "Até 2 anos, sem possibilidade de prorrogação"
+  ],
+  "a": 1
  },
  {
-  "f": "Estabilidade: prazo e requisito.",
+  "f": "Qual o requisito de prazo para a estabilidade do servidor (art. 41)?",
   "v": "**3 anos** de efetivo exercício, em cargo efetivo por concurso, com avaliação especial de desempenho (art. 41). Cargo em comissão e temporário: sem estabilidade.",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "2 anos de efetivo exercício em cargo efetivo, com avaliação de desempenho",
+   "5 anos de efetivo exercício em cargo efetivo, com avaliação de desempenho",
+   "3 anos em qualquer cargo, inclusive em comissão",
+   "3 anos de efetivo exercício em cargo efetivo, com avaliação de desempenho"
+  ],
+  "a": 3
  },
  {
-  "f": "Os 5 elementos do ato administrativo e quais são vinculados.",
+  "f": "Quais elementos do ato administrativo são sempre vinculados?",
   "v": "**Co**mpetência, **Fi**nalidade, **For**ma, **M**otivo, **Ob**jeto. Competência, finalidade e forma: sempre vinculadas. Motivo e objeto: podem ser discricionários (mérito).",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Competência, finalidade e forma",
+   "Motivo, objeto e forma",
+   "Competência, motivo e objeto",
+   "Finalidade, motivo e forma"
+  ],
+  "a": 0
  },
  {
-  "f": "Anulação × revogação.",
+  "f": "Qual instituto retira o ato por conveniência e oportunidade, com efeitos dali para frente?",
   "v": "**Anulação:** ilegalidade, Administração ou Judiciário, efeitos retroativos. **Revogação:** conveniência e oportunidade, só a Administração, efeitos dali para frente.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Anulação",
+   "Revogação",
+   "Convalidação",
+   "Cassação"
+  ],
+  "a": 1
  },
  {
-  "f": "Excesso de poder × desvio de finalidade.",
+  "f": "Como se chama agir dentro da competência, mas com finalidade diferente da prevista em lei?",
   "v": "**Excesso:** age além da competência. **Desvio:** age dentro da competência, mas com fim diferente do legal. Ambos geram nulidade.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Excesso de poder",
+   "Vício de forma",
+   "Desvio de finalidade",
+   "Inexistência de motivo"
+  ],
+  "a": 2
  },
  {
-  "f": "Licença × autorização.",
+  "f": "Qual ato é vinculado e definitivo, como o de construir?",
   "v": "**Licença:** vinculada e definitiva (ex.: construir). **Autorização:** discricionária e precária (ex.: porte de arma).",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Licença",
+   "Autorização",
+   "Permissão",
+   "Concessão"
+  ],
+  "a": 0
  },
  {
-  "f": "Atributos do poder de polícia.",
+  "f": "Qual atributo do poder de polícia permite executar a decisão sem ordem judicial prévia?",
   "v": "**Discricionariedade** (em regra), **autoexecutoriedade** (executa sem ir ao juiz) e **coercibilidade** (impõe pela força, se preciso). Cobrar multa exige ação judicial.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Discricionariedade",
+   "Autoexecutoriedade",
+   "Vinculação",
+   "Prescritibilidade"
+  ],
+  "a": 1
  },
  {
-  "f": "As condições do serviço adequado (Lei 8.987/1995).",
+  "f": "Qual condição do serviço adequado (Lei 8.987/1995) trata do preço acessível ao usuário?",
   "v": "Regularidade, continuidade, eficiência, segurança, atualidade, generalidade, cortesia e **modicidade das tarifas**.",
-  "t": "5"
+  "t": "5",
+  "opts": [
+   "Generalidade",
+   "Atualidade",
+   "Modicidade das tarifas",
+   "Cortesia"
+  ],
+  "a": 2
  },
  {
-  "f": "Concessão × permissão × autorização.",
+  "f": "Qual forma de delegação é ato unilateral e precário, sem licitação?",
   "v": "**Concessão:** contrato, licitação, prazo determinado. **Permissão:** contrato de adesão, licitação, precária. **Autorização:** ato unilateral e precário, sem licitação.",
-  "t": "5"
+  "t": "5",
+  "opts": [
+   "Concessão",
+   "Permissão",
+   "Parceria público-privada",
+   "Autorização"
+  ],
+  "a": 3
  },
  {
-  "f": "Encampação × caducidade.",
+  "f": "Qual forma de extinção da concessão ocorre por culpa da concessionária, por decreto, após processo?",
   "v": "**Encampação:** retomada por interesse público, com lei autorizativa e **indenização prévia**. **Caducidade:** extinção por **culpa da concessionária**, por decreto, após processo.",
-  "t": "5"
+  "t": "5",
+  "opts": [
+   "Encampação",
+   "Caducidade",
+   "Anulação",
+   "Advento do termo contratual"
+  ],
+  "a": 1
  },
  {
-  "f": "Serviço uti universi × uti singuli.",
+  "f": "Como se chama o serviço geral e indivisível, como a iluminação pública, pago por impostos?",
   "v": "**Uti universi:** geral e indivisível (iluminação pública), custeado por impostos. **Uti singuli:** individual e divisível (água, energia), remunerado por taxa ou tarifa.",
-  "t": "5"
+  "t": "5",
+  "opts": [
+   "Serviço uti singuli",
+   "Serviço público social",
+   "Serviço uti universi",
+   "Serviço público impróprio"
+  ],
+  "a": 2
  },
  {
-  "f": "Regra de responsabilidade civil do Estado (art. 37, §6º).",
+  "f": "Qual a regra de responsabilidade civil do Estado no art. 37, §6º?",
   "v": "**Objetiva:** a vítima prova conduta, dano e nexo, sem culpa. Vale para pessoas de direito público e para as de direito privado prestadoras de serviço público.",
-  "t": "6"
+  "t": "6",
+  "opts": [
+   "Subjetiva: a vítima deve provar dolo ou culpa do agente",
+   "Subjetiva: a vítima deve provar a falha do serviço",
+   "Objetiva só para pessoas de direito público, nunca privadas",
+   "Objetiva: a vítima não precisa provar culpa do agente"
+  ],
+  "a": 3
  },
  {
-  "f": "Excludentes × risco integral.",
+  "f": "Qual teoria não admite nenhuma excludente de responsabilidade, como no dano nuclear?",
   "v": "**Risco administrativo** (regra): culpa exclusiva da vítima, força maior e fato de terceiro excluem; culpa concorrente só reduz. **Risco integral:** sem excludentes (dano nuclear).",
-  "t": "6"
+  "t": "6",
+  "opts": [
+   "Risco integral",
+   "Risco administrativo",
+   "Culpa do serviço",
+   "Irresponsabilidade do Estado"
+  ],
+  "a": 0
  },
  {
-  "f": "Omissão genérica × omissão específica.",
+  "f": "Qual responsabilidade se aplica à omissão específica, como a do preso sob custódia (STF)?",
   "v": "**Genérica:** responsabilidade subjetiva (culpa por falha do serviço). **Específica** (dever concreto, ex.: preso sob custódia): responsabilidade **objetiva** (STF).",
-  "t": "6"
+  "t": "6",
+  "opts": [
+   "Subjetiva",
+   "Nenhuma, pois omissão não gera dever",
+   "Objetiva",
+   "Subsidiária do particular"
+  ],
+  "a": 2
  },
  {
-  "f": "Ação regressiva e prazo para cobrar do Estado.",
+  "f": "Em quanto tempo a vítima pode cobrar a indenização do Estado?",
   "v": "Regresso contra o agente: só com **dolo ou culpa**, depois de indenizar. Prazo para a vítima cobrar do Estado: **5 anos**.",
-  "t": "6"
+  "t": "6",
+  "opts": [
+   "3 anos",
+   "10 anos",
+   "2 anos",
+   "5 anos"
+  ],
+  "a": 3
  },
  {
-  "f": "Modalidades da Lei 14.133/2021.",
+  "f": "Qual opção traz as modalidades de licitação da Lei 14.133/2021?",
   "v": "**Pregão, concorrência, concurso, leilão e diálogo competitivo.** Tomada de preços e convite foram extintas; é vedado criar outras.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Pregão, concorrência, concurso, leilão e diálogo competitivo",
+   "Pregão, concorrência, concurso, leilão e tomada de preços",
+   "Pregão, concorrência, convite, leilão e diálogo competitivo",
+   "Pregão, concorrência, concurso, leilão e RDC"
+  ],
+  "a": 0
  },
  {
-  "f": "Quais modalidades acabaram com a nova lei?",
+  "f": "Quais modalidades foram extintas pela Lei 14.133/2021?",
   "v": "**Tomada de preços** e **convite**. A 14.133 também revogou a Lei 8.666, a Lei do Pregão (10.520) e o RDC.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Pregão e convite",
+   "Tomada de preços e convite",
+   "Concorrência e tomada de preços",
+   "Concurso e leilão"
+  ],
+  "a": 1
  },
  {
-  "f": "Quando usar o pregão?",
+  "f": "Qual modalidade serve para bens e serviços comuns?",
   "v": "Bens e serviços **comuns** (inclui serviços comuns de engenharia). Critério: menor preço ou maior desconto. Não serve para obras nem serviços técnicos intelectuais.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Concorrência",
+   "Diálogo competitivo",
+   "Concurso",
+   "Pregão"
+  ],
+  "a": 3
  },
  {
-  "f": "Quando usar a concorrência?",
+  "f": "Qual modalidade se usa para obras e serviços especiais de engenharia?",
   "v": "Bens e serviços especiais, **obras** e serviços de engenharia. Critérios: menor preço, maior desconto, melhor técnica, técnica e preço, maior retorno econômico.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Concorrência",
+   "Pregão",
+   "Leilão",
+   "Concurso"
+  ],
+  "a": 0
  },
  {
-  "f": "Para que serve o leilão e qual o critério de julgamento?",
+  "f": "Qual modalidade serve para alienar bens e julga pelo maior lance?",
   "v": "**Alienação** de bens imóveis e de móveis inservíveis ou apreendidos. Critério: **maior lance**. Imóveis exigem avaliação prévia e autorização legislativa (art. 76).",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Pregão",
+   "Leilão",
+   "Concorrência",
+   "Concurso"
+  ],
+  "a": 1
  },
  {
-  "f": "Quando cabe o diálogo competitivo?",
+  "f": "Qual modalidade cabe para objeto inovador ou complexo, com fase de diálogo?",
   "v": "Objeto **inovador ou complexo**, que a Administração não consegue especificar sozinha. Tem fase de diálogo e depois fase competitiva; comissão com no mínimo 3 servidores.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Concorrência",
+   "Concurso",
+   "Diálogo competitivo",
+   "Pregão"
+  ],
+  "a": 2
  },
  {
-  "f": "Mnemônico das fases da licitação (art. 17).",
+  "f": "Qual é a sequência das fases da licitação (art. 17)?",
   "v": "**P**reparar, **D**ivulgar, **P**ropor, **J**ulgar, **H**abilitar, **R**ecorrer, **H**omologar.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Preparatória, divulgação, propostas, julgamento, habilitação, recurso e homologação",
+   "Preparatória, divulgação, habilitação, propostas, julgamento, recurso e homologação",
+   "Divulgação, preparatória, propostas, julgamento, habilitação, recurso e homologação",
+   "Preparatória, divulgação, propostas, habilitação, julgamento, homologação e recurso"
+  ],
+  "a": 0
  },
  {
-  "f": "O que mudou na ordem de julgamento e habilitação?",
+  "f": "Na Lei 14.133/2021, qual é a ordem em regra entre julgamento e habilitação?",
   "v": "Lei 8.666: habilitação **antes** do julgamento. Lei 14.133: **julgamento antes da habilitação** (em regra). A inversão só vale se o edital prever, em ato motivado.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Habilitação antes do julgamento",
+   "Julgamento antes da habilitação",
+   "Habilitação e julgamento na mesma sessão, sempre",
+   "Recurso antes do julgamento"
+  ],
+  "a": 1
  },
  {
-  "f": "Prazo do recurso na licitação (14.133 × 8.666).",
+  "f": "Qual o prazo geral do recurso na licitação pela Lei 14.133/2021 (art. 165)?",
   "v": "**3 dias úteis** na 14.133 (art. 165). Na 8.666 eram 5 dias úteis. Contra advertência, multa ou impedimento: 15 dias úteis.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "5 dias úteis",
+   "10 dias úteis",
+   "3 dias úteis",
+   "3 dias corridos"
+  ],
+  "a": 2
  },
  {
-  "f": "Prazo para impugnar o edital ou pedir esclarecimento.",
+  "f": "Até quando se pode impugnar o edital ou pedir esclarecimento (art. 164)?",
   "v": "Até **3 dias úteis antes** da abertura da sessão. Qualquer pessoa pode pedir (art. 164).",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Até 5 dias úteis antes da abertura da sessão",
+   "Até 3 dias corridos antes da abertura da sessão",
+   "Até 3 dias úteis depois da abertura da sessão",
+   "Até 3 dias úteis antes da abertura da sessão"
+  ],
+  "a": 3
  },
  {
-  "f": "As quatro sanções da Lei 14.133/2021.",
+  "f": "Qual opção traz as quatro sanções da Lei 14.133/2021?",
   "v": "**Advertência; multa** (0,5% a 30% do valor do contrato); **impedimento** de licitar e contratar (até 3 anos); **inidoneidade** (3 a 6 anos).",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Advertência, multa, suspensão temporária e declaração de inidoneidade",
+   "Advertência, multa, impedimento de licitar e declaração de inidoneidade",
+   "Advertência, multa, rescisão do contrato e inidoneidade",
+   "Multa, impedimento, inidoneidade e perda de bens"
+  ],
+  "a": 1
  },
  {
-  "f": "Impedimento × declaração de inidoneidade.",
+  "f": "Qual sanção vale em todos os entes e dura de 3 a 6 anos?",
   "v": "**Impedimento:** até 3 anos, só no ente que aplicou. **Inidoneidade:** 3 a 6 anos, em **todos** os entes; no Executivo, competência de ministro ou secretário.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Impedimento de licitar e contratar",
+   "Multa",
+   "Declaração de inidoneidade",
+   "Advertência"
+  ],
+  "a": 2
  },
  {
-  "f": "Dispensa × inexigibilidade.",
+  "f": "Qual situação é de inexigibilidade, por inviabilidade de competição?",
   "v": "**Dispensa:** competir é possível, mas a lei libera (valor baixo, emergência); rol taxativo. **Inexigibilidade:** competir é inviável (fornecedor exclusivo, artista consagrado); rol exemplificativo.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Contratação de valor baixo, dentro do limite legal",
+   "Contratação em caso de emergência",
+   "Contratação após licitação deserta",
+   "Contratação de fornecedor exclusivo"
+  ],
+  "a": 3
  },
  {
-  "f": "O que é fracionamento de despesa?",
+  "f": "Como se chama dividir a despesa para ficar abaixo do limite da dispensa?",
   "v": "Dividir a despesa para ficar abaixo do limite da dispensa. É **proibido**. A soma considera o exercício, a unidade gestora e objetos da mesma natureza.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Fracionamento de despesa",
+   "Sobrepreço",
+   "Superfaturamento",
+   "Jogo de planilha"
+  ],
+  "a": 0
  },
  {
-  "f": "Limites de alteração unilateral do contrato.",
+  "f": "Qual o limite de acréscimo unilateral do contrato em reforma de edifício ou equipamento?",
   "v": "Acréscimos e supressões de até **25%** do valor inicial atualizado. Em reforma de edifício ou equipamento, acréscimos até **50%**. Macete: \"25 para tudo, 50 só para acréscimo em reforma\".",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "25% do valor inicial atualizado",
+   "20% do valor inicial atualizado",
+   "50% do valor inicial atualizado",
+   "75% do valor inicial atualizado"
+  ],
+  "a": 2
  },
  {
-  "f": "Garantia contratual: modalidades e limite.",
+  "f": "Qual o limite geral da garantia contratual?",
   "v": "Caução, seguro-garantia, fiança bancária e título de capitalização. Limite: **5%** do valor inicial, até **10%** em objetos complexos, com justificativa.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "3% do valor inicial do contrato",
+   "8% do valor inicial do contrato",
+   "15% do valor inicial do contrato",
+   "5% do valor inicial do contrato"
+  ],
+  "a": 3
  },
  {
-  "f": "Duração dos contratos de serviço contínuo (14.133 × 8.666).",
+  "f": "Qual a duração máxima, com prorrogações, dos contratos de serviço contínuo na Lei 14.133/2021?",
   "v": "14.133: **5 anos**, prorrogáveis até **10 anos**. 8.666: 60 meses, prorrogáveis até 72.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "10 anos",
+   "6 anos",
+   "5 anos",
+   "12 anos"
+  ],
+  "a": 0
  },
  {
-  "f": "Quem conduz a licitação na 14.133?",
+  "f": "Quem conduz a licitação na Lei 14.133/2021, fora o pregão?",
   "v": "**Agente de contratação** (servidor efetivo ou empregado de quadro permanente); no pregão, o **pregoeiro**. Comissão de contratação: no mínimo 3 membros. \"Comissão de licitação\" é da lei antiga.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Comissão permanente de licitação",
+   "Agente de contratação",
+   "Ordenador de despesas",
+   "Fiscal do contrato"
+  ],
+  "a": 1
  },
  {
-  "f": "O que é o PNCP?",
+  "f": "Qual portal divulga editais e contratos, sendo a divulgação do contrato condição de eficácia?",
   "v": "Portal Nacional de Contratações Públicas: divulga o edital e os contratos. A divulgação do contrato nele é **condição de eficácia**.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "SICAF",
+   "SIAFI",
+   "Portal da Transparência",
+   "PNCP"
+  ],
+  "a": 3
  },
  {
-  "f": "As três linhas de defesa do controle (art. 169).",
+  "f": "Qual linha de defesa inclui a assessoria jurídica e o controle interno (art. 169)?",
   "v": "**1ª:** servidores, agentes de contratação e governança. **2ª:** assessoria jurídica e controle interno. **3ª:** órgão central de controle interno e tribunal de contas.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Segunda linha",
+   "Primeira linha",
+   "Terceira linha",
+   "Linha de controle externo"
+  ],
+  "a": 0
  },
  {
-  "f": "Ata de registro de preços: vigência e obrigação.",
+  "f": "Qual a vigência da ata de registro de preços?",
   "v": "Vigência de **1 ano**, prorrogável por igual período. A ata **não obriga** a Administração a comprar.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "2 anos, sem prorrogação",
+   "1 ano, prorrogável por igual período",
+   "6 meses, prorrogável por igual período",
+   "5 anos, prorrogável por igual período"
+  ],
+  "a": 1
  },
  {
-  "f": "ETP × termo de referência × projeto básico.",
+  "f": "Qual documento define o objeto em obras e serviços de engenharia?",
   "v": "**ETP:** estudo técnico preliminar, vem primeiro. **TR:** compras e serviços. **Projeto básico:** obras e serviços de engenharia.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Termo de referência",
+   "Estudo técnico preliminar",
+   "Projeto básico",
+   "Matriz de riscos"
+  ],
+  "a": 2
  },
  {
-  "f": "Contratação integrada × semi-integrada.",
+  "f": "Em qual regime o contratado elabora os projetos básico e executivo e executa a obra?",
   "v": "**Integrada:** o contratado faz projeto básico e executivo e executa a obra. **Semi-integrada:** a Administração entrega o projeto básico; o contratado faz o executivo e executa.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Contratação integrada",
+   "Contratação semi-integrada",
+   "Empreitada por preço unitário",
+   "Tarefa"
+  ],
+  "a": 0
  },
  {
-  "f": "Reajuste × repactuação × revisão.",
+  "f": "Qual instituto trata de fato imprevisível, sem prazo mínimo?",
   "v": "**Reajuste:** índice, intervalo mínimo de 1 ano. **Repactuação:** serviços contínuos com dedicação exclusiva de mão de obra, pela variação de custos. **Revisão:** fato imprevisível, sem prazo mínimo.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Reajuste",
+   "Revisão",
+   "Repactuação",
+   "Prorrogação"
+  ],
+  "a": 1
  }
 ]

@@ -150,6 +150,8 @@ def carregar_cartoes(mid):
     for i, c in enumerate(cs, 1):
         if not (isinstance(c, dict) and str(c.get('f', '')).strip() and str(c.get('v', '')).strip()):
             ERROS.append(f'{mid} cartão {i}: precisa de "f" (frente) e "v" (verso) preenchidos')
+        elif 'opts' in c and not (isinstance(c['opts'], list) and len(c['opts']) == 4 and c.get('a') in (0, 1, 2, 3) and all(str(o).strip() for o in c['opts'])):
+            ERROS.append(f'{mid} cartão {i}: "opts" precisa de 4 alternativas e "a" entre 0 e 3')
     return cs
 
 

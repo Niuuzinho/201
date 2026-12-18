@@ -1,5 +1,5 @@
-Textos mais curtos e botões maiores:
-- Menos texto nas telas de matéria, simulado e ajustes.
-- Botões e abas mais fáceis de tocar.
-- Letras maiores e melhor leitura no tema sépia.
-- "Resumão" agora se chama "Resumo".
+Revisão mais fácil enquanto você lê:
+- No fim de cada tópico há um teste rápido de 3 perguntas sobre o que você acabou de ler.
+- O teste completo da matéria continua em Questões.
+- Os cartões agora são de múltipla escolha (415 cartões).
+- Mais questões nos tópicos que tinham poucas (445 no total).

@@ -2,226 +2,541 @@
  {
   "f": "RAM × SSD: qual perde o conteúdo ao desligar?",
   "v": "**RAM** é volátil (perde). **SSD/HD** guardam de forma permanente. ROM/BIOS também é não volátil.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "RAM (memória volátil)",
+   "SSD (memória flash)",
+   "ROM/BIOS (firmware)",
+   "HD (disco magnético)"
+  ],
+  "a": 0
  },
  {
-  "f": "Mbps × MBps",
+  "f": "100 Mbps correspondem a quantos MB/s, aproximadamente?",
   "v": "**Mbps** (b minúsculo) = megabit por segundo (velocidade de internet). **MB/s** = megabyte. 1 byte = 8 bits; 100 Mbps ≈ 12,5 MB/s.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "100 MB/s",
+   "12,5 MB/s",
+   "800 MB/s",
+   "1,25 MB/s"
+  ],
+  "a": 1
  },
  {
   "f": "Impressora multifuncional: entrada, saída ou ambas?",
   "v": "**Entrada e saída** (imprime e digitaliza). Também: monitor touch, pen drive, HD externo.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Somente saída (só imprime papel)",
+   "Somente entrada (só lê o papel)",
+   "Entrada e saída (imprime e digitaliza)",
+   "Processamento (executa programas)"
+  ],
+  "a": 2
  },
  {
-  "f": "Hardware × software × firmware",
+  "f": "Qual termo designa o programa gravado em chip, como a BIOS/UEFI?",
   "v": "**Hardware**: parte física. **Software**: programas. **Firmware**: programa gravado em chip (BIOS/UEFI).",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Hardware",
+   "Software aplicativo",
+   "Software utilitário",
+   "Firmware"
+  ],
+  "a": 3
  },
  {
-  "f": "Tipos de software",
+  "f": "Antivírus, compactador e backup são exemplos de qual tipo de software?",
   "v": "**Básico** (sistema: Windows, Linux) · **Aplicativo** (Word, navegador) · **Utilitário** (antivírus, compactador, backup).",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Software utilitário",
+   "Software básico",
+   "Software aplicativo",
+   "Firmware"
+  ],
+  "a": 0
  },
  {
-  "f": "HD × SSD",
+  "f": "Qual unidade usa memória flash, sem partes móveis, e não deve ser desfragmentada?",
   "v": "**HD**: magnético, partes móveis, mais barato por GB. **SSD**: flash, sem partes móveis, mais rápido e resistente. Desfragmentar só em HD.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "HD (disco magnético)",
+   "SSD",
+   "DVD (disco óptico)",
+   "Fita magnética"
+  ],
+  "a": 1
  },
  {
-  "f": "Delete × Shift+Delete",
+  "f": "Qual combinação apaga um arquivo definitivamente, sem passar pela Lixeira?",
   "v": "**Delete** envia à Lixeira (restaurável). **Shift+Delete** apaga definitivamente, após confirmação.",
-  "t": "2"
+  "t": "2",
+  "opts": [
+   "Delete (tecla sozinha)",
+   "Ctrl+Backspace",
+   "Shift+Delete",
+   "Alt+Delete"
+  ],
+  "a": 2
  },
  {
-  "f": "O que NÃO vai para a Lixeira?",
+  "f": "Arquivos apagados de qual local NÃO vão para a Lixeira?",
   "v": "Arquivos de **pen drive** e de **unidade de rede** (exclusão definitiva). Os do HD interno vão.",
-  "t": "2"
+  "t": "2",
+  "opts": [
+   "Pasta Documentos do HD",
+   "Área de trabalho",
+   "Pasta Downloads do HD",
+   "Pen drive (unidade removível)"
+  ],
+  "a": 3
  },
  {
-  "f": "Atalho do Gerenciador de Tarefas",
+  "f": "Qual atalho abre o Gerenciador de Tarefas diretamente?",
   "v": "**Ctrl+Shift+Esc** (direto). **Ctrl+Alt+Del** abre antes uma tela de segurança.",
-  "t": "2"
+  "t": "2",
+  "opts": [
+   "Ctrl+Shift+Esc",
+   "Ctrl+Alt+Esc",
+   "Alt+Shift+Del",
+   "Ctrl+Win+Esc"
+  ],
+  "a": 0
  },
  {
-  "f": "Win+E · Win+D · Win+L · Win+I · Win+R",
+  "f": "Qual atalho do Windows bloqueia o computador?",
   "v": "**E**xplorador · **D**esktop (área de trabalho) · **L**ock (bloqueia) · **I**nstalações/Configurações · **R**un (Executar).",
-  "t": "2"
+  "t": "2",
+  "opts": [
+   "Win+D",
+   "Win+L",
+   "Win+R",
+   "Win+E"
+  ],
+  "a": 1
  },
  {
-  "f": "Print Screen × Win+Print Screen",
+  "f": "Qual atalho salva a tela inteira como arquivo em Imagens > Capturas de tela?",
   "v": "**Print Screen**: só copia (precisa colar). **Win+Print Screen**: salva o arquivo em Imagens > Capturas de tela. **Win+Shift+S**: captura parte da tela. **Alt+Print**: só a janela ativa.",
-  "t": "2"
+  "t": "2",
+  "opts": [
+   "Print Screen sozinha",
+   "Alt+Print Screen",
+   "Win+Print Screen",
+   "Win+Shift+S"
+  ],
+  "a": 2
  },
  {
-  "f": "Arrastar arquivo: mover ou copiar?",
+  "f": "Arrastar um arquivo de C: para outra unidade (pen drive) faz o quê?",
   "v": "**Mesma unidade**: move. **Outra unidade**: copia. **Ctrl** força copiar; **Shift** força mover; **Alt** cria atalho.",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "Move o arquivo",
+   "Cria um atalho",
+   "Compacta o arquivo",
+   "Copia o arquivo"
+  ],
+  "a": 3
  },
  {
-  "f": "Ctrl+X/V × Ctrl+C/V",
+  "f": "Qual combinação de teclas MOVE o arquivo (o original some)?",
   "v": "**Ctrl+X** + Ctrl+V move (o original some). **Ctrl+C** + Ctrl+V copia (o original fica).",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "Ctrl+X e depois Ctrl+V",
+   "Ctrl+C e depois Ctrl+V",
+   "Ctrl+Z e depois Ctrl+V",
+   "Ctrl+A e depois Ctrl+V"
+  ],
+  "a": 0
  },
  {
-  "f": "FAT32 × exFAT × NTFS",
+  "f": "Qual sistema de arquivos tem limite de 4 GB por arquivo?",
   "v": "**FAT32**: limite de **4 GB por arquivo**. **exFAT**: sem esse limite (pen drives). **NTFS**: padrão do Windows, com permissões.",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "exFAT",
+   "FAT32",
+   "NTFS",
+   "ext4 (Linux)"
+  ],
+  "a": 1
  },
  {
-  "f": "Caracteres proibidos em nome de arquivo",
+  "f": "Qual caractere é PROIBIDO em nome de arquivo no Windows?",
   "v": "`\\ / : * ? \" < > |`",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "- (hífen)",
+   "_ (sublinhado)",
+   "? (interrogação)",
+   "# (cerquilha)"
+  ],
+  "a": 2
  },
  {
-  "f": "Referências do Excel",
+  "f": "Como se chama a referência $A1 ou A$1, que trava só a coluna ou só a linha?",
   "v": "**Relativa** A1 (ajusta tudo) · **Absoluta** $A$1 (nada muda) · **Mista** $A1 ou A$1 (trava só coluna ou só linha). **F4** alterna.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Relativa",
+   "Absoluta",
+   "Circular",
+   "Mista"
+  ],
+  "a": 3
  },
  {
-  "f": "SOMASE: ordem dos argumentos",
+  "f": "Qual é a ordem dos argumentos da função SOMASE?",
   "v": "=SOMASE(**intervalo do critério**; **critério**; **intervalo a somar**).",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "intervalo do critério; critério; intervalo a somar",
+   "intervalo a somar; critério; intervalo do critério",
+   "critério; intervalo do critério; intervalo a somar",
+   "critério; intervalo a somar; intervalo do critério"
+  ],
+  "a": 0
  },
  {
-  "f": "CONT.NÚM × CONT.VALORES × CONT.SE",
+  "f": "Qual função conta apenas as células que contêm números?",
   "v": "CONT.NÚM: só números. CONT.VALORES: células não vazias. CONT.SE: as que atendem ao critério.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "CONT.VALORES",
+   "CONT.NÚM",
+   "CONT.SE",
+   "CONTAR.VAZIO"
+  ],
+  "a": 1
  },
  {
-  "f": "SE com E × OU",
+  "f": "Em um SE com a função E, quando o teste é verdadeiro?",
   "v": "**E**: todas as condições verdadeiras. **OU**: basta uma.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Se ao menos uma condição for verdadeira",
+   "Se nenhuma condição for verdadeira",
+   "Só se todas as condições forem verdadeiras",
+   "Se a primeira condição for verdadeira"
+  ],
+  "a": 2
  },
  {
-  "f": "PROCV: regras",
+  "f": "O que o PROCV devolve quando não encontra o valor procurado?",
   "v": "Busca na **1ª coluna** e só traz dados **à direita**. Último argumento **0** (ou FALSO) = exato. Não achou: **#N/D**.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "#REF!",
+   "#VALOR!",
+   "#DIV/0!",
+   "#N/D"
+  ],
+  "a": 3
  },
  {
-  "f": "Erros do Excel",
+  "f": "Qual erro do Excel indica divisão por zero?",
   "v": "**#DIV/0!** divisão por zero · **#NOME?** nome errado · **#REF!** referência inválida · **#VALOR!** tipo errado · **#N/D** não encontrado · **####** coluna estreita.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "#DIV/0!",
+   "#REF!",
+   "#NOME?",
+   "#VALOR!"
+  ],
+  "a": 0
  },
  {
-  "f": "SOMA(A1:A3) × SOMA(A1;A3)",
+  "f": "O que faz a fórmula =SOMA(A1;A3)?",
   "v": "Dois-pontos = **intervalo** inteiro. Ponto e vírgula = só as **células listadas**.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Soma A1, A2 e A3 (intervalo)",
+   "Soma apenas A1 e A3",
+   "Soma apenas A2, entre as duas",
+   "Gera erro por usar ponto e vírgula"
+  ],
+  "a": 1
  },
  {
-  "f": "Atalhos do Word em português",
+  "f": "No Word em português, qual atalho salva o documento?",
   "v": "**Ctrl+N** negrito · **Ctrl+I** itálico · **Ctrl+S** sublinhado · **Ctrl+B** salvar · **P** imprimir · **T** selecionar tudo · **L** localizar.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Ctrl+S",
+   "Ctrl+P",
+   "Ctrl+B",
+   "Ctrl+N"
+  ],
+  "a": 2
  },
  {
-  "f": "PowerPoint: transição × animação; F5 × Shift+F5",
+  "f": "Qual tecla inicia a apresentação a partir do slide atual?",
   "v": "**Transição**: entre slides. **Animação**: nos objetos dentro do slide. **F5**: do primeiro slide. **Shift+F5**: do slide atual.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "F5",
+   "F7",
+   "F12",
+   "Shift+F5"
+  ],
+  "a": 3
  },
  {
-  "f": "Para × Cc × Cco",
+  "f": "Qual campo do e-mail envia cópia oculta aos demais destinatários?",
   "v": "**Para**: destinatário principal. **Cc**: cópia visível a todos. **Cco**: cópia **oculta**.",
-  "t": "5"
+  "t": "5",
+  "opts": [
+   "Cco",
+   "Cc",
+   "Para",
+   "Assunto"
+  ],
+  "a": 0
  },
  {
-  "f": "Responder × Responder a todos × Encaminhar",
+  "f": "Responder a todos envia a mensagem para quem?",
   "v": "Responder: ao remetente. Responder a todos: remetente + Para + Cc (**nunca Cco**). Encaminhar: a terceiros, **com anexos**.",
-  "t": "5"
+  "t": "5",
+  "opts": [
+   "Só o remetente original",
+   "Remetente, Para e Cc (nunca Cco)",
+   "Remetente, Para, Cc e Cco",
+   "Só quem estava em Cc"
+  ],
+  "a": 1
  },
  {
-  "f": "SMTP × POP3 × IMAP",
+  "f": "Qual protocolo de e-mail ENVIA as mensagens?",
   "v": "**SMTP** envia · **POP3** baixa ao PC (e tira do servidor) · **IMAP** sincroniza, mensagens ficam no servidor.",
-  "t": "5"
+  "t": "5",
+  "opts": [
+   "POP3",
+   "IMAP",
+   "SMTP",
+   "FTP"
+  ],
+  "a": 2
  },
  {
-  "f": "Internet × intranet × extranet",
+  "f": "Qual rede é aberta a parceiros autorizados, como fornecedores e clientes?",
   "v": "**Internet**: pública, mundial. **Intranet**: interna da organização. **Extranet**: parte da intranet aberta a parceiros autorizados.",
-  "t": "6"
+  "t": "6",
+  "opts": [
+   "Intranet",
+   "Internet",
+   "Rede PAN",
+   "Extranet"
+  ],
+  "a": 3
  },
  {
-  "f": "Atalhos de aba do navegador",
+  "f": "Qual atalho do navegador reabre a última aba fechada?",
   "v": "**Ctrl+T** nova aba · **Ctrl+Shift+T** reabre a fechada · **Ctrl+W** fecha · **Ctrl+H** histórico · **Ctrl+J** downloads · **Ctrl+D** favorito.",
-  "t": "6"
+  "t": "6",
+  "opts": [
+   "Ctrl+Shift+T",
+   "Ctrl+T",
+   "Ctrl+W",
+   "Ctrl+J"
+  ],
+  "a": 0
  },
  {
-  "f": "Janela anônima: Chrome/Edge × Firefox",
+  "f": "Qual atalho abre a janela anônima no Chrome e no Edge?",
   "v": "Chrome e Edge (InPrivate): **Ctrl+Shift+N**. Firefox (privativa): **Ctrl+Shift+P**. Não grava rastro **no PC**, mas não esconde do provedor nem do site.",
-  "t": "6"
+  "t": "6",
+  "opts": [
+   "Ctrl+N",
+   "Ctrl+Shift+N",
+   "Ctrl+Shift+A",
+   "Ctrl+Alt+N"
+  ],
+  "a": 1
  },
  {
-  "f": "Operadores do Google",
+  "f": "No Google, qual recurso busca uma frase exata?",
   "v": "**\"aspas\"** frase exata · **-termo** exclui · **site:** dentro do site · **filetype:** tipo de arquivo · **OR** um ou outro · **intitle:** no título.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Hífen antes da palavra",
+   "Prefixo site: antes",
+   "Aspas em volta da frase",
+   "Palavra OR entre os termos"
+  ],
+  "a": 2
  },
  {
-  "f": "SaaS × PaaS × IaaS",
+  "f": "Qual modelo de nuvem entrega um programa pronto, como o Gmail?",
   "v": "**SaaS**: programa pronto (Gmail). **PaaS**: plataforma para desenvolver. **IaaS**: servidores/rede alugados.",
-  "t": "8"
+  "t": "8",
+  "opts": [
+   "PaaS",
+   "IaaS",
+   "DaaS",
+   "SaaS"
+  ],
+  "a": 3
  },
  {
-  "f": "Sincronização é backup?",
+  "f": "Sincronizar arquivos com a nuvem equivale a fazer backup?",
   "v": "**Não.** Apagou ou criptografou aqui, pode replicar na nuvem. Backup é cópia independente.",
-  "t": "8"
+  "t": "8",
+  "opts": [
+   "Não: apagar ou criptografar aqui pode replicar lá",
+   "Sim: a nuvem sempre guarda cópia independente",
+   "Sim, desde que a senha da conta seja forte",
+   "Não: a nuvem nunca permite recuperar arquivos"
+  ],
+  "a": 0
  },
  {
-  "f": "PAN · LAN · MAN · WAN",
+  "f": "Qual rede de computadores abrange uma cidade?",
   "v": "**PAN**: poucos metros. **LAN**: prédio. **MAN**: cidade. **WAN**: país/mundo (a internet).",
-  "t": "9"
+  "t": "9",
+  "opts": [
+   "PAN",
+   "MAN",
+   "LAN",
+   "WAN"
+  ],
+  "a": 1
  },
  {
-  "f": "Roteador × switch × hub × modem",
+  "f": "Qual equipamento liga redes diferentes?",
   "v": "**Roteador**: liga redes diferentes. **Switch**: liga a rede local e envia só ao destino. **Hub**: repete a todos. **Modem**: converte o sinal da operadora.",
-  "t": "9"
+  "t": "9",
+  "opts": [
+   "Switch",
+   "Hub",
+   "Roteador",
+   "Modem"
+  ],
+  "a": 2
  },
  {
-  "f": "DNS × DHCP",
+  "f": "Qual protocolo converte o nome de um site em endereço IP?",
   "v": "**DNS**: nome → IP. **DHCP**: entrega o IP automaticamente. Portas: DNS 53, HTTP 80, HTTPS 443, SMTP 25, POP3 110, IMAP 143.",
-  "t": "9"
+  "t": "9",
+  "opts": [
+   "DHCP",
+   "SMTP",
+   "FTP",
+   "DNS"
+  ],
+  "a": 3
  },
  {
-  "f": "Princípios da segurança",
+  "f": "Qual princípio da segurança é violado quando um dado é alterado indevidamente?",
   "v": "**CID**: Confidencialidade, Integridade, Disponibilidade. Mais: **autenticidade** e **não repúdio**. Vazou, alterou, saiu do ar: três princípios.",
-  "t": "10"
+  "t": "10",
+  "opts": [
+   "Integridade",
+   "Confidencialidade",
+   "Disponibilidade",
+   "Autenticidade"
+  ],
+  "a": 0
  },
  {
-  "f": "Criptografia simétrica × assimétrica",
+  "f": "Na criptografia assimétrica, com qual chave se cifra a mensagem para garantir sigilo?",
   "v": "**Simétrica**: uma chave só, rápida (AES). **Assimétrica**: par público/privado (RSA). Sigilo: cifra com a pública do **destinatário**.",
-  "t": "10"
+  "t": "10",
+  "opts": [
+   "Privada do destinatário",
+   "Pública do destinatário",
+   "Privada do remetente",
+   "Pública do remetente"
+  ],
+  "a": 1
  },
  {
-  "f": "Assinatura × certificado digital",
+  "f": "Na assinatura digital, qual chave assina o documento?",
   "v": "**Assinatura**: chave **privada** assina, pública confere; garante autenticidade, integridade, não repúdio (**sem sigilo**). **Certificado**: liga chave pública a identidade; emitido por **AC** (ICP-Brasil).",
-  "t": "10"
+  "t": "10",
+  "opts": [
+   "Pública do signatário",
+   "Pública do destinatário",
+   "Privada do signatário",
+   "Privada do destinatário"
+  ],
+  "a": 2
  },
  {
-  "f": "Vírus × worm × trojan",
+  "f": "Qual praga se espalha sozinha pela rede, sem ação do usuário?",
   "v": "**Vírus**: infecta arquivos, precisa de ação do usuário. **Worm**: se espalha sozinho pela rede. **Trojan**: disfarçado, não se replica.",
-  "t": "11"
+  "t": "11",
+  "opts": [
+   "Vírus",
+   "Trojan",
+   "Spyware",
+   "Worm"
+  ],
+  "a": 3
  },
  {
-  "f": "Ransomware, spyware, keylogger, backdoor",
+  "f": "Qual malware sequestra os dados e pede resgate?",
   "v": "Ransomware: sequestra dados e pede resgate. Spyware: espiona. Keylogger: grava teclas. Backdoor: acesso remoto escondido.",
-  "t": "11"
+  "t": "11",
+  "opts": [
+   "Ransomware",
+   "Spyware",
+   "Keylogger",
+   "Backdoor"
+  ],
+  "a": 0
  },
  {
-  "f": "Phishing × pharming; DoS × DDoS",
+  "f": "Qual golpe desvia, via DNS, quem digitou o endereço certo para um site falso?",
   "v": "**Phishing**: isca (você clica). **Pharming**: digita o endereço certo e é desviado (DNS). **DDoS**: DoS vindo de muitas máquinas (botnet), ataca a disponibilidade.",
-  "t": "11"
+  "t": "11",
+  "opts": [
+   "Phishing",
+   "Pharming",
+   "DDoS",
+   "Sniffing"
+  ],
+  "a": 1
  },
  {
-  "f": "Antivírus × firewall",
+  "f": "Qual ferramenta filtra conexões por regras, mas NÃO remove vírus?",
   "v": "**Antivírus**: detecta e remove malware. **Firewall**: filtra conexões por regras e **não** remove vírus. Um não substitui o outro.",
-  "t": "12"
+  "t": "12",
+  "opts": [
+   "Antivírus",
+   "Antispyware",
+   "Firewall",
+   "Criptografia"
+  ],
+  "a": 2
  },
  {
-  "f": "Backups: completo × incremental × diferencial",
+  "f": "Qual backup copia o que mudou desde o último backup de qualquer tipo?",
   "v": "**Completo**: tudo; restaura só ele. **Incremental**: desde o último backup; restaura completo + todos. **Diferencial**: desde o último completo; restaura completo + último. Completo e incremental **desmarcam** o atributo.",
-  "t": "12"
+  "t": "12",
+  "opts": [
+   "Completo",
+   "Diferencial",
+   "Espelhamento",
+   "Incremental"
+  ],
+  "a": 3
  },
  {
-  "f": "Regra de backup 3-2-1",
+  "f": "Na regra de backup 3-2-1, o que significa o número 1?",
   "v": "**3** cópias, em **2** tipos de mídia, **1** fora do local (nuvem, outro prédio).",
-  "t": "12"
+  "t": "12",
+  "opts": [
+   "Uma cópia fora do local",
+   "Uma cópia protegida por senha",
+   "Uma cópia feita a cada dia",
+   "Um único tipo de mídia"
+  ],
+  "a": 0
  }
 ]

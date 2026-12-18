@@ -2,226 +2,541 @@
  {
   "f": "Transferência × recolhimento?",
   "v": "**Transferência:** corrente → **intermediário**.\n**Recolhimento:** intermediário → **permanente**.",
-  "t": "4 e 7"
+  "t": "4 e 7",
+  "opts": [
+   "Transferência: intermediário → permanente; recolhimento: corrente → intermediário",
+   "Transferência: corrente → intermediário; recolhimento: intermediário → permanente",
+   "Transferência: corrente → permanente; recolhimento: intermediário → eliminação",
+   "Transferência e recolhimento: ambos levam do corrente ao intermediário"
+  ],
+  "a": 1
  },
  {
   "f": "Valor primário × secundário?",
   "v": "**Primário:** interesse do produtor (administrativo, legal, fiscal).\n**Secundário:** pesquisa e outros usuários (probatório e informativo).",
-  "t": "4 e 7"
+  "t": "4 e 7",
+  "opts": [
+   "Primário: pesquisa histórica; secundário: interesse do produtor",
+   "Primário: valor probatório; secundário: valor administrativo",
+   "Primário: guarda permanente; secundário: eliminação autorizada",
+   "Primário: interesse do produtor; secundário: pesquisa e outros usuários"
+  ],
+  "a": 3
  },
  {
   "f": "Valor dos arquivos corrente, intermediário e permanente?",
   "v": "Corrente: **primário**. Intermediário: **primário** (esgotando). Permanente: **secundário**.",
-  "t": "4 e 7"
+  "t": "4 e 7",
+  "opts": [
+   "Secundário no corrente, primário no intermediário e primário no permanente",
+   "Primário no corrente, secundário no intermediário e secundário no permanente",
+   "Primário nas três idades, sem valor secundário",
+   "Primário no corrente, primário no intermediário e secundário no permanente"
+  ],
+  "a": 3
  },
  {
   "f": "O que é eliminação?",
   "v": "**Destruição** de documentos sem valor permanente, só com **autorização da instituição arquivística pública** (Lei 8.159, art. 9º).",
-  "t": "4 e 7"
+  "t": "4 e 7",
+  "opts": [
+   "Destruição de qualquer documento intermediário, por decisão do setor produtor",
+   "Transferência de documentos sem valor ao arquivo intermediário",
+   "Descarte de documentos duplicados, sem necessidade de autorização",
+   "Destruição de documentos sem valor permanente, com autorização da instituição arquivística pública"
+  ],
+  "a": 3
  },
  {
   "f": "Documento de guarda permanente pode ser eliminado?",
   "v": "**Não.** É inalienável e imprescritível (Lei 8.159, art. 10).",
-  "t": "4 e 7"
+  "t": "4 e 7",
+  "opts": [
+   "Sim, depois de microfilmado ou digitalizado",
+   "Não, pois é inalienável e imprescritível",
+   "Sim, com autorização da chefia do setor produtor",
+   "Sim, após 50 anos de guarda no arquivo permanente"
+  ],
+  "a": 1
  },
  {
   "f": "Arquivo intermediário: apelido e função?",
   "v": "**Pré-arquivo.** Guarda documentos de uso esporádico até cumprir o prazo da TTD, liberando espaço no setor.",
-  "t": "4 e 7"
+  "t": "4 e 7",
+  "opts": [
+   "Arquivo morto: guarda documentos de uso frequente do setor",
+   "Arquivo histórico: guarda documentos de valor secundário",
+   "Pré-arquivo: guarda documentos de uso esporádico até cumprirem o prazo da TTD",
+   "Pré-arquivo: guarda documentos já eliminados pela CPAD"
+  ],
+  "a": 2
  },
  {
   "f": "Guia × inventário × índice",
   "v": "**Guia:** visão geral dos fundos.\n**Inventário:** unidades de um fundo.\n**Índice:** nomes/assuntos/lugares com remissão.",
-  "t": "4 e 7"
+  "t": "4 e 7",
+  "opts": [
+   "Guia: visão geral dos fundos; inventário: unidades de um fundo; índice: nomes e assuntos com remissão",
+   "Guia: unidades de um fundo; inventário: visão geral dos fundos; índice: nomes e assuntos com remissão",
+   "Guia: nomes e assuntos com remissão; inventário: visão geral dos fundos; índice: unidades de um fundo",
+   "Guia: lista de documentos eliminados; inventário: visão geral dos fundos; índice: unidades de um fundo"
+  ],
+  "a": 0
  },
  {
   "f": "Norma brasileira de descrição arquivística?",
   "v": "**NOBRADE**, baseada na ISAD(G).",
-  "t": "4 e 7"
+  "t": "4 e 7",
+  "opts": [
+   "ISAD(G), baseada na NOBRADE",
+   "e-ARQ Brasil, baseada na ISAD(G)",
+   "NOBRADE, baseada na ISAAR(CPF)",
+   "NOBRADE, baseada na ISAD(G)"
+  ],
+  "a": 3
  },
  {
   "f": "Guia-fora serve para quê?",
   "v": "Marca o lugar de um documento **emprestado** na fase corrente.",
-  "t": "4 e 7"
+  "t": "4 e 7",
+  "opts": [
+   "Indicar a destinação final de um documento na TTD",
+   "Marcar o lugar de um documento emprestado na fase corrente",
+   "Separar documentos de um fundo no arquivo permanente",
+   "Registrar a eliminação de documentos autorizada pela CPAD"
+  ],
+  "a": 1
  },
  {
   "f": "Ciclo vital × continuum",
   "v": "**Ciclo vital (três idades):** fases sucessivas.\n**Continuum:** fases integradas desde a produção, em especial no digital.",
-  "t": "4 e 7"
+  "t": "4 e 7",
+  "opts": [
+   "Ciclo vital: fases integradas desde a produção; continuum: fases sucessivas",
+   "Ciclo vital: só documentos digitais; continuum: só documentos em papel",
+   "Ciclo vital: fases sucessivas; continuum: fases integradas desde a produção",
+   "Ciclo vital: duas fases apenas; continuum: cinco fases sucessivas"
+  ],
+  "a": 2
  },
  {
-  "f": "Quais os princípios arquivísticos?",
+  "f": "Qual alternativa traz todos os princípios arquivísticos?",
   "v": "**Proveniência, organicidade, unicidade, indivisibilidade (integridade) e cumulatividade.**",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Proveniência, organicidade, unicidade, oficialidade e cumulatividade",
+   "Proveniência, organicidade, unicidade, indivisibilidade e cumulatividade",
+   "Procedência, organicidade, unicidade, indivisibilidade e periodicidade",
+   "Proveniência, hierarquia, unicidade, indivisibilidade e cumulatividade"
+  ],
+  "a": 1
  },
  {
   "f": "Proveniência × organicidade",
   "v": "**Proveniência:** não misturar documentos de origens diferentes.\n**Organicidade:** documentos refletem estrutura e funções do produtor.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Proveniência: não misturar origens; organicidade: reflexo da estrutura e funções do produtor",
+   "Proveniência: reflexo da estrutura do produtor; organicidade: não misturar origens",
+   "Proveniência: documentos únicos; organicidade: documentos acumulados",
+   "Proveniência: ordenação cronológica; organicidade: ordenação por assunto"
+  ],
+  "a": 0
  },
  {
   "f": "O que diz o princípio da indivisibilidade?",
   "v": "O **fundo** não deve ser dividido, mutilado ou dispersado.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Documentos de origens diferentes não devem ser misturados",
+   "Cada documento é único no conjunto a que pertence",
+   "O fundo não deve ser dividido, mutilado ou dispersado",
+   "O fundo se forma de modo contínuo, por acumulação"
+  ],
+  "a": 2
  },
  {
   "f": "Fundo, série, dossiê e processo: macete",
   "v": "Fundo **origina** (mesma proveniência); série **repete** (mesma espécie); dossiê **reúne** (assunto ou pessoa); processo **decorre** (ação com trâmite).",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Fundo repete; série origina; dossiê decorre; processo reúne",
+   "Fundo reúne; série decorre; dossiê origina; processo repete",
+   "Fundo origina; série reúne; dossiê repete; processo decorre",
+   "Fundo origina; série repete; dossiê reúne; processo decorre"
+  ],
+  "a": 3
  },
  {
   "f": "Arquivo × biblioteca × museu",
   "v": "Arquivo: documentos **orgânicos** de uma atividade.\nBiblioteca: **obras**.\nMuseu: **objetos**.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Arquivo: obras; biblioteca: documentos orgânicos; museu: objetos",
+   "Arquivo: objetos; biblioteca: obras; museu: documentos orgânicos",
+   "Arquivo: documentos orgânicos; biblioteca: objetos; museu: obras",
+   "Arquivo: documentos orgânicos; biblioteca: obras; museu: objetos"
+  ],
+  "a": 3
  },
  {
-  "f": "As sete funções arquivísticas",
+  "f": "Qual alternativa traz as funções arquivísticas?",
   "v": "**Criação, avaliação, aquisição, classificação, descrição, difusão e conservação.** Intrusas típicas: venda, edição.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Criação, avaliação, aquisição, classificação, descrição, edição e conservação",
+   "Criação, avaliação, venda, classificação, descrição, difusão e conservação",
+   "Criação, avaliação, aquisição, classificação, descrição, difusão e conservação",
+   "Criação, avaliação, aquisição, ordenação, descrição, difusão e restauração"
+  ],
+  "a": 2
  },
  {
   "f": "Arquivo especial × especializado",
   "v": "**Especial:** suportes que exigem tratamento próprio (fotos, filmes).\n**Especializado:** uma área (ex.: médico).",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Especial: uma área do conhecimento; especializado: suportes que exigem tratamento próprio",
+   "Especial: arquivo de um só setor; especializado: arquivo de toda a instituição",
+   "Especial: suportes que exigem tratamento próprio; especializado: uma área do conhecimento",
+   "Especial: documentos sigilosos; especializado: documentos digitais"
+  ],
+  "a": 2
  },
  {
   "f": "Arquivo setorial × central",
   "v": "**Setorial:** de um setor.\n**Central:** de toda a instituição.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Setorial: de toda a instituição; central: de um setor",
+   "Setorial: só fase permanente; central: só fase corrente",
+   "Setorial: de um setor; central: de toda a instituição",
+   "Setorial: documentos especiais; central: documentos textuais"
+  ],
+  "a": 2
  },
  {
   "f": "Conceito de gestão de documentos (Lei 8.159, art. 3º)",
   "v": "Procedimentos de **produção, tramitação, uso, avaliação e arquivamento** nas fases **corrente e intermediária**, para **eliminar ou recolher**.",
-  "t": "2"
+  "t": "2",
+  "opts": [
+   "Procedimentos de produção, tramitação, uso, avaliação e arquivamento nas fases corrente e intermediária, para eliminar ou recolher",
+   "Procedimentos de produção, tramitação, uso, avaliação e arquivamento nas fases intermediária e permanente, para eliminar ou preservar",
+   "Procedimentos de classificação, descrição e difusão nas fases corrente e permanente, para fins de pesquisa",
+   "Procedimentos de produção e arquivamento apenas na fase corrente, para eliminar ou transferir"
+  ],
+  "a": 0
  },
  {
   "f": "Três fases da gestão documental",
   "v": "**Produção, utilização e destinação.**",
-  "t": "2"
+  "t": "2",
+  "opts": [
+   "Produção, classificação e difusão",
+   "Produção, utilização e destinação",
+   "Criação, avaliação e preservação",
+   "Utilização, descrição e destinação"
+  ],
+  "a": 1
  },
  {
   "f": "Conarq: o que é?",
   "v": "Conselho vinculado ao Arquivo Nacional; define a **política nacional de arquivos** e é o órgão central do **Sinar**.",
-  "t": "2"
+  "t": "2",
+  "opts": [
+   "Conselho vinculado ao Arquivo Nacional, que define a política nacional de arquivos e é órgão central do Sinar",
+   "Comissão de cada órgão que avalia os documentos e elabora a TTD",
+   "Unidade do Arquivo Nacional que recolhe os documentos permanentes",
+   "Órgão vinculado ao Ministério da Justiça que fiscaliza o acesso à informação"
+  ],
+  "a": 0
  },
  {
-  "f": "Prazos máximos de sigilo (LAI)",
+  "f": "Quais são os prazos máximos de sigilo da LAI (ultrassecreta, secreta e reservada)?",
   "v": "Ultrassecreta **25 anos**; secreta **15**; reservada **5**.",
-  "t": "2"
+  "t": "2",
+  "opts": [
+   "30, 20 e 10 anos",
+   "25, 10 e 5 anos",
+   "50, 25 e 15 anos",
+   "25, 15 e 5 anos"
+  ],
+  "a": 3
  },
  {
   "f": "O que o diagnóstico levanta?",
   "v": "Produtores, volume (**metros lineares**), datas-limite, organização, estado de conservação, instalações, pessoal e fluxos.",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "Produtores, volume em metros lineares, destinação final, prazos de guarda e lista de eliminação",
+   "Produtores, datas-limite e instrumentos de pesquisa, com eliminação imediata do que for duplicado",
+   "Volume em metros cúbicos, valor probatório, classificação e plano de descarte",
+   "Produtores, volume em metros lineares, datas-limite, organização, conservação, instalações, pessoal e fluxos"
+  ],
+  "a": 3
  },
  {
   "f": "Diagnóstico: elimina ou reorganiza?",
   "v": "**Não.** Só levanta e analisa. A intervenção vem depois.",
-  "t": "3"
+  "t": "3",
+  "opts": [
+   "Sim: elimina os documentos sem valor encontrados no levantamento",
+   "Sim: reorganiza o acervo no mesmo momento do levantamento",
+   "Sim: transfere os documentos ao arquivo intermediário",
+   "Não: só levanta e analisa, e a intervenção vem depois"
+  ],
+  "a": 3
  },
  {
-  "f": "Atividades do protocolo",
+  "f": "Quais são as atividades do protocolo?",
   "v": "**Recebimento, registro, classificação, distribuição, tramitação e expedição.**",
-  "t": "5"
+  "t": "5",
+  "opts": [
+   "Recebimento, registro, classificação, distribuição, tramitação e expedição",
+   "Recebimento, registro, avaliação, distribuição, tramitação e eliminação",
+   "Recebimento, autuação, classificação, apensação, tramitação e expedição",
+   "Produção, registro, classificação, distribuição, difusão e expedição"
+  ],
+  "a": 0
  },
  {
   "f": "O que é o NUP?",
   "v": "**Número Único de Protocolo**, que identifica o processo no governo federal até o fim.",
-  "t": "5"
+  "t": "5",
+  "opts": [
+   "Número de Unidade de Processo, que identifica o setor produtor",
+   "Número Único de Preservação, que identifica o documento permanente",
+   "Número Único de Protocolo, que identifica o processo no governo federal até o fim",
+   "Número de Uso do Protocolo, reiniciado a cada ano em cada órgão"
+  ],
+  "a": 2
  },
  {
   "f": "Autuação × juntada",
   "v": "**Autuação:** forma o processo.\n**Juntada:** acrescenta documento a processo já autuado.",
-  "t": "5"
+  "t": "5",
+  "opts": [
+   "Autuação: acrescenta documento a processo já autuado; juntada: forma o processo",
+   "Autuação: une processos de forma definitiva; juntada: une de forma provisória",
+   "Autuação: forma o processo; juntada: acrescenta documento a processo já autuado",
+   "Autuação: retira peça do processo; juntada: separa processos apensados"
+  ],
+  "a": 2
  },
  {
   "f": "Apensação × anexação",
   "v": "**Apensação:** união **provisória** (cada um mantém identidade).\n**Anexação:** união **definitiva**.",
-  "t": "5"
+  "t": "5",
+  "opts": [
+   "Apensação: união definitiva; anexação: união provisória",
+   "Apensação: retirada de peça; anexação: separação de processos",
+   "Apensação: união provisória; anexação: união definitiva",
+   "Apensação e anexação: ambas são uniões provisórias"
+  ],
+  "a": 2
  },
  {
   "f": "Desentranhamento × desapensação",
   "v": "**Desentranhar:** retirar peça do processo.\n**Desapensar:** separar processos apensados.",
-  "t": "5"
+  "t": "5",
+  "opts": [
+   "Desentranhar: retirar peça do processo; desapensar: separar processos apensados",
+   "Desentranhar: separar processos apensados; desapensar: retirar peça do processo",
+   "Desentranhar: acrescentar peça ao processo; desapensar: unir processos",
+   "Desentranhar: eliminar o processo; desapensar: transferi-lo ao arquivo intermediário"
+  ],
+  "a": 0
  },
  {
   "f": "Classificar × avaliar",
   "v": "**Classificar:** organizar por funções e atividades (plano).\n**Avaliar:** definir prazo e destino (TTD). Primeiro classifica.",
-  "t": "6"
+  "t": "6",
+  "opts": [
+   "Classificar: organizar por funções e atividades; avaliar: definir prazo e destino. Primeiro classifica",
+   "Classificar: definir prazo e destino; avaliar: organizar por funções e atividades",
+   "Classificar: eliminar o que não tem valor; avaliar: organizar por assunto",
+   "Classificar e avaliar: mesma operação, feita ao mesmo tempo"
+  ],
+  "a": 0
  },
  {
-  "f": "O que traz a TTD?",
+  "f": "O que a TTD traz?",
   "v": "Classe, **prazo na fase corrente**, **prazo na fase intermediária**, **destinação final** (eliminação ou guarda permanente) e observações.",
-  "t": "6"
+  "t": "6",
+  "opts": [
+   "Classe, prazo no corrente, prazo no intermediário, destinação final e observações",
+   "Classe, valor financeiro, prazo de sigilo, destinação final e observações",
+   "Classe, prazo no permanente, método de arquivamento, destinação final e observações",
+   "Classe, prazo no corrente, prazo no intermediário, autor e data de abertura"
+  ],
+  "a": 0
  },
  {
   "f": "Quem é a CPAD?",
   "v": "**Comissão Permanente de Avaliação de Documentos**, multidisciplinar. Avalia e subsidia a TTD.",
-  "t": "6"
+  "t": "6",
+  "opts": [
+   "Comissão Permanente de Arquivo e Documentação, que elabora o plano de classificação",
+   "Comissão Permanente de Avaliação de Documentos, multidisciplinar, que avalia e subsidia a TTD",
+   "Conselho Permanente de Avaliação de Documentos, vinculado ao Arquivo Nacional",
+   "Comissão Provisória de Avaliação de Documentos, formada só por arquivistas"
+  ],
+  "a": 1
  },
  {
   "f": "Como ler o dígito-terminal 12-34-56?",
   "v": "Da **direita para a esquerda**: primário **56**, secundário **34**, terciário **12**.",
-  "t": "6"
+  "t": "6",
+  "opts": [
+   "Da esquerda para a direita: primário 12, secundário 34, terciário 56",
+   "Da direita para a esquerda: primário 56, secundário 34, terciário 12",
+   "Da direita para a esquerda: primário 56, secundário 12, terciário 34",
+   "Da esquerda para a direita: primário 56, secundário 34, terciário 12"
+  ],
+  "a": 1
  },
  {
   "f": "Método direto × indireto",
   "v": "**Direto:** vai à pasta (ex.: alfabético).\n**Indireto:** consulta índice antes (ex.: numérico).",
-  "t": "6"
+  "t": "6",
+  "opts": [
+   "Direto: consulta índice antes (numérico); indireto: vai à pasta (alfabético)",
+   "Direto: vai à pasta (alfabético); indireto: consulta índice antes (numérico)",
+   "Direto: vai à pasta (numérico); indireto: consulta índice antes (alfabético)",
+   "Direto: ordem cronológica; indireto: ordem por assunto"
+  ],
+  "a": 1
  },
  {
   "f": "Espécie × tipo documental",
   "v": "**Espécie:** a forma (ata, ofício).\n**Tipo:** espécie + atividade (ata de reunião de conselho).",
-  "t": "8"
+  "t": "8",
+  "opts": [
+   "Espécie: espécie mais a atividade; tipo: a forma (ata, ofício)",
+   "Espécie: a forma (ata, ofício); tipo: espécie mais a atividade",
+   "Espécie: o material (papel, filme); tipo: a configuração física",
+   "Espécie: o sistema de signos; tipo: o suporte"
+  ],
+  "a": 1
  },
  {
   "f": "Suporte × formato × gênero",
   "v": "**Suporte:** material (papel, filme).\n**Formato:** configuração física (folha, rolo).\n**Gênero:** sistema de signos (textual, iconográfico).",
-  "t": "8"
+  "t": "8",
+  "opts": [
+   "Suporte: material; formato: configuração física; gênero: sistema de signos",
+   "Suporte: configuração física; formato: material; gênero: sistema de signos",
+   "Suporte: sistema de signos; formato: material; gênero: configuração física",
+   "Suporte: material; formato: sistema de signos; gênero: configuração física"
+  ],
+  "a": 0
  },
  {
   "f": "Normas da microfilmagem",
   "v": "**Lei 5.433/1968** e **Decreto 1.799/1996**. O microfilme feito conforme a lei vale como o original.",
-  "t": "9"
+  "t": "9",
+  "opts": [
+   "Lei 8.159/1991 e Decreto 10.278/2020",
+   "Lei 12.682/2012 e Decreto 1.799/1996",
+   "Lei 5.433/1968 e Decreto 10.278/2020",
+   "Lei 5.433/1968 e Decreto 1.799/1996"
+  ],
+  "a": 3
  },
  {
   "f": "Microfilmagem × digitalização",
   "v": "Microfilme: **analógico**, em filme.\nDigitalização: **digital** (Lei 12.682/2012 e Decreto 10.278/2020).",
-  "t": "9"
+  "t": "9",
+  "opts": [
+   "Microfilme: digital, em arquivo; digitalização: analógica, em filme",
+   "Microfilme: analógico, em filme; digitalização: digital",
+   "Microfilme: só para documentos permanentes; digitalização: só para correntes",
+   "Microfilme e digitalização: ambos analógicos, com valor legal idêntico"
+  ],
+  "a": 1
  },
  {
   "f": "Eliminar original microfilmado: exceção?",
   "v": "Não vale para documento de **valor histórico (permanente)**.",
-  "t": "9"
+  "t": "9",
+  "opts": [
+   "Não vale para documento de valor fiscal ainda em prazo de guarda",
+   "Não vale para documento de valor histórico (permanente)",
+   "Não vale para documento corrente em uso no setor",
+   "Não vale para documento microfilmado sem autorização da CPAD"
+  ],
+  "a": 1
  },
  {
   "f": "GED × SIGAD",
   "v": "**GED:** capta, armazena e recupera documentos digitais.\n**SIGAD:** aplica regras arquivísticas (classificação, TTD). Requisitos: **e-ARQ Brasil**.",
-  "t": "10"
+  "t": "10",
+  "opts": [
+   "GED: aplica regras arquivísticas (e-ARQ Brasil); SIGAD: só armazena e recupera documentos",
+   "GED: sistema de microfilmagem; SIGAD: sistema de digitalização",
+   "GED: capta, armazena e recupera documentos digitais; SIGAD: aplica regras arquivísticas (e-ARQ Brasil)",
+   "GED: descreve acervos permanentes; SIGAD: gerencia o protocolo"
+  ],
+  "a": 2
  },
  {
   "f": "Migração × emulação",
   "v": "**Migração:** converte para formato/suporte atual.\n**Emulação:** recria o ambiente antigo.",
-  "t": "10"
+  "t": "10",
+  "opts": [
+   "Migração: converte para formato atual; emulação: recria o ambiente antigo",
+   "Migração: recria o ambiente antigo; emulação: converte para formato atual",
+   "Migração: transfere ao arquivo intermediário; emulação: recolhe ao permanente",
+   "Migração e emulação: ambas convertem o formato do arquivo"
+  ],
+  "a": 0
  },
  {
   "f": "Preservação × conservação × restauração (leitura didática)",
   "v": "**Preservação:** preventiva, ampla.\n**Conservação:** cuidado direto e rotineiro.\n**Restauração:** correção do já danificado, por especialista.",
-  "t": "11"
+  "t": "11",
+  "opts": [
+   "Preservação: preventiva e ampla; conservação: cuidado direto e rotineiro; restauração: correção do já danificado",
+   "Preservação: corretiva e especializada; conservação: preventiva e ampla; restauração: cuidado rotineiro",
+   "Preservação: cuidado direto e rotineiro; conservação: preventiva e ampla; restauração: correção do já danificado",
+   "Preservação: correção do já danificado; conservação: cuidado rotineiro; restauração: preventiva e ampla"
+  ],
+  "a": 0
  },
  {
   "f": "Fator mais crítico do clima para o papel?",
   "v": "A **estabilidade** de temperatura e umidade (cerca de 20 °C e 45% a 60% de umidade). Umidade acima de ~65% favorece fungos.",
-  "t": "11"
+  "t": "11",
+  "opts": [
+   "A estabilidade de temperatura e umidade (cerca de 20 °C e 45% a 60%)",
+   "A baixa temperatura (cerca de 5 °C), com umidade acima de 70%",
+   "A alta luminosidade, com ventilação mínima",
+   "O isolamento total do ar, em ambiente fechado"
+  ],
+  "a": 0
  },
  {
   "f": "Nato digital × digitalizado",
   "v": "**Nato digital:** produzido já em meio digital.\n**Digitalizado:** conversão de documento físico em imagem digital.",
-  "t": "10"
+  "t": "10",
+  "opts": [
+   "Nato digital: conversão de documento físico em imagem; digitalizado: produzido já em meio digital",
+   "Nato digital: documento microfilmado; digitalizado: documento em papel",
+   "Nato digital e digitalizado: ambos nascem em papel",
+   "Nato digital: produzido já em meio digital; digitalizado: conversão de documento físico em imagem"
+  ],
+  "a": 3
  },
  {
-  "f": "Agentes de deterioração",
+  "f": "Qual alternativa classifica corretamente os agentes de deterioração?",
   "v": "**Físicos** (luz, temperatura, umidade); **químicos** (acidez, oxidação de clipes); **biológicos** (fungos, insetos, roedores); **antrópicos**; **desastres**.",
-  "t": "11"
+  "t": "11",
+  "opts": [
+   "Físicos (fungos, insetos), químicos (luz), biológicos (acidez), antrópicos e desastres",
+   "Físicos (luz, umidade), químicos (fungos), biológicos (acidez), antrópicos e desastres",
+   "Físicos (luz, umidade), químicos (acidez), biológicos (fungos), antrópicos e desastres",
+   "Físicos (acidez, clipes), químicos (luz), biológicos (roedores), humanos e incêndio apenas"
+  ],
+  "a": 2
  }
 ]

@@ -2,251 +2,601 @@
  {
   "f": "Quando acentuar proparoxítonas?",
   "v": "**Sempre**: lâmpada, público, ônibus, pássaro.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Só se terminarem em vogal",
+   "Só se terminarem em l, r ou x",
+   "Só quando a sílaba tônica é aberta",
+   "Sempre, sem exceção"
+  ],
+  "a": 3
  },
  {
-  "f": "Paroxítonas: terminações que levam acento?",
+  "f": "Qual paroxítona deve receber acento gráfico?",
   "v": "l, n, r, x, ps, ã(s), ão(s), i(s), us, um/uns e ditongo (fácil, hífen, tórax, órgão, lápis, vírus, álbum, história).",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "jovem",
+   "tórax",
+   "ontem",
+   "homem"
+  ],
+  "a": 1
  },
  {
-  "f": "Oxítonas: quando levam acento?",
+  "f": "Qual oxítona deve receber acento gráfico?",
   "v": "Terminadas em a(s), e(s), o(s), em/ens: sofá, café, avô, também, parabéns.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "café",
+   "papel",
+   "urubu",
+   "anel"
+  ],
+  "a": 0
  },
  {
-  "f": "Ideia, assembleia, heroico, jiboia: acento?",
+  "f": "Por que \"ideia\" e \"jiboia\" não têm acento?",
   "v": "**Sem acento**: ditongo aberto éi/ói só é acentuado em oxítonas e monossílabos (papéis, herói, céu).",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Só palavras com i tônico perdem o acento",
+   "Palavras terminadas em a nunca levam acento",
+   "Ditongo aberto em paroxítona não é mais acentuado",
+   "Ditongos abertos nunca levam acento"
+  ],
+  "a": 2
  },
  {
-  "f": "Hífen × hifens: acento?",
+  "f": "Qual é a grafia correta do plural de \"hífen\"?",
   "v": "hífen leva (termina em n); **hifens** não (termina em ens). Item/itens também não.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "hífens",
+   "hifens",
+   "hifenes",
+   "hífenes"
+  ],
+  "a": 1
  },
  {
-  "f": "Plural de ter e vir; plural de ler, ver, crer",
+  "f": "Qual é a grafia correta da 3ª pessoa do plural de \"ver\"?",
   "v": "Têm, vêm (circunflexo); **leem, veem, creem** (sem acento). Singular: tem, vem.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "vêem",
+   "véem",
+   "veem",
+   "vem"
+  ],
+  "a": 2
  },
  {
-  "f": "Prefixo termina em vogal + palavra com vogal diferente",
+  "f": "Prefixo terminado em vogal + palavra iniciada por vogal diferente: o que fazer?",
   "v": "Junta: autoescola, extraescolar, infraestrutura, autoestima.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Usa hífen (auto-estima)",
+   "Usa hífen só em palavra composta",
+   "Dobra a vogal final do prefixo",
+   "Junta, sem hífen (autoestima)"
+  ],
+  "a": 3
  },
  {
-  "f": "Prefixo + r ou s",
+  "f": "Prefixo terminado em vogal + palavra iniciada por r ou s: o que fazer?",
   "v": "Junta e **dobra**: antissocial, contrarregra, ultrassom, minissaia.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Junta e dobra a letra (antissocial)",
+   "Junta sem dobrar (antisocial)",
+   "Usa hífen (anti-social)",
+   "Dobra só o s e mantém o r simples"
+  ],
+  "a": 0
  },
  {
-  "f": "Mesma vogal no encontro prefixo + palavra",
+  "f": "Prefixo termina na mesma vogal com que a palavra começa: o que fazer?",
   "v": "Hífen: anti-inflamatório, micro-ondas, arqui-inimigo. **Exceção:** co- e re- juntam (coordenar, reeleição).",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Junta sempre (microondas), sem exceção",
+   "Hífen (micro-ondas); co- e re- juntam",
+   "Hífen, inclusive com co- e re- (re-eleição)",
+   "Junta e dobra a vogal (micrroondas)"
+  ],
+  "a": 1
  },
  {
-  "f": "Prefixos sempre com hífen",
+  "f": "Qual destes prefixos sempre exige hífen?",
   "v": "ex-, vice-, sem-, além-, aquém-, recém-: ex-diretor, vice-reitor, sem-terra, recém-nascido.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "vice- (vice-reitor)",
+   "infra- (infraestrutura)",
+   "auto- (autoescola)",
+   "contra- (contrarregra)"
+  ],
+  "a": 0
  },
  {
-  "f": "Pré-, pós-, pró-: hífen?",
+  "f": "Qual grafia está correta?",
   "v": "Com hífen quando **tônicos** (pré-escolar, pós-graduação, pró-reitor); átonos juntam (preexistir, promover).",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "pósgraduação",
+   "pré-existir",
+   "pró-mover",
+   "pós-graduação"
+  ],
+  "a": 3
  },
  {
-  "f": "Porque × por que × porquê × por quê",
+  "f": "Em \"Não sei ___ ele faltou\", completa-se com:",
   "v": "porque = causa/resposta; por que = pergunta no meio ou indireta; porquê = substantivo (o porquê); por quê = pergunta no fim.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "porque",
+   "porquê",
+   "por que",
+   "por quê"
+  ],
+  "a": 2
  },
  {
-  "f": "Mal × mau",
+  "f": "Complete: \"Ele é um ___ aluno e foi ___ na prova.\"",
   "v": "mal = oposto de bem; mau = oposto de bom. Passou mal; um mau aluno.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "mal; mau",
+   "mau; mau",
+   "mal; mal",
+   "mau; mal"
+  ],
+  "a": 3
  },
  {
-  "f": "Há × a (tempo)",
+  "f": "Qual frase está correta?",
   "v": "**Há** = passado (há dois dias); **a** = futuro ou distância (daqui a dois dias).",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "O evento começa daqui há dois dias.",
+   "O evento começou a dois dias.",
+   "O evento começa daqui a dois dias.",
+   "O evento começou daqui há dois dias."
+  ],
+  "a": 2
  },
  {
-  "f": "Ao encontro de × de encontro a",
+  "f": "Em \"A decisão foi ___ os interesses dos servidores\" (contrária a eles), usa-se:",
   "v": "Ao encontro de = em direção, a favor; **de encontro a** = contra, choque.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "de encontro a",
+   "ao encontro de",
+   "de encontro de",
+   "ao encontro a"
+  ],
+  "a": 0
  },
  {
-  "f": "Onde × aonde",
+  "f": "Qual frase está correta?",
   "v": "onde = lugar em que (estou); aonde = lugar a que, com verbo de movimento (aonde vai?).",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Aonde você mora atualmente?",
+   "Aonde você vai depois do expediente?",
+   "Onde você vai depois do expediente?",
+   "Aonde ele está agora?"
+  ],
+  "a": 1
  },
  {
-  "f": "Ratificar × retificar",
+  "f": "Qual verbo significa \"corrigir\"?",
   "v": "ratificar = **confirmar**; retificar = **corrigir**.",
-  "t": "8"
+  "t": "8",
+  "opts": [
+   "Ratificar",
+   "Infligir",
+   "Retificar",
+   "Diferir"
+  ],
+  "a": 2
  },
  {
-  "f": "Infringir × infligir",
+  "f": "Qual frase está correta?",
   "v": "infringir = violar (a lei); infligir = aplicar (pena, castigo).",
-  "t": "8"
+  "t": "8",
+  "opts": [
+   "O juiz infligiu pena severa ao réu.",
+   "O juiz infringiu pena severa ao réu.",
+   "O réu infligiu a lei de trânsito.",
+   "O servidor infligiu o regulamento interno."
+  ],
+  "a": 0
  },
  {
-  "f": "Deferir × diferir",
+  "f": "Em \"O pedido de licença foi ___ pelo chefe\" (concedido), completa-se com:",
   "v": "deferir = conceder, aprovar; diferir = adiar ou ser diferente.",
-  "t": "8"
+  "t": "8",
+  "opts": [
+   "diferido",
+   "deferido",
+   "indeferido",
+   "preferido"
+  ],
+  "a": 1
  },
  {
-  "f": "Mandado × mandato",
+  "f": "Qual frase está correta?",
   "v": "mandado = ordem judicial; mandato = período de exercício de cargo.",
-  "t": "8"
+  "t": "8",
+  "opts": [
+   "O juiz expediu o mandato de busca.",
+   "O reitor cumpre mandado de quatro anos.",
+   "O vereador foi preso por mandato judicial.",
+   "O juiz expediu o mandado de busca."
+  ],
+  "a": 3
  },
  {
-  "f": "Eminente × iminente",
+  "f": "Qual frase está correta?",
   "v": "eminente = ilustre; iminente = prestes a acontecer.",
-  "t": "8"
+  "t": "8",
+  "opts": [
+   "O iminente professor proferiu a palestra.",
+   "A chuva eminente já alagava a rua.",
+   "O eminente professor proferiu a palestra.",
+   "A demissão eminente do chefe surpreendeu."
+  ],
+  "a": 2
  },
  {
-  "f": "Sessão × seção × cessão",
+  "f": "Qual palavra completa \"a ___ de direitos autorais\"?",
   "v": "sessão = reunião; seção = divisão, parte; cessão = ato de ceder.",
-  "t": "8"
+  "t": "8",
+  "opts": [
+   "sessão",
+   "seção",
+   "secção",
+   "cessão"
+  ],
+  "a": 3
  },
  {
-  "f": "Concessão × oposição",
+  "f": "Qual conjunção expressa concessão e pede subjuntivo?",
   "v": "Concessão (embora, ainda que, mesmo que, conquanto) pede **subjuntivo**; oposição: mas, porém, contudo, todavia, no entanto.",
-  "t": "5"
+  "t": "5",
+  "opts": [
+   "embora",
+   "contudo",
+   "todavia",
+   "porém"
+  ],
+  "a": 0
  },
  {
-  "f": "\"Pois\" antes e depois do verbo",
+  "f": "Em \"Trabalhou o dia todo; está, pois, cansado\", \"pois\" equivale a:",
   "v": "Antes do verbo: explica (= porque). Depois, entre vírgulas: conclui (= portanto).",
-  "t": "5"
+  "t": "5",
+  "opts": [
+   "porque",
+   "portanto",
+   "embora",
+   "contudo"
+  ],
+  "a": 1
  },
  {
-  "f": "Anáfora × catáfora",
+  "f": "Qual recurso coesivo antecipa um termo que ainda será dito?",
   "v": "Anáfora **retoma** o que foi dito; catáfora **antecipa** o que virá.",
-  "t": "5"
+  "t": "5",
+  "opts": [
+   "Anáfora",
+   "Catáfora",
+   "Elipse",
+   "Polissemia"
+  ],
+  "a": 1
  },
  {
-  "f": "Três valores de \"como\"",
+  "f": "Em \"Como não chegou a tempo, perdeu a vaga\", \"como\" expressa:",
   "v": "Causa (início da frase), comparação (forte como um touro) e conformidade (como dizia o chefe).",
-  "t": "5"
+  "t": "5",
+  "opts": [
+   "comparação",
+   "conformidade",
+   "finalidade",
+   "causa"
+  ],
+  "a": 3
  },
  {
-  "f": "Haver (existir) e fazer (tempo): concordância",
+  "f": "Qual frase está correta?",
   "v": "Impessoais, sempre singular: Havia problemas; Faz dois anos; Deve haver erros. Existir concorda.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Haviam muitos candidatos na fila.",
+   "Fazem dois anos que ele assumiu.",
+   "Havia muitos candidatos na fila.",
+   "Devem haver erros no edital."
+  ],
+  "a": 2
  },
  {
-  "f": "Vendem-se × Precisa-se",
+  "f": "Qual frase está correta?",
   "v": "Verbo transitivo direto + se = apassivador, **concorda** (Vendem-se casas). Verbo com preposição + se = indeterminação, **singular** (Precisa-se de funcionários).",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Vendem-se apartamentos novos.",
+   "Vende-se apartamentos novos.",
+   "Precisam-se de funcionários.",
+   "Aluga-se casas e salas."
+  ],
+  "a": 0
  },
  {
-  "f": "Mais de um; um dos que",
+  "f": "Qual frase está correta?",
   "v": "\"Mais de um\" + verbo no singular; \"um dos que\" + verbo no plural.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Mais de um candidato assinaram a lista.",
+   "Mais de um candidatos assinou a lista.",
+   "Mais de um candidatos assinaram a lista.",
+   "Mais de um candidato assinou a lista."
+  ],
+  "a": 3
  },
  {
-  "f": "Anexo, obrigado, quite: variam?",
+  "f": "Qual frase está correta?",
   "v": "Variam (adjetivos). \"Em anexo\" não varia.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Seguem anexas as planilhas.",
+   "Seguem anexo as planilhas.",
+   "Segue anexas as planilhas.",
+   "Seguem anexa as planilhas."
+  ],
+  "a": 0
  },
  {
-  "f": "Meio e bastante: quando variam?",
+  "f": "Qual frase está correta?",
   "v": "Variam como adjetivo/numeral (meia hora, bastantes dúvidas); **não** variam como advérbio (meio cansada, bastante cansada).",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Ela ficou meia cansada depois do plantão.",
+   "Eles estavam bastantes cansados.",
+   "Ela ficou meio cansada depois do plantão.",
+   "Esperei meio hora na fila."
+  ],
+  "a": 2
  },
  {
-  "f": "Assistir, aspirar, visar",
+  "f": "Qual frase está correta?",
   "v": "Ver, desejar e objetivar pedem **a** (assistir ao filme, aspirar a um cargo, visar ao lucro). Dar assistência, respirar e pôr visto: sem preposição.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Ele aspira um cargo público.",
+   "Ele aspira a um cargo público.",
+   "Assistimos o filme no cinema.",
+   "Vamos assistir o jogo hoje."
+  ],
+  "a": 1
  },
  {
-  "f": "Preferir",
+  "f": "Qual frase está correta?",
   "v": "Preferir X **a** Y. Nunca \"do que\" nem \"mais\".",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Prefiro mais café do que chá.",
+   "Prefiro café a chá.",
+   "Prefiro café do que chá.",
+   "Prefiro café mais que chá."
+  ],
+  "a": 1
  },
  {
-  "f": "Obedecer, responder, referir-se",
+  "f": "Qual frase está correta?",
   "v": "Todos com **a**: obedecer às normas, responder ao ofício, referir-se ao processo.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Respondeu o ofício no prazo.",
+   "Obedeceu as normas internas.",
+   "Respondeu ao ofício no prazo.",
+   "O texto refere-se o processo."
+  ],
+  "a": 2
  },
  {
-  "f": "Verbos sem preposição",
+  "f": "Qual frase está correta?",
   "v": "Atingir a meta, cumprir a lei, namorar alguém, implicar (acarretar) multa.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "O aluno atingiu a meta.",
+   "O aluno atingiu à meta.",
+   "O servidor cumpriu à lei.",
+   "A equipe atingiu ao objetivo."
+  ],
+  "a": 0
  },
  {
-  "f": "Chegar, ir, morar",
+  "f": "Qual frase está correta?",
   "v": "Chegar/ir **a** (não em); morar/residir **em**.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Cheguei no trabalho cedo.",
+   "Moro a Salvador há anos.",
+   "Fui no mercado ontem.",
+   "Cheguei ao trabalho cedo."
+  ],
+  "a": 3
  },
  {
-  "f": "Simpatizar, gostar, precisar",
+  "f": "Qual frase está correta?",
   "v": "Simpatizar **com**; gostar **de**; precisar **de**.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Simpatizo à nova chefe.",
+   "Simpatizo com a nova chefe.",
+   "Gosto o café forte.",
+   "Preciso sua ajuda."
+  ],
+  "a": 1
  },
  {
-  "f": "Teste da crase",
+  "f": "No teste da crase, qual substituição indica que há crase?",
   "v": "Troque por palavra masculina: se virar \"ao\", há crase. Fui à escola → Fui ao colégio.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Aparecer \"a\" (Fui a colégio)",
+   "Aparecer \"no\" (Fui no colégio)",
+   "Aparecer \"do\" (Fui do colégio)",
+   "Aparecer \"ao\" (Fui ao colégio)"
+  ],
+  "a": 3
  },
  {
-  "f": "Onde NÃO há crase",
+  "f": "Em qual frase NÃO há crase?",
   "v": "Antes de masculino, verbo, pronome pessoal, artigo indefinido (a uma), palavras repetidas (cara a cara) e cidade sem artigo (Vou a Salvador).",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Chegamos às 14h.",
+   "Saí à noite.",
+   "Vou a Salvador amanhã.",
+   "Refiro-me àquele processo."
+  ],
+  "a": 2
  },
  {
-  "f": "Crase obrigatória",
+  "f": "Em qual frase há crase obrigatória?",
   "v": "Horas (às 14h), locuções femininas (às vezes, à noite, à medida que, à procura de) e antes de aquele/aquela/aquilo (àquele).",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Chegarei às 14h para a reunião.",
+   "Entregou o ofício a ele ontem.",
+   "Começou a redigir o relatório.",
+   "Ficou frente a frente com o chefe."
+  ],
+  "a": 0
  },
  {
-  "f": "Crase facultativa",
+  "f": "Em qual caso a crase é facultativa?",
   "v": "Antes de nome próprio feminino, de possessivo feminino singular e depois de até.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Antes de palavra masculina",
+   "Antes de verbo no infinitivo",
+   "Antes de indicação de horas",
+   "Antes de possessivo feminino singular"
+  ],
+  "a": 3
  },
  {
-  "f": "Vírgula: o que nunca separar",
+  "f": "Qual frase está correta quanto à vírgula?",
   "v": "Sujeito do verbo, verbo do complemento e oração substantiva da principal.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Informo que a reunião foi adiada.",
+   "O diretor da seção, aprovou o relatório.",
+   "A secretária entregou, o ofício ao chefe.",
+   "Informo, que a reunião foi adiada."
+  ],
+  "a": 0
  },
  {
-  "f": "Vírgula isolando termo: quantas?",
+  "f": "Qual frase isola corretamente o termo intercalado?",
   "v": "Em **par** (O diretor, por exemplo, assinou). Uma só no meio é erro.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "O diretor, por exemplo assinou o termo.",
+   "O diretor, por exemplo, assinou o termo.",
+   "O diretor por exemplo, assinou o termo.",
+   "O diretor por exemplo assinou, o termo."
+  ],
+  "a": 1
  },
  {
-  "f": "Próclise: palavras atrativas",
+  "f": "Em qual frase o pronome está bem colocado?",
   "v": "Negação, relativos, interrogativos, indefinidos (tudo, ninguém), conjunção subordinativa e advérbio sem vírgula: Não me disse.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Não disseram-me a verdade.",
+   "Me disseram a verdade ontem.",
+   "Não me disseram a verdade.",
+   "Ninguém disse-me a verdade."
+  ],
+  "a": 2
  },
  {
-  "f": "Ênclise e mesóclise",
+  "f": "Qual frase está correta quanto à colocação pronominal?",
   "v": "Ênclise: início de oração e imperativo afirmativo; nunca depois de particípio. Mesóclise: futuro sem atrativo (Dir-te-ei).",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Direi-te a verdade amanhã.",
+   "Tinha dito-me a verdade.",
+   "Me diga a verdade, por favor.",
+   "Dir-te-ei a verdade amanhã."
+  ],
+  "a": 3
  },
  {
-  "f": "Metáfora × comparação × metonímia",
+  "f": "Qual frase contém metonímia?",
   "v": "Metáfora: semelhança implícita; comparação: tem \"como\"; metonímia: relação (autor pela obra, continente pelo conteúdo).",
-  "t": "8"
+  "t": "8",
+  "opts": [
+   "Sua voz é um veludo.",
+   "Li Machado de Assis nas férias.",
+   "Ela é forte como um touro.",
+   "O tempo é um rio."
+  ],
+  "a": 1
  },
  {
-  "f": "Pressuposto × subentendido",
+  "f": "Em \"João parou de fumar\", qual informação é pressuposta?",
   "v": "Pressuposto não se nega (parou de fumar → fumava); subentendido é sugestão que o falante pode negar.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Que ele nunca voltará a fumar",
+   "Que ele fuma escondido",
+   "Que ele fumava antes",
+   "Que ele gosta de cigarro"
+  ],
+  "a": 2
  },
  {
-  "f": "Oração restritiva × explicativa",
+  "f": "Em \"Os servidores, que chegaram cedo, foram elogiados\", a oração entre vírgulas indica que:",
   "v": "Sem vírgula restringe (só alguns); com vírgula explica e vale para todos.",
-  "t": "6"
+  "t": "6",
+  "opts": [
+   "todos os servidores chegaram cedo",
+   "apenas alguns servidores chegaram cedo",
+   "nenhum servidor foi elogiado",
+   "só os atrasados foram elogiados"
+  ],
+  "a": 0
  },
  {
-  "f": "Pronomes de tratamento",
+  "f": "Qual pronome de tratamento se usa para o reitor de uma universidade?",
   "v": "Vossa Excelência (altas autoridades), **Vossa Magnificência** (reitor), Vossa Senhoria (demais). Verbo e possessivo na 3ª pessoa. \"Doutor\" não é pronome de tratamento.",
-  "t": "11"
+  "t": "11",
+  "opts": [
+   "Vossa Excelência",
+   "Vossa Senhoria",
+   "Vossa Eminência",
+   "Vossa Magnificência"
+  ],
+  "a": 3
  },
  {
-  "f": "Como usar \"cujo\"",
+  "f": "Qual frase usa \"cujo\" corretamente?",
   "v": "Indica posse, concorda com o termo seguinte e **não** admite artigo depois: o autor cujo livro li.",
-  "t": "6"
+  "t": "6",
+  "opts": [
+   "O autor cujo o livro li é baiano.",
+   "O autor que o livro li é baiano.",
+   "O autor cujo livro li é baiano.",
+   "O autor cujo livro li dele é baiano."
+  ],
+  "a": 2
  }
 ]

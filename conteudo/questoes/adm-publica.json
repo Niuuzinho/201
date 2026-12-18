@@ -960,5 +960,200 @@
   "exp": "A nomeação é do Presidente, com lista tríplice do colegiado máximo; ele pode escolher qualquer dos três. A consulta à comunidade é prática, não regra legal.",
   "t": "19",
   "dif": 2
+ },
+ {
+  "q": "Pelo modelo das três linhas de defesa, a auditoria interna ocupa qual posição?",
+  "opts": [
+   "A 1ª linha, executando os controles no dia a dia",
+   "A 2ª linha, monitorando e apoiando os gestores",
+   "Nenhuma, pois só o controle externo avalia riscos",
+   "A 3ª linha, avaliando de forma independente os controles"
+  ],
+  "a": 3,
+  "exp": "A auditoria interna é a 3ª linha: avalia de forma independente a gestão de riscos e os controles. A 1ª linha são os gestores e a 2ª, gestão de riscos, controles internos e compliance.",
+  "t": "11",
+  "dif": 2
+ },
+ {
+  "q": "No âmbito do Governo Digital, qual é a plataforma de acesso unificado aos serviços públicos federais?",
+  "opts": [
+   "gov.br",
+   "Fala.BR",
+   "Portal da Transparência",
+   "Diário Oficial eletrônico"
+  ],
+  "a": 0,
+  "exp": "O acesso unificado é a plataforma gov.br, com conta única e níveis de confiabilidade. Fala.BR registra manifestações de ouvidoria e pedidos de acesso à informação.",
+  "t": "12",
+  "dif": 1
+ },
+ {
+  "q": "De acordo com a Lei 8.159/1991, os documentos de valor permanente são:",
+  "opts": [
+   "alienáveis após 30 anos de guarda",
+   "inalienáveis e imprescritíveis",
+   "inalienáveis, mas prescritíveis",
+   "alienáveis com autorização do CONARQ"
+  ],
+  "a": 1,
+  "exp": "O art. 10 declara os documentos de valor permanente inalienáveis e imprescritíveis. A pegadinha é achar que o decurso do tempo ou uma autorização os libera para venda.",
+  "t": "13",
+  "dif": 2
+ },
+ {
+  "q": "Para que um bem público de uso especial possa ser alienado, é necessário antes:",
+  "opts": [
+   "afetá-lo a uma nova destinação pública",
+   "tombá-lo como patrimônio histórico",
+   "desafetá-lo, retirando a sua destinação pública",
+   "declará-lo passível de usucapião"
+  ],
+  "a": 2,
+  "exp": "Bens de uso especial são afetados e, por isso, inalienáveis enquanto mantiverem a destinação. Só depois da desafetação se tornam dominicais e podem ser vendidos. Bens públicos não sofrem usucapião.",
+  "t": "14",
+  "dif": 2
+ },
+ {
+  "q": "Qual das opções NÃO é um eixo temático da A3P?",
+  "opts": [
+   "Gestão adequada dos resíduos gerados",
+   "Sensibilização e capacitação dos servidores",
+   "Contratações públicas sustentáveis",
+   "Gestão financeira e orçamentária do órgão"
+  ],
+  "a": 3,
+  "exp": "Os eixos da A3P tratam de uso racional de recursos, resíduos, qualidade de vida, sensibilização, contratações sustentáveis e construções sustentáveis. Gestão financeira e orçamentária não é eixo.",
+  "t": "15",
+  "dif": 2
+ },
+ {
+  "q": "Na coleta seletiva solidária da administração federal, os resíduos recicláveis descartados pelos órgãos são destinados a:",
+  "opts": [
+   "associações e cooperativas de catadores",
+   "empresas de reciclagem contratadas por licitação",
+   "almoxarifado do próprio órgão, para reuso",
+   "aterros sanitários municipais conveniados"
+  ],
+  "a": 0,
+  "exp": "A coleta seletiva solidária separa os recicláveis na origem e os entrega a associações e cooperativas de catadores. A palavra solidária indica esse destino social.",
+  "t": "15",
+  "dif": 1
+ },
+ {
+  "q": "Um colega pede a sua senha do sistema 'só dessa vez', por urgência. A conduta correta é:",
+  "opts": [
+   "emprestar, por se tratar de colega de confiança",
+   "recusar, pois a senha é pessoal e intransferível",
+   "emprestar e trocar a senha em seguida",
+   "escrever a senha num papel e deixá-lo com ele"
+  ],
+  "a": 1,
+  "exp": "A senha é pessoal e intransferível, e o titular responde pelo que for feito com ela. Confiança no colega ou urgência não justificam o empréstimo.",
+  "t": "17",
+  "dif": 1
+ },
+ {
+  "q": "Na segurança da informação, o dever do servidor de guardar sigilo sobre assunto da repartição consta de qual lei?",
+  "opts": [
+   "Lei 8.159/1991",
+   "Lei 9.784/1999",
+   "Lei 8.112/1990",
+   "Lei 14.129/2021"
+  ],
+  "a": 2,
+  "exp": "O art. 116, VIII, da Lei 8.112 impõe ao servidor o dever de guardar sigilo sobre assunto da repartição. As demais leis tratam de arquivos, processo administrativo e governo digital.",
+  "t": "17",
+  "dif": 2
+ },
+ {
+  "q": "O pronome de tratamento adequado a um reitor de universidade, conforme o Manual de Redação, é:",
+  "opts": [
+   "Vossa Excelência",
+   "Vossa Eminência",
+   "Vossa Senhoria",
+   "Vossa Magnificência"
+  ],
+  "a": 3,
+  "exp": "Reitores de universidades recebem Vossa Magnificência. Vossa Excelência é para altas autoridades como ministros e juízes, e Vossa Senhoria, para as demais autoridades e particulares.",
+  "t": "18",
+  "dif": 1
+ },
+ {
+  "q": "Assinale a frase que respeita a concordância dos pronomes de tratamento na redação oficial:",
+  "opts": [
+   "Vossa Excelência fez o seu pedido ontem.",
+   "Vossa Excelência fizestes o vosso pedido ontem.",
+   "Vossa Excelência fizeste o vosso pedido ontem.",
+   "Vossa Excelência fez o vosso pedido ontem."
+  ],
+  "a": 0,
+  "exp": "Os pronomes de tratamento levam o verbo na 3ª pessoa e os possessivos seu, sua, e não vosso. As demais frases misturam 2ª pessoa com tratamento de 3ª.",
+  "t": "18",
+  "dif": 2
+ },
+ {
+  "q": "No PCCTAE (Lei 11.091/2005), o cargo de Assistente em Administração pertence a qual nível de classificação?",
+  "opts": [
+   "Nível B",
+   "Nível D",
+   "Nível C",
+   "Nível E"
+  ],
+  "a": 1,
+  "exp": "O Assistente em Administração, de nível médio, está no nível de classificação D. O nível E é o de nível superior.",
+  "t": "19",
+  "dif": 1
+ },
+ {
+  "q": "Segundo o art. 207 da Constituição, as universidades gozam de autonomia:",
+  "opts": [
+   "didático-científica, política e de gestão financeira e patrimonial",
+   "pedagógica, administrativa e de gestão tributária",
+   "didático-científica, administrativa e de gestão financeira e patrimonial",
+   "didático-científica, administrativa e de soberania orçamentária"
+  ],
+  "a": 2,
+  "exp": "A autonomia tem três dimensões: didático-científica, administrativa e de gestão financeira e patrimonial. Autonomia não é soberania: a universidade segue a Constituição e as leis.",
+  "t": "19",
+  "dif": 1
+ },
+ {
+  "q": "Em termos gerais, a natureza jurídica da UFBA é a de:",
+  "opts": [
+   "empresa pública federal vinculada ao MEC",
+   "órgão da administração direta, subordinado ao MEC",
+   "fundação privada supervisionada pelo MEC",
+   "autarquia federal vinculada ao MEC"
+  ],
+  "a": 3,
+  "exp": "As universidades federais são autarquias, pessoas jurídicas de direito público da administração indireta, vinculadas (não subordinadas) ao MEC. Confira a redação exata no Estatuto.",
+  "t": "20",
+  "dif": 1
+ },
+ {
+  "q": "Na estrutura geral das universidades federais, a reitoria exerce função:",
+  "opts": [
+   "executiva, dirigida pelo reitor",
+   "deliberativa superior, como colegiado máximo",
+   "consultiva, formada por usuários dos serviços",
+   "de fiscalização financeira independente"
+  ],
+  "a": 0,
+  "exp": "O reitor dirige o órgão executivo; quem delibera são os conselhos, que são colegiados. A pegadinha é trocar órgão executivo por deliberativo.",
+  "t": "20",
+  "dif": 2
+ },
+ {
+  "q": "O Regimento Geral de uma universidade tem a função de:",
+  "opts": [
+   "criar a universidade e definir sua natureza jurídica por lei",
+   "detalhar o funcionamento do ensino, da pesquisa, da extensão e da vida acadêmica",
+   "prevalecer sobre a Constituição e a LDB nas matérias acadêmicas",
+   "definir a política nacional de ensino superior"
+  ],
+  "a": 1,
+  "exp": "O Estatuto é a norma básica; o Regimento Geral detalha o funcionamento. Ambos obedecem à Constituição, à LDB e às leis federais.",
+  "t": "20",
+  "dif": 2
  }
 ]

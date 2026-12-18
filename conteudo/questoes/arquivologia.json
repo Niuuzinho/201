@@ -518,5 +518,57 @@
   "exp": "Oxidação é processo químico. A prática correta é retirar clipes e grampos metálicos.",
   "t": "11",
   "dif": 1
+ },
+ {
+  "q": "Um setor tem 80 metros lineares de documentos, sem classificação, guardados em caixas no chão de uma sala úmida. A etapa que aponta essas prioridades antes de qualquer intervenção é o:",
+  "opts": [
+   "diagnóstico dos arquivos",
+   "recolhimento dos documentos",
+   "processo de eliminação",
+   "arranjo do fundo"
+  ],
+  "a": 0,
+  "exp": "O diagnóstico levanta volume, organização, conservação e instalações para indicar prioridades. Eliminar, recolher ou arranjar são intervenções que vêm depois.",
+  "t": "3",
+  "dif": 2
+ },
+ {
+  "q": "Sobre o diagnóstico de arquivos, é correto afirmar que ele:",
+  "opts": [
+   "levanta e analisa a situação, sem eliminar nem reorganizar o acervo",
+   "elimina os documentos sem valor encontrados durante o levantamento",
+   "reorganiza o acervo no momento em que o levantamento é feito",
+   "dispensa o levantamento das instalações e do pessoal disponíveis"
+  ],
+  "a": 0,
+  "exp": "A pegadinha é confundir levantar com intervir: o diagnóstico só levanta e analisa. Instalações e pessoal fazem parte do que se levanta.",
+  "t": "3",
+  "dif": 1
+ },
+ {
+  "q": "Um arquivo apresenta fungos porque a umidade do ambiente está em 75%. Em relação à preservação, a medida mais adequada é:",
+  "opts": [
+   "controlar o clima, com desumidificador e ventilação",
+   "retirar apenas os clipes metálicos das folhas",
+   "usar fita adesiva comum nas folhas atingidas",
+   "fechar o ambiente para impedir a circulação do ar"
+  ],
+  "a": 0,
+  "exp": "Umidade acima de cerca de 65% favorece fungos; preservar é corrigir o ambiente. Ar parado piora o problema e fita adesiva comum danifica o papel.",
+  "t": "11",
+  "dif": 2
+ },
+ {
+  "q": "A intervenção especializada em um documento já danificado, feita por um restaurador, com técnicas reversíveis sempre que possível, é a:",
+  "opts": [
+   "restauração",
+   "higienização",
+   "preservação",
+   "descrição"
+  ],
+  "a": 0,
+  "exp": "Restauração é corretiva e especializada. Higienização é cuidado rotineiro da conservação e preservação é preventiva e ampla.",
+  "t": "11",
+  "dif": 1
  }
 ]

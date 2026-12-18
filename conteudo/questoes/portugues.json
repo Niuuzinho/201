@@ -765,5 +765,18 @@
   "exp": "Redação oficial é impessoal, formal e objetiva: verbos como \"informo\" e \"encaminho\", sem gíria (pra), sem primeira pessoa subjetiva (acho, gosto) e sem adjetivo de opinião (excelente).",
   "t": "11",
   "dif": 2
+ },
+ {
+  "q": "Um engenheiro que usa termos técnicos como \"carga\" e \"vão\" ao conversar com outros engenheiros emprega, nesse contexto, uma linguagem própria da profissão, chamada",
+  "opts": [
+   "gíria regional.",
+   "arcaísmo.",
+   "neologismo.",
+   "jargão."
+  ],
+  "a": 3,
+  "exp": "Jargão é a linguagem específica de uma profissão; gíria é a linguagem de um grupo social. A pegadinha é confundir jargão (profissão) com gíria (grupo) ou com variação regional.",
+  "t": "10",
+  "dif": 2
  }
 ]

@@ -2,301 +2,721 @@
  {
   "f": "Prazo da **posse** na Lei 8.112 e prazo do **exercício**?",
   "v": "Posse: até **30 dias** da publicação do ato de provimento. Exercício: até **15 dias** da posse. Macete: \"30-15\".",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Posse: 30 dias; exercício: 15 dias",
+   "Posse: 15 dias; exercício: 30 dias",
+   "Posse: 30 dias; exercício: 30 dias",
+   "Posse: 60 dias; exercício: 15 dias"
+  ],
+  "a": 0
  },
  {
   "f": "Quem toma posse e **não entra em exercício** no prazo?",
   "v": "É **exonerado de ofício**. Quem nem toma posse no prazo: o ato de provimento fica **sem efeito**.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "É demitido por abandono de cargo",
+   "É exonerado de ofício",
+   "Tem o ato de provimento tornado sem efeito",
+   "Fica em disponibilidade remunerada"
+  ],
+  "a": 1
  },
  {
-  "f": "Investidura × nomeação × exercício.",
+  "f": "Na Lei 8.112, a investidura em cargo público ocorre com:",
   "v": "**Investidura = posse.** Nomeação provê o cargo; exercício é o início efetivo do trabalho.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "a nomeação",
+   "o exercício",
+   "a posse",
+   "a publicação do edital"
+  ],
+  "a": 2
  },
  {
-  "f": "Remoção × redistribuição.",
+  "f": "Qual instituto desloca o cargo para outro órgão do mesmo Poder, com apreciação prévia do SIPEC?",
   "v": "**Remoção** desloca o **servidor** (mesmo quadro). **Redistribuição** desloca o **cargo** (outro órgão do mesmo Poder, com apreciação prévia do SIPEC).",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Remoção",
+   "Reversão",
+   "Readaptação",
+   "Redistribuição"
+  ],
+  "a": 3
  },
  {
-  "f": "Reversão × reintegração × recondução × aproveitamento.",
+  "f": "Como se chama o retorno do servidor aposentado à atividade?",
   "v": "Reversão: **aposentado** volta. Reintegração: **demitido** com demissão invalidada. Recondução: volta ao **cargo anterior**. Aproveitamento: volta quem estava em **disponibilidade**.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Reversão",
+   "Reintegração",
+   "Recondução",
+   "Aproveitamento"
+  ],
+  "a": 0
  },
  {
-  "f": "Prescrição da pretensão punitiva (art. 142).",
+  "f": "Prescrição da pretensão punitiva (art. 142) para demissão, suspensão e advertência, nessa ordem?",
   "v": "**5 anos** (demissão, cassação, destituição de comissão), **2 anos** (suspensão), **180 dias** (advertência). Macete: 5-2-180.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "5 anos, 3 anos e 90 dias",
+   "5 anos, 2 anos e 180 dias",
+   "2 anos, 1 ano e 180 dias",
+   "5 anos, 2 anos e 120 dias"
+  ],
+  "a": 1
  },
  {
   "f": "Quando recomeça a correr a prescrição interrompida por sindicância ou PAD?",
   "v": "Pela Súmula 635 do STJ, volta a correr por inteiro após **140 dias** da interrupção.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Volta a correr por inteiro após 60 dias",
+   "Volta a correr pela metade após 140 dias",
+   "Volta a correr por inteiro após 140 dias",
+   "Só recomeça com a decisão final do PAD"
+  ],
+  "a": 2
  },
  {
-  "f": "Penalidades do art. 127 (rol).",
+  "f": "Qual destas penalidades NÃO consta do rol do art. 127?",
   "v": "Advertência, suspensão, demissão, cassação de aposentadoria ou disponibilidade, destituição de cargo em comissão e destituição de função comissionada.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Cassação de disponibilidade",
+   "Destituição de função comissionada",
+   "Advertência escrita",
+   "Rebaixamento de padrão"
+  ],
+  "a": 3
  },
  {
   "f": "Suspensão: prazo máximo e substituição por multa.",
   "v": "Até **90 dias**. Pode virar multa de **50% por dia**, se houver conveniência do serviço; o servidor continua trabalhando.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Até 90 dias; multa de 50% por dia",
+   "Até 60 dias; multa de 50% por dia",
+   "Até 90 dias; multa de 30% por dia",
+   "Até 30 dias; multa de 50% por dia"
+  ],
+  "a": 0
  },
  {
-  "f": "Abandono de cargo × inassiduidade habitual.",
+  "f": "Qual ausência configura abandono de cargo?",
   "v": "Abandono: ausência intencional por **mais de 30 dias consecutivos**. Inassiduidade: faltas sem justa causa por **60 dias, interpoladamente, em 12 meses**.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Mais de 60 dias, interpoladamente, em 12 meses",
+   "Mais de 30 dias consecutivos, de forma intencional",
+   "Mais de 15 dias consecutivos, com ou sem justa causa",
+   "Mais de 30 dias interpolados, em 12 meses"
+  ],
+  "a": 1
  },
  {
-  "f": "Sindicância: prazo e resultados possíveis.",
+  "f": "Qual o prazo para concluir a sindicância?",
   "v": "Conclui em **30 dias**, prorrogáveis por igual período. Resulta em arquivamento, advertência, suspensão de **até 30 dias** ou instauração de PAD.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "60 dias, prorrogáveis por igual período",
+   "30 dias, sem possibilidade de prorrogação",
+   "30 dias, prorrogáveis por igual período",
+   "15 dias, prorrogáveis por mais 15"
+  ],
+  "a": 2
  },
  {
   "f": "Quando o PAD é obrigatório?",
   "v": "Para suspensão por **mais de 30 dias**, demissão, cassação e destituição.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Para qualquer advertência e para toda suspensão aplicada",
+   "Só para demissão e cassação de aposentadoria",
+   "Para suspensão por mais de 90 dias",
+   "Para suspensão por mais de 30 dias e penas expulsivas"
+  ],
+  "a": 3
  },
  {
-  "f": "PAD: comissão e prazos.",
+  "f": "Qual a composição da comissão do PAD e o prazo para concluir?",
   "v": "Comissão de **3 servidores estáveis**. Conclusão em **60 dias** (+60). Julgamento em **20 dias** do recebimento. Macete: 60-20.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "3 servidores estáveis; 60 dias, prorrogáveis por mais 60",
+   "2 servidores estáveis; 60 dias, prorrogáveis por mais 60",
+   "3 servidores estáveis; 30 dias, prorrogáveis por mais 15",
+   "3 servidores efetivos; 90 dias, sem prorrogação"
+  ],
+  "a": 0
  },
  {
-  "f": "Rito sumário (Lei 8.112): casos e comissão.",
+  "f": "Quais casos admitem o rito sumário e qual a comissão?",
   "v": "Acumulação ilegal, abandono de cargo e inassiduidade habitual. Comissão de **2 servidores estáveis**; conclusão em 30 dias, prorrogáveis por até 15.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Abandono, inassiduidade e insubordinação; 2 servidores estáveis",
+   "Acumulação ilegal, abandono e inassiduidade; 2 servidores estáveis",
+   "Acumulação ilegal, abandono e inassiduidade; 3 servidores estáveis",
+   "Acumulação ilegal, abandono e corrupção; 2 servidores estáveis"
+  ],
+  "a": 1
  },
  {
   "f": "Afastamento preventivo do servidor investigado.",
   "v": "Até **60 dias**, com remuneração, prorrogável por igual período.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Até 30 dias, sem remuneração, prorrogável por igual período",
+   "Até 90 dias, com remuneração, sem prorrogação",
+   "Até 60 dias, com remuneração, prorrogável por igual período",
+   "Até 60 dias, sem remuneração, prorrogável por 30 dias"
+  ],
+  "a": 2
  },
  {
-  "f": "Estágio probatório e estabilidade.",
+  "f": "Qual o tempo de efetivo exercício exigido para a estabilidade?",
   "v": "Lei 8.112: 24 meses. A estabilidade exige **3 anos** de efetivo exercício (CF, art. 41) e avaliação especial.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "2 anos, com avaliação especial de desempenho",
+   "24 meses, sem avaliação especial de desempenho",
+   "5 anos, com avaliação especial de desempenho",
+   "3 anos, com avaliação especial de desempenho"
+  ],
+  "a": 3
  },
  {
-  "f": "Férias: duração e parcelamento.",
+  "f": "Férias na Lei 8.112: quantos dias por ano e em quantas etapas, no máximo?",
   "v": "**30 dias** por ano, após 12 meses de exercício. Em até **3 etapas**, a pedido do servidor e se houver interesse da Administração. Adicional de **1/3**.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "30 dias, em até 3 etapas",
+   "30 dias, em até 2 etapas",
+   "20 dias, em até 3 etapas",
+   "60 dias, em até 3 etapas"
+  ],
+  "a": 0
  },
  {
   "f": "Licença para capacitação.",
   "v": "Após cada **5 anos** de efetivo exercício, até **3 meses**, **com remuneração**.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Até 3 meses, sem remuneração, a cada 5 anos",
+   "Até 3 meses, com remuneração, a cada 5 anos",
+   "Até 6 meses, com remuneração, a cada 5 anos",
+   "Até 3 meses, com remuneração, a cada 3 anos"
+  ],
+  "a": 1
  },
  {
   "f": "Licença para interesses particulares.",
   "v": "Até **3 anos** consecutivos, **sem remuneração**, a critério da Administração; não vale em estágio probatório.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Até 2 anos consecutivos, sem remuneração",
+   "Até 3 anos consecutivos, com remuneração",
+   "Até 3 anos consecutivos, sem remuneração",
+   "Até 5 anos consecutivos, sem remuneração"
+  ],
+  "a": 2
  },
  {
   "f": "Art. 117: o servidor pode ser sócio de empresa?",
   "v": "Pode ser **acionista, cotista ou comanditário**. Não pode **gerir ou administrar** sociedade privada nem exercer comércio.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Não pode participar de nenhuma sociedade",
+   "Pode administrar, com autorização da chefia",
+   "Pode exercer comércio, desde que fora do horário de trabalho",
+   "Pode ser cotista ou acionista, mas não gerente"
+  ],
+  "a": 3
  },
  {
   "f": "Absolvição criminal afasta a punição administrativa?",
   "v": "Só se **negar a existência do fato ou a autoria**. Por falta de provas, não. As instâncias são independentes.",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "Só se negar o fato ou a autoria",
+   "Sempre que houver absolvição por falta de provas",
+   "Nunca, pois as instâncias são independentes",
+   "Só se o juiz determinar a reintegração"
+  ],
+  "a": 0
  },
  {
-  "f": "Prazo de recurso e de reconsideração na Lei 8.112.",
+  "f": "Qual o prazo do pedido de reconsideração e do recurso (art. 108)?",
   "v": "**30 dias** da publicação ou da ciência (art. 108). O direito de requerer prescreve em 5 anos (demissão, cassação) ou 120 dias (demais casos).",
-  "t": "4"
+  "t": "4",
+  "opts": [
+   "10 dias",
+   "30 dias",
+   "15 dias",
+   "60 dias"
+  ],
+  "a": 1
  },
  {
   "f": "Princípios do art. 37, caput (LIMPE).",
   "v": "**L**egalidade, **I**mpessoalidade, **M**oralidade, **P**ublicidade, **E**ficiência (EC 19/1998).",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Legalidade, impessoalidade, moralidade, probidade, eficiência",
+   "Legalidade, isonomia, moralidade, publicidade, eficiência",
+   "Legalidade, impessoalidade, moralidade, publicidade, eficiência",
+   "Legalidade, impessoalidade, motivação, publicidade, eficácia"
+  ],
+  "a": 2
  },
  {
-  "f": "Validade do concurso público.",
+  "f": "Qual a validade do concurso público?",
   "v": "Até **2 anos**, prorrogável **uma vez** por igual período. Macete: 2 + 2.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Até 2 anos, prorrogável por duas vezes consecutivas",
+   "Até 4 anos, sem possibilidade de prorrogação",
+   "Até 1 ano, prorrogável por igual período",
+   "Até 2 anos, prorrogável uma vez por igual período"
+  ],
+  "a": 3
  },
  {
-  "f": "Cargo em comissão × função de confiança.",
+  "f": "Qual destas só pode ser exercida por servidor efetivo?",
   "v": "Comissão: servidor de carreira ou pessoa de fora, nos limites da lei. Função de confiança: **só servidor efetivo**. Ambos para direção, chefia e assessoramento.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Função de confiança",
+   "Cargo em comissão",
+   "Cargo de natureza especial",
+   "Emprego temporário"
+  ],
+  "a": 0
  },
  {
-  "f": "Acumulação lícita de cargos.",
+  "f": "Qual acumulação de cargos públicos é lícita, havendo compatibilidade de horários?",
   "v": "Proibida, com 3 exceções (com compatibilidade de horários): **2 de professor**; **professor + técnico ou científico**; **2 de saúde** (profissões regulamentadas).",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Um cargo de professor e um de juiz",
+   "Dois cargos de professor",
+   "Dois cargos técnicos de qualquer área",
+   "Um cargo efetivo e um em comissão"
+  ],
+  "a": 1
  },
  {
-  "f": "Estabilidade (art. 41): prazo e perda do cargo.",
+  "f": "Qual hipótese de perda do cargo do servidor estável (art. 41)?",
   "v": "**3 anos** de efetivo exercício + avaliação especial. Perde o cargo por sentença transitada em julgado, PAD com ampla defesa ou avaliação periódica (lei complementar).",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Decisão do chefe imediato sem processo",
+   "Mera instauração de sindicância contra o servidor",
+   "Sentença judicial transitada em julgado",
+   "Parecer da corregedoria sem defesa"
+  ],
+  "a": 2
  },
  {
-  "f": "Responsabilidade civil do Estado (art. 37, §6º).",
+  "f": "Qual o tipo de responsabilidade civil do Estado (art. 37, §6º)?",
   "v": "**Objetiva** (conduta, dano, nexo). Regresso contra o agente **só com dolo ou culpa**.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Subjetiva, com regresso do Estado em qualquer caso",
+   "Objetiva, com regresso mesmo sem dolo ou culpa",
+   "Subjetiva, com regresso só em caso de dolo",
+   "Objetiva, com regresso só em caso de dolo ou culpa"
+  ],
+  "a": 3
  },
  {
-  "f": "Súmula Vinculante 13 (nepotismo).",
+  "f": "Pela Súmula Vinculante 13, até que grau é vedado nomear parente da autoridade?",
   "v": "Proíbe nomear parente até o **3º grau** da autoridade nomeante, ou de servidor de direção, chefia ou assessoramento. Na Lei 8.112, o art. 117 fala em 2º grau civil.",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "3º grau",
+   "2º grau",
+   "4º grau",
+   "1º grau"
+  ],
+  "a": 0
  },
  {
   "f": "Teto remuneratório na União.",
   "v": "Subsídio mensal dos **Ministros do STF** (art. 37, XI).",
-  "t": "1"
+  "t": "1",
+  "opts": [
+   "Subsídio do Presidente da República",
+   "Subsídio dos Ministros do STF",
+   "Subsídio do Presidente do Congresso",
+   "Subsídio dos Ministros do TCU"
+  ],
+  "a": 1
  },
  {
-  "f": "Autarquia × empresa pública × sociedade de economia mista × fundação (criação).",
+  "f": "Qual entidade da administração indireta é criada diretamente por lei?",
   "v": "**Autarquia: criada por lei.** Empresa pública, SEM e fundação: a lei apenas **autoriza**.",
-  "t": "2"
+  "t": "2",
+  "opts": [
+   "Empresa pública",
+   "Sociedade de economia mista",
+   "Autarquia",
+   "Fundação pública"
+  ],
+  "a": 2
  },
  {
-  "f": "Empresa pública × sociedade de economia mista.",
+  "f": "Qual entidade tem capital 100% público e pode adotar qualquer forma societária?",
   "v": "EP: capital **100% público**, qualquer forma societária. SEM: **S.A.**, maioria das ações com voto do poder público.",
-  "t": "2"
+  "t": "2",
+  "opts": [
+   "Sociedade de economia mista",
+   "Autarquia",
+   "Fundação pública",
+   "Empresa pública"
+  ],
+  "a": 3
  },
  {
-  "f": "Descentralização × desconcentração.",
+  "f": "A criação de outra pessoa jurídica para executar o serviço é:",
   "v": "Descentralização: a **outra pessoa jurídica** (vinculação). Desconcentração: **dentro da mesma pessoa** (hierarquia).",
-  "t": "2"
+  "t": "2",
+  "opts": [
+   "descentralização",
+   "desconcentração",
+   "delegação hierárquica",
+   "avocação"
+  ],
+  "a": 0
  },
  {
   "f": "Órgão público tem personalidade jurídica?",
   "v": "**Não.** É centro de competências. Quem tem é a entidade da administração indireta.",
-  "t": "2"
+  "t": "2",
+  "opts": [
+   "Sim, como toda entidade estatal",
+   "Não, é centro de competências",
+   "Sim, quando criado por lei",
+   "Sim, apenas o órgão independente"
+  ],
+  "a": 1
  },
  {
-  "f": "Improbidade: o que a Lei 14.230/2021 mudou?",
+  "f": "Qual mudança a Lei 14.230/2021 trouxe à improbidade?",
   "v": "**Dolo obrigatório** (sem culpa), art. 11 com **rol taxativo**, prescrição de **8 anos**, ANPC, ação também pela pessoa jurídica lesada (STF).",
-  "t": "6"
+  "t": "6",
+  "opts": [
+   "Punição também por culpa leve",
+   "Rol meramente exemplificativo de condutas no art. 11",
+   "Exigência de dolo, sem punição por culpa",
+   "Prescrição reduzida para 5 anos"
+  ],
+  "a": 2
  },
  {
-  "f": "Prescrição na improbidade.",
+  "f": "Qual o prazo geral de prescrição na improbidade?",
   "v": "**8 anos** do fato; intercorrente de **4 anos** após cada interrupção; inquérito civil suspende até 180 dias.",
-  "t": "6"
+  "t": "6",
+  "opts": [
+   "5 anos, contados do fato",
+   "10 anos, contados do fato",
+   "8 anos, contados do trânsito em julgado",
+   "8 anos, contados do fato"
+  ],
+  "a": 3
  },
  {
-  "f": "Os três tipos de improbidade.",
+  "f": "Qual artigo da Lei 8.429 trata do enriquecimento ilícito?",
   "v": "Art. 9: **enriquece**. Art. 10: **lesão ao erário**. Art. 11: **violação de princípios**.",
-  "t": "6"
+  "t": "6",
+  "opts": [
+   "Art. 9º",
+   "Art. 10",
+   "Art. 11",
+   "Art. 12"
+  ],
+  "a": 0
  },
  {
-  "f": "Proibição de contratar por tipo de improbidade.",
+  "f": "Proibição de contratar por enriquecimento ilícito (art. 9º): até quantos anos?",
   "v": "Art. 9: até **14 anos**. Art. 10: até **12 anos**. Art. 11: até **4 anos**. Macete: 14-12-4.",
-  "t": "6"
+  "t": "6",
+  "opts": [
+   "12 anos",
+   "14 anos",
+   "10 anos",
+   "4 anos"
+  ],
+  "a": 1
  },
  {
-  "f": "Sanções do art. 11.",
+  "f": "Qual sanção a lei prevê para o ato do art. 11 (violação de princípios)?",
   "v": "Multa civil de até **24 vezes** a remuneração e proibição de contratar. **Sem** suspensão de direitos políticos.",
-  "t": "6"
+  "t": "6",
+  "opts": [
+   "Suspensão dos direitos políticos de até 12 anos",
+   "Perda dos bens acrescidos ilicitamente",
+   "Multa civil de até 24 vezes a remuneração",
+   "Multa civil de até 3 vezes o valor do dano"
+  ],
+  "a": 2
  },
  {
   "f": "Sanções de improbidade: quando são executadas?",
   "v": "Só após o **trânsito em julgado** da condenação.",
-  "t": "6"
+  "t": "6",
+  "opts": [
+   "Logo após a sentença de primeiro grau",
+   "Com o recebimento da petição inicial pelo juiz",
+   "Após a decisão em segunda instância",
+   "Após o trânsito em julgado da condenação"
+  ],
+  "a": 3
  },
  {
-  "f": "Prazos da Lei 9.784 (resumo).",
+  "f": "Na Lei 9.784, qual o prazo do recurso administrativo?",
   "v": "Atos: **5 dias**. Recurso: **10 dias**. Reconsideração: **5 dias**. Decisão: **30 dias** (+30). Parecer: 15 dias.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "10 dias",
+   "5 dias",
+   "15 dias",
+   "30 dias"
+  ],
+  "a": 0
  },
  {
-  "f": "O que não se delega (CE-NO-RE)?",
+  "f": "O que não pode ser delegado na Lei 9.784?",
   "v": "**C**ompetência **E**xclusiva, atos **NO**rmativos, decisão de **RE**cursos.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Atos de mero expediente e pareceres técnicos",
+   "Competência exclusiva, atos normativos e decisão de recursos",
+   "Competência concorrente e atos de gestão",
+   "Despachos de expediente e decisões de primeira instância"
+  ],
+  "a": 1
  },
  {
-  "f": "Impedimento × suspeição.",
+  "f": "Qual a diferença entre impedimento e suspeição?",
   "v": "Impedimento: **fato objetivo**; o servidor comunica e se abstém. Suspeição: **amizade íntima ou inimizade notória**; o interessado pode arguir.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Impedimento é inimizade notória; suspeição é fato objetivo",
+   "Impedimento exige arguição do interessado; suspeição, não",
+   "Impedimento é fato objetivo; suspeição é amizade íntima ou inimizade notória",
+   "Impedimento e suspeição exigem decisão judicial para afastar o servidor"
+  ],
+  "a": 2
  },
  {
-  "f": "Anulação × revogação.",
+  "f": "A anulação do ato administrativo se baseia em:",
   "v": "Anulação: **ilegalidade**, retroage; decai em **5 anos** se o ato for favorável (salvo má-fé). Revogação: **conveniência e oportunidade**, só para frente.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "conveniência e oportunidade, com efeitos retroativos",
+   "ilegalidade, só com efeitos para frente",
+   "conveniência e oportunidade, só para frente",
+   "ilegalidade, com efeitos retroativos"
+  ],
+  "a": 3
  },
  {
-  "f": "Recurso administrativo: efeito suspensivo e instâncias.",
+  "f": "O recurso administrativo tem, em regra, efeito suspensivo?",
   "v": "Em regra **sem** efeito suspensivo; até **3 instâncias**; sem caução, salvo lei.",
-  "t": "7"
+  "t": "7",
+  "opts": [
+   "Não, salvo disposição legal em contrário",
+   "Sim, mediante depósito de caução",
+   "Sim, em todos os casos, independente de lei",
+   "Não, e cabe em apenas uma instância"
+  ],
+  "a": 0
  },
  {
-  "f": "LAI: prazos de resposta e recurso.",
+  "f": "Qual o prazo de resposta ao pedido de acesso (LAI)?",
   "v": "Resposta imediata ou em **20 dias**, prorrogáveis por **10**. Recurso em **10 dias**.",
-  "t": "8"
+  "t": "8",
+  "opts": [
+   "Em 30 dias, prorrogáveis por mais 30 dias",
+   "Imediata ou em 20 dias, prorrogáveis por 10",
+   "Em 10 dias, prorrogáveis por 20",
+   "Em 20 dias, sem prorrogação"
+  ],
+  "a": 1
  },
  {
-  "f": "LAI: graus de sigilo e prazos.",
+  "f": "Quais os prazos máximos de sigilo: ultrassecreta, secreta e reservada?",
   "v": "Ultrassecreta **25** anos, secreta **15**, reservada **5**. Só a ultrassecreta é prorrogável (uma vez).",
-  "t": "8"
+  "t": "8",
+  "opts": [
+   "30, 20 e 10 anos",
+   "25, 20 e 5 anos",
+   "25, 15 e 5 anos",
+   "15, 10 e 5 anos"
+  ],
+  "a": 2
  },
  {
-  "f": "LAI: informação pessoal.",
+  "f": "Por quanto tempo a informação pessoal tem acesso restrito?",
   "v": "Acesso restrito por **100 anos**, **independente de classificação**.",
-  "t": "8"
+  "t": "8",
+  "opts": [
+   "50 anos, independente de classificação",
+   "25 anos, com classificação obrigatória",
+   "100 anos, só se classificada como secreta",
+   "100 anos, independente de classificação"
+  ],
+  "a": 3
  },
  {
   "f": "LAI: o requerente precisa justificar o pedido?",
   "v": "**Não.** Basta identificação e especificação da informação.",
-  "t": "8"
+  "t": "8",
+  "opts": [
+   "Não, basta identificar-se e especificar a informação",
+   "Sim, deve indicar a finalidade do pedido",
+   "Sim, quando a informação for pessoal",
+   "Sim, por escrito, com firma reconhecida e motivo declarado"
+  ],
+  "a": 0
  },
  {
-  "f": "Transparência ativa × passiva.",
+  "f": "Na transparência passiva:",
   "v": "Ativa: o órgão **divulga por iniciativa própria**. Passiva: o cidadão **pede** (SIC, Fala.BR).",
-  "t": "8"
+  "t": "8",
+  "opts": [
+   "o órgão divulga por iniciativa própria",
+   "o cidadão pede a informação",
+   "o órgão classifica a informação",
+   "a ouvidoria arquiva o pedido"
+  ],
+  "a": 1
  },
  {
-  "f": "LGPD: controlador, operador e encarregado.",
+  "f": "Na LGPD, quem decide sobre o tratamento dos dados pessoais?",
   "v": "Controlador **decide**. Operador **executa** em nome dele. Encarregado é **canal** com titulares e ANPD. Agentes de tratamento: só controlador e operador.",
-  "t": "9"
+  "t": "9",
+  "opts": [
+   "O operador",
+   "O encarregado",
+   "O controlador",
+   "O titular"
+  ],
+  "a": 2
  },
  {
-  "f": "LGPD: dado pessoal × sensível × anonimizado.",
+  "f": "Na LGPD, qual destes é dado pessoal sensível?",
   "v": "Pessoal: pessoa identificada ou identificável. Sensível: raça, religião, opinião política, sindicato, saúde, vida sexual, genético, biométrico. Anonimizado: em regra **não** é dado pessoal.",
-  "t": "9"
+  "t": "9",
+  "opts": [
+   "CPF do titular",
+   "Endereço residencial",
+   "Nome completo",
+   "Opinião política"
+  ],
+  "a": 3
  },
  {
-  "f": "O consentimento é a única base legal da LGPD?",
+  "f": "Quantas bases legais autorizam o tratamento na LGPD (art. 7º)?",
   "v": "**Não.** São **10** bases legais (art. 7º). O consentimento é revogável a qualquer momento e o ônus da prova é do controlador.",
-  "t": "9"
+  "t": "9",
+  "opts": [
+   "10 bases; o consentimento é só uma delas",
+   "Apenas o consentimento livre e informado do titular",
+   "5 bases; o consentimento é a principal",
+   "3 bases; o consentimento é a principal"
+  ],
+  "a": 0
  },
  {
-  "f": "LGPD: sanções ao poder público.",
+  "f": "Qual sanção a LGPD NÃO aplica ao poder público?",
   "v": "**Sem multas** (simples e diária). Podem ser aplicadas advertência, publicização, bloqueio, eliminação e outras.",
-  "t": "9"
+  "t": "9",
+  "opts": [
+   "Advertência com prazo para correção",
+   "Multa simples e multa diária",
+   "Publicização da infração",
+   "Bloqueio dos dados pessoais"
+  ],
+  "a": 1
  },
  {
-  "f": "Lei 14.133: modalidades.",
+  "f": "Qual modalidade de licitação foi criada pela Lei 14.133?",
   "v": "Pregão, concorrência, concurso, leilão e **diálogo competitivo**. Sem convite e sem tomada de preços.",
-  "t": "10"
+  "t": "10",
+  "opts": [
+   "Tomada de preços",
+   "Convite",
+   "Diálogo competitivo",
+   "Concurso"
+  ],
+  "a": 2
  },
  {
-  "f": "Lei 14.133: acréscimos unilaterais no contrato e garantia.",
+  "f": "Qual o limite geral de acréscimos unilaterais no contrato?",
   "v": "Acréscimos ou supressões de até **25%** (**50%** em reforma de edifício ou equipamento). Garantia de até **5%** (até 10% se justificado).",
-  "t": "10"
+  "t": "10",
+  "opts": [
+   "10% do valor inicial",
+   "50% do valor inicial",
+   "30% do valor inicial",
+   "25% do valor inicial"
+  ],
+  "a": 3
  },
  {
-  "f": "Lei 14.133: sanções ao contratado.",
+  "f": "Qual o limite máximo da multa ao contratado na Lei 14.133?",
   "v": "Advertência; multa de **0,5% a 30%**; impedimento de licitar (até **3 anos**); inidoneidade (**3 a 6 anos**). Sempre com ampla defesa.",
-  "t": "10"
+  "t": "10",
+  "opts": [
+   "30% do valor do contrato",
+   "10% do valor do contrato",
+   "20% do valor do contrato",
+   "50% do valor do contrato"
+  ],
+  "a": 0
  },
  {
   "f": "Responsabilidade pessoal do gestor (LINDB).",
   "v": "Só por **dolo ou erro grosseiro**. Culpa leve não gera responsabilização pessoal pela decisão.",
-  "t": "11"
+  "t": "11",
+  "opts": [
+   "Por qualquer culpa, inclusive leve",
+   "Só por dolo ou erro grosseiro",
+   "Só por dolo, nunca por erro",
+   "Por culpa leve, se houver prejuízo"
+  ],
+  "a": 1
  },
  {
-  "f": "Material de consumo × permanente.",
+  "f": "Qual material dura mais de 2 anos e é tombado com plaqueta?",
   "v": "Consumo: acaba com o uso, vai ao almoxarifado. Permanente: dura **mais de 2 anos**, tombado com plaqueta.",
-  "t": "14"
+  "t": "14",
+  "opts": [
+   "Material de consumo",
+   "Material de estoque",
+   "Material permanente",
+   "Material transitório"
+  ],
+  "a": 2
  },
  {
-  "f": "Ouvidoria (Lei 13.460/2017): prazo.",
+  "f": "Qual o prazo da resposta conclusiva da ouvidoria (Lei 13.460)?",
   "v": "Resposta conclusiva em **30 dias**, prorrogável **uma única vez** por igual período.",
-  "t": "16"
+  "t": "16",
+  "opts": [
+   "30 dias, prorrogáveis duas vezes",
+   "20 dias, prorrogáveis uma vez por igual período",
+   "60 dias, sem prorrogação",
+   "30 dias, prorrogáveis uma vez por igual período"
+  ],
+  "a": 3
  }
 ]
