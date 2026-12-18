@@ -1,0 +1,227 @@
+[
+ {
+  "f": "Transferência × recolhimento?",
+  "v": "**Transferência:** corrente → **intermediário**.\n**Recolhimento:** intermediário → **permanente**.",
+  "t": "4 e 7"
+ },
+ {
+  "f": "Valor primário × secundário?",
+  "v": "**Primário:** interesse do produtor (administrativo, legal, fiscal).\n**Secundário:** pesquisa e outros usuários (probatório e informativo).",
+  "t": "4 e 7"
+ },
+ {
+  "f": "Valor dos arquivos corrente, intermediário e permanente?",
+  "v": "Corrente: **primário**. Intermediário: **primário** (esgotando). Permanente: **secundário**.",
+  "t": "4 e 7"
+ },
+ {
+  "f": "O que é eliminação?",
+  "v": "**Destruição** de documentos sem valor permanente, só com **autorização da instituição arquivística pública** (Lei 8.159, art. 9º).",
+  "t": "4 e 7"
+ },
+ {
+  "f": "Documento de guarda permanente pode ser eliminado?",
+  "v": "**Não.** É inalienável e imprescritível (Lei 8.159, art. 10).",
+  "t": "4 e 7"
+ },
+ {
+  "f": "Arquivo intermediário: apelido e função?",
+  "v": "**Pré-arquivo.** Guarda documentos de uso esporádico até cumprir o prazo da TTD, liberando espaço no setor.",
+  "t": "4 e 7"
+ },
+ {
+  "f": "Guia × inventário × índice",
+  "v": "**Guia:** visão geral dos fundos.\n**Inventário:** unidades de um fundo.\n**Índice:** nomes/assuntos/lugares com remissão.",
+  "t": "4 e 7"
+ },
+ {
+  "f": "Norma brasileira de descrição arquivística?",
+  "v": "**NOBRADE**, baseada na ISAD(G).",
+  "t": "4 e 7"
+ },
+ {
+  "f": "Guia-fora serve para quê?",
+  "v": "Marca o lugar de um documento **emprestado** na fase corrente.",
+  "t": "4 e 7"
+ },
+ {
+  "f": "Ciclo vital × continuum",
+  "v": "**Ciclo vital (três idades):** fases sucessivas.\n**Continuum:** fases integradas desde a produção, em especial no digital.",
+  "t": "4 e 7"
+ },
+ {
+  "f": "Quais os princípios arquivísticos?",
+  "v": "**Proveniência, organicidade, unicidade, indivisibilidade (integridade) e cumulatividade.**",
+  "t": "1"
+ },
+ {
+  "f": "Proveniência × organicidade",
+  "v": "**Proveniência:** não misturar documentos de origens diferentes.\n**Organicidade:** documentos refletem estrutura e funções do produtor.",
+  "t": "1"
+ },
+ {
+  "f": "O que diz o princípio da indivisibilidade?",
+  "v": "O **fundo** não deve ser dividido, mutilado ou dispersado.",
+  "t": "1"
+ },
+ {
+  "f": "Fundo, série, dossiê e processo: macete",
+  "v": "Fundo **origina** (mesma proveniência); série **repete** (mesma espécie); dossiê **reúne** (assunto ou pessoa); processo **decorre** (ação com trâmite).",
+  "t": "1"
+ },
+ {
+  "f": "Arquivo × biblioteca × museu",
+  "v": "Arquivo: documentos **orgânicos** de uma atividade.\nBiblioteca: **obras**.\nMuseu: **objetos**.",
+  "t": "1"
+ },
+ {
+  "f": "As sete funções arquivísticas",
+  "v": "**Criação, avaliação, aquisição, classificação, descrição, difusão e conservação.** Intrusas típicas: venda, edição.",
+  "t": "1"
+ },
+ {
+  "f": "Arquivo especial × especializado",
+  "v": "**Especial:** suportes que exigem tratamento próprio (fotos, filmes).\n**Especializado:** uma área (ex.: médico).",
+  "t": "1"
+ },
+ {
+  "f": "Arquivo setorial × central",
+  "v": "**Setorial:** de um setor.\n**Central:** de toda a instituição.",
+  "t": "1"
+ },
+ {
+  "f": "Conceito de gestão de documentos (Lei 8.159, art. 3º)",
+  "v": "Procedimentos de **produção, tramitação, uso, avaliação e arquivamento** nas fases **corrente e intermediária**, para **eliminar ou recolher**.",
+  "t": "2"
+ },
+ {
+  "f": "Três fases da gestão documental",
+  "v": "**Produção, utilização e destinação.**",
+  "t": "2"
+ },
+ {
+  "f": "Conarq: o que é?",
+  "v": "Conselho vinculado ao Arquivo Nacional; define a **política nacional de arquivos** e é o órgão central do **Sinar**.",
+  "t": "2"
+ },
+ {
+  "f": "Prazos máximos de sigilo (LAI)",
+  "v": "Ultrassecreta **25 anos**; secreta **15**; reservada **5**.",
+  "t": "2"
+ },
+ {
+  "f": "O que o diagnóstico levanta?",
+  "v": "Produtores, volume (**metros lineares**), datas-limite, organização, estado de conservação, instalações, pessoal e fluxos.",
+  "t": "3"
+ },
+ {
+  "f": "Diagnóstico: elimina ou reorganiza?",
+  "v": "**Não.** Só levanta e analisa. A intervenção vem depois.",
+  "t": "3"
+ },
+ {
+  "f": "Atividades do protocolo",
+  "v": "**Recebimento, registro, classificação, distribuição, tramitação e expedição.**",
+  "t": "5"
+ },
+ {
+  "f": "O que é o NUP?",
+  "v": "**Número Único de Protocolo**, que identifica o processo no governo federal até o fim.",
+  "t": "5"
+ },
+ {
+  "f": "Autuação × juntada",
+  "v": "**Autuação:** forma o processo.\n**Juntada:** acrescenta documento a processo já autuado.",
+  "t": "5"
+ },
+ {
+  "f": "Apensação × anexação",
+  "v": "**Apensação:** união **provisória** (cada um mantém identidade).\n**Anexação:** união **definitiva**.",
+  "t": "5"
+ },
+ {
+  "f": "Desentranhamento × desapensação",
+  "v": "**Desentranhar:** retirar peça do processo.\n**Desapensar:** separar processos apensados.",
+  "t": "5"
+ },
+ {
+  "f": "Classificar × avaliar",
+  "v": "**Classificar:** organizar por funções e atividades (plano).\n**Avaliar:** definir prazo e destino (TTD). Primeiro classifica.",
+  "t": "6"
+ },
+ {
+  "f": "O que traz a TTD?",
+  "v": "Classe, **prazo na fase corrente**, **prazo na fase intermediária**, **destinação final** (eliminação ou guarda permanente) e observações.",
+  "t": "6"
+ },
+ {
+  "f": "Quem é a CPAD?",
+  "v": "**Comissão Permanente de Avaliação de Documentos**, multidisciplinar. Avalia e subsidia a TTD.",
+  "t": "6"
+ },
+ {
+  "f": "Como ler o dígito-terminal 12-34-56?",
+  "v": "Da **direita para a esquerda**: primário **56**, secundário **34**, terciário **12**.",
+  "t": "6"
+ },
+ {
+  "f": "Método direto × indireto",
+  "v": "**Direto:** vai à pasta (ex.: alfabético).\n**Indireto:** consulta índice antes (ex.: numérico).",
+  "t": "6"
+ },
+ {
+  "f": "Espécie × tipo documental",
+  "v": "**Espécie:** a forma (ata, ofício).\n**Tipo:** espécie + atividade (ata de reunião de conselho).",
+  "t": "8"
+ },
+ {
+  "f": "Suporte × formato × gênero",
+  "v": "**Suporte:** material (papel, filme).\n**Formato:** configuração física (folha, rolo).\n**Gênero:** sistema de signos (textual, iconográfico).",
+  "t": "8"
+ },
+ {
+  "f": "Normas da microfilmagem",
+  "v": "**Lei 5.433/1968** e **Decreto 1.799/1996**. O microfilme feito conforme a lei vale como o original.",
+  "t": "9"
+ },
+ {
+  "f": "Microfilmagem × digitalização",
+  "v": "Microfilme: **analógico**, em filme.\nDigitalização: **digital** (Lei 12.682/2012 e Decreto 10.278/2020).",
+  "t": "9"
+ },
+ {
+  "f": "Eliminar original microfilmado: exceção?",
+  "v": "Não vale para documento de **valor histórico (permanente)**.",
+  "t": "9"
+ },
+ {
+  "f": "GED × SIGAD",
+  "v": "**GED:** capta, armazena e recupera documentos digitais.\n**SIGAD:** aplica regras arquivísticas (classificação, TTD). Requisitos: **e-ARQ Brasil**.",
+  "t": "10"
+ },
+ {
+  "f": "Migração × emulação",
+  "v": "**Migração:** converte para formato/suporte atual.\n**Emulação:** recria o ambiente antigo.",
+  "t": "10"
+ },
+ {
+  "f": "Preservação × conservação × restauração (leitura didática)",
+  "v": "**Preservação:** preventiva, ampla.\n**Conservação:** cuidado direto e rotineiro.\n**Restauração:** correção do já danificado, por especialista.",
+  "t": "11"
+ },
+ {
+  "f": "Fator mais crítico do clima para o papel?",
+  "v": "A **estabilidade** de temperatura e umidade (cerca de 20 °C e 45% a 60% de umidade). Umidade acima de ~65% favorece fungos.",
+  "t": "11"
+ },
+ {
+  "f": "Nato digital × digitalizado",
+  "v": "**Nato digital:** produzido já em meio digital.\n**Digitalizado:** conversão de documento físico em imagem digital.",
+  "t": "10"
+ },
+ {
+  "f": "Agentes de deterioração",
+  "v": "**Físicos** (luz, temperatura, umidade); **químicos** (acidez, oxidação de clipes); **biológicos** (fungos, insetos, roedores); **antrópicos**; **desastres**.",
+  "t": "11"
+ }
+]

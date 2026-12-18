@@ -1,0 +1,202 @@
+[
+ {
+  "f": "Curva ABC: classifica por qual critério?",
+  "v": "**Valor de consumo** (consumo × preço unitário). Não é criticidade.",
+  "t": "1-2"
+ },
+ {
+  "f": "Classes A, B e C: % de itens e % do valor",
+  "v": "**A:** ~20% dos itens, ~80% do valor.\n**B:** ~30% dos itens, ~15% do valor.\n**C:** ~50% dos itens, ~5% do valor.",
+  "t": "1-2"
+ },
+ {
+  "f": "XYZ: qual critério e qual letra é a mais crítica?",
+  "v": "**Criticidade.** **Z** = alta (sem substituto, para a operação); **X** = baixa.",
+  "t": "1-2"
+ },
+ {
+  "f": "ABC × XYZ: qual a diferença?",
+  "v": "ABC = **valor**; XYZ = **criticidade**. Item barato (C) pode ser Z.",
+  "t": "1-2"
+ },
+ {
+  "f": "Como achar a classe pela curva ABC?",
+  "v": "Ordene do maior para o menor, calcule o % de cada um e **acumule**. Corte: A até ~80%, B até ~95%, C o resto.",
+  "t": "1-2"
+ },
+ {
+  "f": "Consumo × permanente",
+  "v": "Consumo: esgota-se ou perde a identidade (papel, toner). Permanente: dura e mantém identidade, é **tombado** (computador, mesa).",
+  "t": "1-2"
+ },
+ {
+  "f": "Para que serve classificar materiais?",
+  "v": "Agrupar por características, facilitar o controle e **evitar duplicidade**: um item, um grupo, um código.",
+  "t": "1-2"
+ },
+ {
+  "f": "Padronização × especificação",
+  "v": "Padronização: **reduz a variedade** (modelos e marcas-padrão). Especificação: **descreve** o item com precisão, sem direcionar marca.",
+  "t": "1-2"
+ },
+ {
+  "f": "CATMAT × CATSER",
+  "v": "**CATMAT:** catálogo de materiais. **CATSER:** catálogo de serviços (governo federal).",
+  "t": "1-2"
+ },
+ {
+  "f": "Codificação",
+  "v": "Atribui **código único** ao item (numérico, alfabético, alfanumérico, código de barras). Identifique pelo código, não pelo nome.",
+  "t": "1-2"
+ },
+ {
+  "f": "Material de estoque × de não estoque",
+  "v": "Estoque: uso regular. Não estoque: compra **sob demanda**, uso eventual.",
+  "t": "1-2"
+ },
+ {
+  "f": "Fórmula do ponto de pedido",
+  "v": "**PP = C × TR + Es** (consumo × tempo de reposição + estoque de segurança). Não esqueça de somar o Es.",
+  "t": "3"
+ },
+ {
+  "f": "Fórmula do estoque máximo",
+  "v": "**Emáx = Es + LC** (estoque de segurança + lote de compra).",
+  "t": "3"
+ },
+ {
+  "f": "Estoque médio (duas formas)",
+  "v": "**Es + LC ÷ 2** ou **(Emín + Emáx) ÷ 2**.",
+  "t": "3"
+ },
+ {
+  "f": "Estoque de segurança (mínimo)",
+  "v": "Reserva contra atraso e pico de consumo: **C × tempo de atraso tolerado**.",
+  "t": "3"
+ },
+ {
+  "f": "Ponto de pedido × estoque máximo",
+  "v": "PP = **gatilho** que dispara a compra. Emáx = **teto** do estoque. Não confunda.",
+  "t": "3"
+ },
+ {
+  "f": "Fórmula do lote econômico (LEC)",
+  "v": "**LEC = raiz de (2 × D × S ÷ H)**. D = demanda, S = custo do pedido, H = custo de manter 1 unidade.",
+  "t": "3"
+ },
+ {
+  "f": "O que o LEC equilibra?",
+  "v": "Custo de **pedir** (cai com lotes grandes) × custo de **manter** (sobe com lotes grandes). Minimiza o custo total.",
+  "t": "3"
+ },
+ {
+  "f": "Giro e cobertura",
+  "v": "**Giro = consumo ÷ estoque médio.** **Cobertura = estoque ÷ consumo médio** (ou período ÷ giro).",
+  "t": "3"
+ },
+ {
+  "f": "PEPS × UEPS",
+  "v": "PEPS (FIFO): sai primeiro o que entrou primeiro. UEPS (LIFO): sai o último que entrou. **UEPS não é aceito** pela legislação fiscal.",
+  "t": "3"
+ },
+ {
+  "f": "Preços subindo: PEPS dá qual resultado?",
+  "v": "**Menor custo de saída** e **maior valor do estoque final** (preços mais recentes ficam no estoque).",
+  "t": "3"
+ },
+ {
+  "f": "Custo médio ponderado: como calcular?",
+  "v": "**Valor total em estoque ÷ quantidade total.** Não é a média simples dos preços.",
+  "t": "3"
+ },
+ {
+  "f": "Inventário geral × rotativo",
+  "v": "Geral: conta **tudo** em data definida, em geral com o almoxarifado parado. Rotativo (cíclico): conta **partes** ao longo do ano; itens **A** com mais frequência.",
+  "t": "3"
+ },
+ {
+  "f": "JIT, Kanban e MRP",
+  "v": "**JIT:** recebe só na hora de usar. **Kanban:** cartões sinalizam a reposição (puxado). **MRP:** planeja necessidades pela demanda e lista de componentes.",
+  "t": "3"
+ },
+ {
+  "f": "Lei que rege as compras públicas",
+  "v": "**Lei 14.133/2021**, que revogou a Lei 8.666/1993. Regra: licitar; exceção: contratação direta.",
+  "t": "4-6"
+ },
+ {
+  "f": "Modalidades da Lei 14.133",
+  "v": "**Pregão, concorrência, concurso, leilão e diálogo competitivo.** Convite e tomada de preços **não existem** mais.",
+  "t": "4-6"
+ },
+ {
+  "f": "Pregão serve para quê?",
+  "v": "Bens e serviços **comuns** (padrão de desempenho definido por especificações usuais de mercado).",
+  "t": "4-6"
+ },
+ {
+  "f": "Leilão serve para quê?",
+  "v": "**Vender** (alienar) bens. Não é modalidade de compra.",
+  "t": "4-6"
+ },
+ {
+  "f": "Dispensa × inexigibilidade",
+  "v": "**Dispensa:** licitação possível, mas a lei a dispensa (valor baixo, emergência). **Inexigibilidade:** competição **inviável** (fornecedor exclusivo).",
+  "t": "4-6"
+ },
+ {
+  "f": "Registro de preços",
+  "v": "Preços registrados em **ata**; o fornecedor mantém o preço na vigência, mas a Administração **não é obrigada** a comprar. Bom para demanda incerta.",
+  "t": "4-6"
+ },
+ {
+  "f": "Pesquisa de preços",
+  "v": "Etapa do **planejamento**; usa **várias fontes** (painéis, contratações similares, fornecedores). Não basta uma cotação.",
+  "t": "4-6"
+ },
+ {
+  "f": "Compra centralizada × descentralizada",
+  "v": "Centralizada: **escala** e padronização. Descentralizada: **agilidade** e atendimento local.",
+  "t": "4-6"
+ },
+ {
+  "f": "SICAF",
+  "v": "Sistema de Cadastramento Unificado de Fornecedores: cadastro federal, agiliza a habilitação e ajuda a evitar contratar empresa impedida.",
+  "t": "4-6"
+ },
+ {
+  "f": "Conferência quantitativa × qualitativa",
+  "v": "Quantitativa: **quanto** (conta, pesa, mede). Qualitativa: **como** (especificação, validade, marca, avarias).",
+  "t": "7-10"
+ },
+ {
+  "f": "Recebimento provisório × definitivo",
+  "v": "**Provisório:** logo após a entrega, verificação inicial. **Definitivo:** após conferir **qualidade e quantidade**, com **aceite** (Lei 14.133, art. 140).",
+  "t": "7-10"
+ },
+ {
+  "f": "Nota fiscal × nota de empenho",
+  "v": "NF: documento do **fornecedor** (venda/entrega; NF-e tem chave de 44 dígitos). Empenho: documento da **Administração** que reserva a dotação.",
+  "t": "7-10"
+ },
+ {
+  "f": "Estágios da despesa",
+  "v": "**Empenho → liquidação → pagamento.** A liquidação confere a entrega (nota fiscal e recebimento).",
+  "t": "7-10"
+ },
+ {
+  "f": "Quantidade a mais ou a menos no recebimento",
+  "v": "A menos: recebe e registra a falta. A mais: **recusa ou devolve** o excedente. Fora da especificação: recusa.",
+  "t": "7-10"
+ },
+ {
+  "f": "PEPS × FEFO",
+  "v": "PEPS: ordem de **entrada**. FEFO: ordem de **validade** (primeiro que vence sai primeiro), para perecíveis.",
+  "t": "7-10"
+ },
+ {
+  "f": "Regras práticas de armazenagem",
+  "v": "Pesados **embaixo**; perigosos e inflamáveis **separados**; maior saída perto da porta; **corredores livres**.",
+  "t": "7-10"
+ }
+]

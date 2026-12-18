@@ -6,15 +6,15 @@ Em Arquivologia, a teoria das três idades, a tabela de temporalidade e a difere
 
 **1. Conceitos fundamentais.**
 
-> **Em 30 segundos:** **Arquivo** é o conjunto de documentos produzidos ou recebidos no exercício de atividades, em qualquer suporte, acumulados de forma **orgânica**. Os princípios são **proveniência, organicidade, unicidade, indivisibilidade (integridade) e cumulatividade**. Fundo, série, dossiê e processo são os "tamanhos" do arquivo: do conjunto todo até a unidade menor.
+> **Em 30 segundos:** **Arquivo** é o conjunto de documentos produzidos ou recebidos no exercício de atividades, em qualquer suporte, acumulados de forma **orgânica**. Os princípios são **proveniência, organicidade, unicidade, indivisibilidade (integridade) e cumulatividade**. Fundo, série, dossiê e processo são formas de agrupar documentos: do conjunto todo até a unidade menor.
 
 #### Arquivo, documento, biblioteca e museu
 
-- **Documento:** informação registrada em um suporte, que pode ser usada como consulta, estudo ou prova.
-- **Arquivo** (Lei 8.159/1991, art. 2º): conjuntos de documentos produzidos ou recebidos por órgãos públicos, instituições de caráter público e entidades privadas, **em decorrência do exercício de atividades específicas**, qualquer que seja o suporte da informação.
-- **Arquivo × biblioteca × museu:** o arquivo nasce da atividade de quem o produz e é **orgânico** (os documentos se relacionam entre si). A biblioteca reúne **obras** (publicações) por interesse cultural ou de estudo. O museu reúne **objetos**. Um mesmo livro, na biblioteca, é uma obra. Um processo, no arquivo, é prova de uma atividade.
-- **Original, cópia e minuta:** original é o primeiro documento completo e efetivo. Cópia é a reprodução. **Minuta** é o rascunho, a versão preliminar.
-- **Documento de arquivo (arquivístico):** produzido ou recebido no curso de uma atividade, mantido como **prova** e como referência dessa atividade. Por isso tem **valor probatório**.
+- **Documento:** unidade de registro de informação, em qualquer suporte ou formato, que serve de consulta, estudo ou prova.
+- **Arquivo** (Lei 8.159/1991, art. 2º): conjuntos de documentos produzidos e recebidos por órgãos públicos, instituições de caráter público, entidades privadas e pessoas físicas, **em decorrência do exercício de atividades específicas**, qualquer que seja o suporte. A palavra também nomeia a **instituição** que guarda os documentos e o **móvel** onde eles ficam.
+- **Arquivo × biblioteca × museu:** o arquivo nasce da atividade de quem o produz e é **orgânico** (os documentos se relacionam entre si). A biblioteca reúne **obras** (publicações). O museu reúne **objetos**.
+- **Original, cópia e minuta:** original é o primeiro documento completo e efetivo. Cópia é a reprodução. **Minuta** é o rascunho.
+- **Documento de arquivo:** produzido ou recebido no curso de uma atividade e mantido como **prova** dela. Por isso tem **valor probatório**.
 
 #### Princípios arquivísticos
 
@@ -22,98 +22,96 @@ Em Arquivologia, a teoria das três idades, a tabela de temporalidade e a difere
 | --- | --- | --- |
 | **Proveniência** (respeito aos fundos) | Documentos de uma origem não se misturam com os de outra | Os documentos da Reitoria não se misturam com os de uma pró-reitoria |
 | **Organicidade** | Os documentos refletem a estrutura, as funções e as atividades do produtor | O conjunto de ofícios de um setor mostra o que o setor faz |
-| **Unicidade** | Cada documento é único no seu contexto, mesmo existindo cópias | Duas cópias do mesmo ofício, em dois processos, têm funções diferentes |
+| **Unicidade** | Cada documento é único no seu contexto, mesmo havendo cópias | Duas cópias do mesmo ofício, em dois processos, têm funções diferentes |
 | **Indivisibilidade (integridade)** | O fundo não deve ser dividido, mutilado ou dispersado | Não se separa parte do fundo para vender ou doar |
 | **Cumulatividade** | O arquivo é uma formação contínua e progressiva | O acervo cresce a cada nova atividade |
 
-- **Respeito à ordem original:** desdobramento da proveniência. Mantém-se a ordem em que os documentos foram acumulados pelo produtor, quando ela reflete a atividade.
+- **Respeito à ordem original:** desdobramento da proveniência. Mantém-se a ordem em que o produtor acumulou os documentos.
 
-> **Pegadinha:** não confunda **proveniência** (de onde vem, quem produziu) com **organicidade** (a relação entre os documentos e a estrutura do produtor). Se o enunciado diz "não misturar documentos de entidades diferentes", é proveniência.
+> **Pegadinha:** **proveniência** é de onde vem (quem produziu). **Organicidade** é a relação entre os documentos e a estrutura do produtor. "Não misturar documentos de entidades diferentes" é proveniência.
 
 #### Funções arquivísticas
 
-Na abordagem de Couture e Rousseau, são sete: **criação, avaliação, aquisição, classificação, descrição, difusão e conservação**. A banca costuma pedir só "qual não é função arquivística" e inserir uma intrusa, como "venda" ou "edição".
+Na abordagem de Couture e Rousseau são sete: **criação, avaliação, aquisição, classificação, descrição, difusão e conservação**. A banca costuma pedir "qual não é função arquivística" e inserir uma intrusa, como "venda" ou "edição".
 
 #### Classificação dos arquivos
 
-- **Quanto à entidade mantenedora:** público, institucional, comercial, familiar ou pessoal.
+- **Quanto à entidade mantenedora:** público, institucional, comercial, familiar ou pessoal. Arquivos privados podem ser declarados de **interesse público e social** (Lei 8.159, art. 12).
 - **Quanto à fase (idade):** corrente, intermediário, permanente.
-- **Quanto à extensão da atuação:** **setorial** (atende a um setor) e **central** (reúne a documentação de toda a instituição).
-- **Quanto à natureza dos documentos:** **especial** (suportes que exigem tratamento próprio: fotos, filmes, mapas) e **especializado** (documentos de uma área, como o arquivo médico).
+- **Quanto à extensão da atuação:** **setorial** (um setor) e **central** (toda a instituição).
+- **Quanto à natureza dos documentos:** **especial** (suportes que exigem tratamento próprio: fotos, filmes, mapas) e **especializado** (uma área, como o arquivo médico).
 
 #### Fundo, série, dossiê e processo
 
-- **Fundo:** conjunto de documentos de uma **mesma proveniência**, isto é, de uma mesma entidade produtora. É a maior unidade de arranjo.
-- **Série:** sequência de documentos de **mesma espécie ou tipo** (ex.: série "Relatórios anuais", série "Folhas de ponto").
-- **Dossiê:** conjunto de documentos relacionados entre si por **assunto ou pessoa**, reunidos para um fim específico, com ou sem decisão (ex.: dossiê de um servidor, dossiê de uma obra).
-- **Processo:** conjunto de documentos oficialmente reunidos no decurso de uma **ação administrativa ou judicial**, formando uma unidade, com sequência de atos e decisões.
+- **Fundo:** conjunto de documentos de uma **mesma proveniência** (mesma entidade produtora).
+- **Série:** sequência de documentos de **mesma espécie ou tipo** (ex.: "Folhas de ponto").
+- **Dossiê:** documentos relacionados entre si por **assunto ou pessoa**, reunidos como unidade de arquivamento (ex.: dossiê de um servidor).
+- **Processo:** documentos oficialmente reunidos no decurso de uma **ação administrativa ou judicial**, com trâmite e decisão.
 
-> **Macete:** dossiê **reúne** (por assunto ou pessoa); processo **decorre** (de uma ação com trâmite e decisão); série **repete** (mesma espécie); fundo **origina** (mesma proveniência).
+> **Macete:** dossiê **reúne** (por assunto ou pessoa); processo **decorre** (de uma ação com trâmite); série **repete** (mesma espécie); fundo **origina** (mesma proveniência).
 
-> **Cai em prova:** associar o princípio à sua definição; saber que **biblioteca** reúne obras e **arquivo** nasce de atividade; distinguir fundo, série, dossiê e processo; reconhecer a classificação quanto à fase, à extensão e à natureza.
+> **Cai em prova:** associar princípio e definição; arquivo × biblioteca × museu; fundo, série, dossiê e processo; classificação dos arquivos.
 
 **2. Gestão de documentos (Lei 8.159/1991).**
 
-> **Em 30 segundos:** gestão de documentos é o conjunto de procedimentos e operações técnicas de **produção, tramitação, uso, avaliação e arquivamento** em fase **corrente e intermediária**, para chegar à **eliminação ou ao recolhimento** para guarda permanente (Lei 8.159/1991, art. 3º). Tem **três fases: produção, utilização e destinação**.
+> **Em 30 segundos:** gestão de documentos é o conjunto de procedimentos e operações técnicas de **produção, tramitação, uso, avaliação e arquivamento** em fase **corrente e intermediária**, visando à **eliminação ou ao recolhimento** para guarda permanente (Lei 8.159/1991, art. 3º). Costuma-se dividir em três fases: **produção, utilização e destinação**.
 
 #### As três fases da gestão
 
 | Fase | O que acontece | Exemplos |
 | --- | --- | --- |
-| **Produção** | Criação dos documentos | Padronizar modelos, formulários, redação oficial, reduzir a produção desnecessária |
-| **Utilização** | Uso do documento enquanto serve à atividade | Protocolo, tramitação, classificação, arquivamento, empréstimo e consulta |
-| **Destinação** | Decisão sobre o que vira de cada conjunto | Avaliação, TTD, transferência, recolhimento ou eliminação |
+| **Produção** | Criação dos documentos | Padronizar modelos e formulários, evitar produção desnecessária |
+| **Utilização** | Uso enquanto serve à atividade | Protocolo, tramitação, classificação, arquivamento, empréstimo |
+| **Destinação** | Decisão sobre o destino de cada conjunto | Avaliação, TTD, transferência, recolhimento, eliminação |
 
-A gestão não cuida só do que já está pronto: ela começa **antes** de o documento existir (fase de produção) e termina quando se decide o destino final.
+A gestão começa **antes** de o documento existir e termina quando se decide o destino final.
 
 #### Instrumentos
 
 - **Plano (ou código) de classificação:** organiza os documentos por funções e atividades.
-- **Tabela de Temporalidade e Destinação (TTD):** define prazos de guarda e destino final (veja o item 6).
-- **Listagem de eliminação** e **listagem de recolhimento:** documentam o que sai ou o que vai para o permanente.
+- **Tabela de Temporalidade e Destinação (TTD):** define prazos de guarda e destino final (item 6).
+- **Listagem de eliminação** e **de recolhimento:** documentam o que sai ou vai para o permanente.
 - **CPAD** (Comissão Permanente de Avaliação de Documentos): responsável pela avaliação.
 
 #### Marco legal básico
 
-- **Lei 8.159/1991** (Lei de Arquivos): política nacional de arquivos públicos e privados. É dever do poder público a gestão documental e a **proteção especial a documentos de arquivos**.
-- **Conarq** (Conselho Nacional de Arquivos): órgão colegiado, vinculado ao Arquivo Nacional, que define a política nacional de arquivos.
-- **Sinar** (Sistema Nacional de Arquivos): reúne os arquivos públicos e privados do país. O **Arquivo Nacional** é seu órgão central. O Conarq é o órgão central do Sinar quanto à política. Em prova, guarde: **Conarq define a política; o Arquivo Nacional a executa e guarda os documentos do Poder Executivo Federal**.
-- **Documentos de valor permanente** são **inalienáveis e imprescritíveis** (Lei 8.159, art. 10). A **eliminação** de documentos públicos depende de **autorização da instituição arquivística pública** na sua esfera de competência (art. 9º).
-- Quem **desfigurar ou destruir** documentos de valor permanente responde nas esferas penal, civil e administrativa.
+- **Lei 8.159/1991** (Lei de Arquivos): política nacional de arquivos públicos e privados. É dever do poder público a gestão documental e a proteção especial aos documentos de arquivo (art. 1º).
+- **Conarq** (Conselho Nacional de Arquivos): vinculado ao Arquivo Nacional, **define a política nacional de arquivos** e é o **órgão central do Sinar** (art. 26).
+- **Sinar** (Sistema Nacional de Arquivos): reúne arquivos públicos e privados do país.
+- **Arquivo Nacional:** recolhe e preserva os documentos do **Poder Executivo Federal** (art. 18).
+- Documentos de **valor permanente** são **inalienáveis e imprescritíveis** (art. 10). A **eliminação** de documentos públicos depende de **autorização da instituição arquivística pública**, na sua esfera de competência (art. 9º).
+- Quem **desfigurar ou destruir** documentos de valor permanente responde nas esferas penal, civil e administrativa (art. 25).
 
 #### Acesso (Lei 12.527/2011, LAI)
 
-Documentos públicos são, em regra, **acessíveis**. O sigilo é exceção e tem prazos máximos de restrição: **ultrassecreto, 25 anos; secreto, 15 anos; reservado, 5 anos**. Informações pessoais têm tratamento próprio.
+Documentos públicos são, em regra, **acessíveis**. O sigilo é exceção, com prazos máximos de restrição: **ultrassecreta, 25 anos; secreta, 15 anos; reservada, 5 anos**. Informações pessoais têm tratamento próprio.
 
-> **Pegadinha:** a gestão documental atua nas idades **corrente e intermediária**. A fase permanente é de **custódia e difusão** (item 4 e 7). Se a questão diz "gestão cuida do arquivo permanente", desconfie.
+> **Pegadinha:** a gestão documental atua nas idades **corrente e intermediária**. A fase permanente é de **custódia e difusão** (item 4 e 7). "A gestão cuida do arquivo permanente" é suspeito.
 
-> **Cai em prova:** a ordem das fases (produção, utilização, destinação); o conceito da Lei 8.159, art. 3º; quem faz o quê (Conarq × Arquivo Nacional); o fato de que o documento permanente não se elimina.
+> **Cai em prova:** o conceito do art. 3º; a ordem das fases; Conarq × Arquivo Nacional; documento permanente não se elimina.
 
 **3. Diagnóstico.**
 
-> **Em 30 segundos:** diagnóstico é o **levantamento da situação** dos arquivos feito **antes** de qualquer intervenção. Ele mostra volume, estado, organização, instalações e pessoal, e serve de base para o **programa de gestão de documentos**. Sem diagnóstico, o plano é "chute".
+> **Em 30 segundos:** diagnóstico é o **levantamento da situação** dos arquivos, feito **antes** de qualquer intervenção. Mostra volume, estado, organização, instalações e pessoal, e serve de base para o **programa de gestão de documentos**.
 
 #### O que se levanta
 
-- **Produtores:** quais setores produzem documentos e o que fazem (organograma, atribuições, legislação).
-- **Produção documental:** quais espécies e tipos de documentos, em que quantidade e com que frequência.
-- **Volume:** medido em **metros lineares** (a extensão que os documentos ocupam na estante).
-- **Datas-limite:** o período que o acervo cobre (data mais antiga e mais recente).
+- **Produtores:** quais setores produzem documentos e o que fazem.
+- **Produção documental:** espécies e tipos, quantidade, frequência.
+- **Volume:** medido em **metros lineares** (extensão ocupada na estante).
+- **Datas-limite:** a data mais antiga e a mais recente do acervo.
 - **Organização:** se há classificação, método de arquivamento e instrumentos de pesquisa.
 - **Estado de conservação** e **condições ambientais:** umidade, calor, pragas, infiltração.
-- **Instalações e mobiliário:** espaço, estantes, segurança contra incêndio.
-- **Recursos humanos e tecnológicos:** quantos servidores, qual capacitação, quais sistemas.
+- **Instalações, mobiliário, pessoal e sistemas** disponíveis.
 - **Fluxos:** como o documento entra, circula e sai.
 
 #### Como se faz
 
-Usam-se **formulários de levantamento**, **entrevistas**, **observação** e visita ***in loco***. Depois, os dados são analisados e viram um **relatório** com as prioridades. Esse relatório apoia a criação ou a revisão do plano de classificação, da TTD, da política de preservação e do projeto de automação.
+Usam-se **formulários de levantamento**, **entrevistas**, **observação** e visita ***in loco***. Os dados viram um **relatório** com prioridades, que apoia a criação ou revisão do plano de classificação, da TTD, da política de preservação e da automação.
 
-> **Exemplo:** um setor tem 80 metros lineares de documentos, sem classificação, em caixas no chão de uma sala úmida. O diagnóstico aponta três prioridades: tirar do chão e controlar a umidade; classificar e avaliar com a CPAD; aplicar a TTD para transferir ou eliminar.
+> **Exemplo:** um setor tem 80 metros lineares de documentos, sem classificação, em caixas no chão de uma sala úmida. O diagnóstico aponta as prioridades: tirar do chão e controlar a umidade; classificar e avaliar com a CPAD; aplicar a TTD.
 
-> **Pegadinha:** diagnóstico **não** é eliminar documentos nem reorganizar o acervo. É só levantar e analisar. A intervenção vem depois.
-
-> **Cai em prova:** o diagnóstico é a **primeira etapa** de um programa de gestão de documentos e antecede a classificação e a avaliação.
+> **Pegadinha:** diagnóstico **não** é eliminar nem reorganizar o acervo. É levantar e analisar. A intervenção vem depois.
 
 **4 e 7. Arquivos corrente, intermediário e permanente (teoria das três idades).**
 
@@ -123,181 +121,166 @@ Usam-se **formulários de levantamento**, **entrevistas**, **observação** e vi
 
 | | **Corrente** | **Intermediário** | **Permanente** |
 | --- | --- | --- | --- |
-| **Uso** | Frequente, em trâmite ou consultado com constância | Pouco frequente | Pesquisa, história, direitos |
-| **Valor** | **Primário** | **Primário** (que vai se esgotando) | **Secundário** |
+| **Uso** | Frequente, em trâmite ou muito consultado | Pouco frequente | Pesquisa, história, direitos |
+| **Valor** | **Primário** | **Primário** (vai se esgotando) | **Secundário** |
 | **Onde fica** | No setor, perto de quem produz | Depósito ou arquivo central | Instituição arquivística |
 | **Saída** | **Transferência** → intermediário | **Eliminação** ou **recolhimento** → permanente | Guarda definitiva, **não se elimina** |
-| **Foco** | Protocolo, classificação, arquivamento, empréstimo | Guarda pelo prazo da TTD | **Preservação, descrição e acesso** |
+| **Foco** | Protocolo, classificação, arquivamento, empréstimo | Guarda pelo prazo da TTD | Preservação, descrição e acesso |
 
-Segundo a Lei 8.159/1991, art. 8º: **correntes** são os documentos em curso ou que, mesmo sem movimentação, são objeto de consultas frequentes; **intermediários** não são de uso corrente, mas aguardam eliminação ou recolhimento por razões administrativas; **permanentes** são os de valor **histórico, probatório e informativo**, que devem ser definitivamente preservados.
+Lei 8.159/1991, art. 8º: **correntes** são os documentos em curso ou que, mesmo sem movimentação, são objeto de consultas frequentes; **intermediários** não são de uso corrente nos órgãos produtores, mas aguardam eliminação ou recolhimento por razões administrativas; **permanentes** são os de valor **histórico, probatório e informativo**, a preservar definitivamente.
 
 #### Valor primário × valor secundário
 
-- **Valor primário:** o interesse do **produtor**. Pode ser **administrativo, legal, fiscal** ou jurídico.
-- **Valor secundário:** o interesse de **outros usuários e da pesquisa**, para fins diferentes dos da criação. Divide-se em **probatório** (evidência de como o órgão funcionou e foi organizado) e **informativo** (informações sobre pessoas, fatos e lugares).
+- **Valor primário:** interesse do **produtor**: uso **administrativo, legal e fiscal**.
+- **Valor secundário:** interesse de **outros usuários e da pesquisa**. Divide-se em **probatório** (evidência de como o órgão funcionou) e **informativo** (informação sobre pessoas, fatos e lugares).
 
 #### Os movimentos: não troque!
 
 | Termo | O que é | De onde para onde |
 | --- | --- | --- |
 | **Transferência** | Passagem física dos documentos | Corrente → **intermediário** |
-| **Recolhimento** | Entrada de documentos | Intermediário (ou corrente) → **permanente** |
+| **Recolhimento** | Entrada de documentos em arquivo permanente | Intermediário → **permanente** |
 | **Eliminação** | **Destruição** de documentos sem valor permanente | Sai do acervo, com autorização |
 
-> **Pegadinha:** a banca troca "transferência" por "recolhimento". **Transferência** vai para o **intermediário**. **Recolhimento** vai para o **permanente**. Outra troca clássica: dizer que o arquivo intermediário tem valor "secundário" (errado) ou que o permanente tem valor "administrativo" (errado).
+> **Pegadinha:** a banca troca "transferência" por "recolhimento". **Transferência** vai para o **intermediário**; **recolhimento** vai para o **permanente**. Outra troca: dizer que o intermediário tem valor "secundário" ou que o permanente tem valor "administrativo".
 
 #### Eliminação
 
-Só se elimina o que a TTD, aprovada pela autoridade competente, manda eliminar, e **com autorização da instituição arquivística pública** (Lei 8.159, art. 9º). O procedimento costuma ter **listagem de eliminação**, **edital de ciência** (para quem quiser se manifestar) e **termo de eliminação**. Documento de guarda permanente **nunca** é eliminado.
+Só se elimina o que a TTD, aprovada pela autoridade competente, manda eliminar, e **com autorização da instituição arquivística pública** (art. 9º). O procedimento costuma ter **listagem de eliminação**, **edital de ciência** e **termo de eliminação**. Documento de guarda permanente **nunca** é eliminado.
 
-#### Arquivo corrente
+#### Em cada idade
 
-Cuida de **protocolo, classificação, arquivamento, empréstimo e consulta**, e aplica o **plano de classificação** desde a produção. O arquivamento é feito pelo método previsto (item 6). No **empréstimo**, usa-se registro de saída, e no lugar do documento emprestado fica a **guia-fora** (ou ficha de empréstimo), que evita perder o rastro.
+- **Corrente:** protocolo, classificação, arquivamento e **empréstimo**. No lugar do documento emprestado fica a **guia-fora** (ou ficha de empréstimo).
+- **Intermediário:** também chamado de "pré-arquivo". Libera espaço no setor e reduz custo, sem perder o acesso. O documento **cumpre o prazo de guarda** da TTD.
+- **Permanente:** **custodiar, preservar, descrever e dar acesso**. Os documentos chegam **avaliados, classificados e higienizados**, com **listagem de recolhimento**.
 
-#### Arquivo intermediário
+#### Arranjo, descrição e difusão (permanente)
 
-Também chamado de "pré-arquivo". Pode ser um depósito central. A vantagem é **liberar espaço no setor** e **reduzir custo** (local mais barato) sem perder o acesso. Ali o documento **cumpre o prazo de guarda** da TTD.
-
-#### Arquivo permanente
-
-Aqui o foco é **custodiar, preservar, descrever e dar acesso**.
-
-- **Recolhimento:** os documentos já devem chegar **avaliados, classificados, higienizados**, com **listagem de recolhimento** e termo.
-- **Arranjo:** organização intelectual e física em **fundos, séries, dossiês e itens**, respeitando proveniência e ordem original.
-- **Descrição:** produção de **instrumentos de pesquisa**, seguindo a **NOBRADE** (norma brasileira de descrição arquivística, baseada na ISAD(G)).
+- **Arranjo:** organização intelectual e física em fundos, séries, dossiês e itens, respeitando proveniência e ordem original.
+- **Descrição:** produção de **instrumentos de pesquisa**, conforme a **NOBRADE** (norma brasileira baseada na ISAD(G)).
 - **Difusão:** exposições, publicações, atendimento ao pesquisador, ações educativas.
 
-#### Instrumentos de pesquisa (do mais amplo ao mais detalhado)
+#### Instrumentos de pesquisa
 
-- **Guia:** visão geral dos fundos de uma instituição.
-- **Inventário:** descreve as unidades de arquivamento de um fundo ou série, em ordem sistemática.
-- **Catálogo:** descreve pormenorizadamente documentos selecionados por critério (tema, cronologia, nomes ou lugares).
-- **Repertório:** descreve pormenorizadamente documentos selecionados, em geral por tema, peça a peça.
-- **Índice:** lista de nomes, assuntos ou lugares com remissão ao local, usada como apoio.
+- **Guia:** visão geral (sumária) dos fundos de uma instituição.
+- **Inventário:** descreve as unidades de arquivamento de um fundo, na ordem de classificação ou arranjo.
+- **Catálogo** e **repertório:** descrevem **pormenorizadamente** documentos selecionados por critério (tema, cronologia, nomes, lugares). A diferença entre os dois varia por fonte e raramente é cobrada.
+- **Índice:** lista de nomes, assuntos ou lugares com remissão ao local onde estão.
 
 #### Ciclo vital × continuum
 
-A **teoria das três idades** (ciclo vital) vê o documento passando por fases sucessivas. A visão do **continuum** (nascida no Canadá e na Austrália) considera que as fases se integram desde a produção, em especial para documentos digitais. Em prova de nível médio, o foco é o ciclo vital.
+A **teoria das três idades** (ciclo vital) vê o documento passando por fases sucessivas. O **continuum** (associado à Austrália) entende que as fases se integram desde a produção, em especial no documento digital. Em prova de nível médio, o foco é o ciclo vital.
 
-> **Exemplo:** o processo de aposentadoria de um servidor tramita no setor de pessoal (corrente), vai, depois de concluído, para o depósito (**transferência**, intermediário) e ali fica pelo prazo da TTD. Se a TTD mandar guarda permanente, vai ao arquivo permanente (**recolhimento**). Se mandar eliminar, entra na listagem de eliminação.
+> **Exemplo:** o processo de aposentadoria de um servidor tramita no setor de pessoal (corrente). Concluído, vai para o depósito (**transferência**) e fica pelo prazo da TTD. Se a TTD mandar guarda permanente, vai ao arquivo permanente (**recolhimento**). Se mandar eliminar, entra na listagem de eliminação.
 
-> **Cai em prova:** definir cada idade; trocar transferência × recolhimento; valor primário × secundário; o que se faz em cada arquivo (protocolo e empréstimo no corrente; arranjo e descrição no permanente); instrumentos de pesquisa; documentos permanentes não se eliminam.
-
-> **Revisão rápida:** corrente → transferência → intermediário → recolhimento → permanente; valor primário (produtor) e secundário (sociedade); eliminação com autorização; permanente: preservar, descrever e dar acesso; guia, inventário, catálogo, repertório e índice.
+> **Revisão rápida:** corrente → transferência → intermediário → recolhimento → permanente; valor primário (produtor) e secundário (pesquisa); eliminação com autorização; permanente se preserva, descreve e difunde; guia, inventário, catálogo, repertório e índice.
 
 **5. Protocolo.**
 
-> **Em 30 segundos:** protocolo é o setor (e o conjunto de atividades) que **recebe, registra, classifica, distribui, controla a tramitação e expede** documentos. Fica no **arquivo corrente**. Nos processos, valem os termos **autuação, juntada, apensação e desentranhamento**.
+> **Em 30 segundos:** protocolo é o setor (e o conjunto de atividades) que **recebe, registra, classifica, distribui, controla a tramitação e expede** documentos. Fica no **arquivo corrente**. Nos processos, valem os termos **autuação, juntada, apensação, anexação e desentranhamento**.
 
 #### Atividades do protocolo
 
 | Atividade | O que é | Exemplo |
 | --- | --- | --- |
 | **Recebimento** | Receber o documento e conferir | Abrir o envelope, verificar anexos |
-| **Registro** | Cadastrar os dados do documento e atribuir número | Dados em sistema, **NUP** no governo federal |
-| **Classificação** | Atribuir a classe de assunto do plano de classificação | Código "Aposentadoria" |
+| **Registro** | Cadastrar os dados e atribuir número | **NUP** no governo federal |
+| **Classificação** | Atribuir a classe de assunto do plano | Código "Aposentadoria" |
 | **Distribuição** | Encaminhar ao setor responsável | Enviar ao setor de pessoal |
-| **Tramitação** | Controlar a movimentação entre os setores | Saída do setor A, entrada no setor B |
+| **Tramitação** | Controlar a movimentação entre setores | Saída do setor A, entrada no B |
 | **Expedição** | Despachar documentos para fora | Postar o ofício, enviar por sistema |
 
-No governo federal, o processo recebe o **Número Único de Protocolo (NUP)**, que identifica o processo de forma única e o acompanha até o fim. A Portaria Interministerial 1.677/2015 trata dos procedimentos gerais de protocolo no Poder Executivo Federal.
-
-Protocolo pode ser **centralizado** (um setor para toda a organização) ou **descentralizado** (vários setores). **Documentos sigilosos** exigem controle próprio.
+No governo federal, o processo recebe o **Número Único de Protocolo (NUP)**, que o identifica e o acompanha até o fim. A Portaria Interministerial 1.677/2015 trata dos procedimentos gerais de protocolo no Poder Executivo Federal.
 
 #### Termos do processo
 
-- **Autuação:** **formar o processo.** Coloca-se capa, numera-se as folhas e registra-se a abertura.
-- **Juntada:** **acrescentar** documento (ou processo) a um processo já autuado, em ordem cronológica.
-- **Apensação:** união de processos **em caráter provisório**, para estudo ou decisão conjunta, mantendo cada um sua identidade. Na **anexação**, a união é **definitiva**: o processo anexado passa a fazer parte do principal.
+- **Autuação:** **formar o processo** (capa, numeração das folhas, registro de abertura).
+- **Juntada:** **unir** documento ou processo a um processo já autuado. Pode ser **provisória** (apensação) ou **definitiva** (anexação).
+- **Apensação:** união de processos **em caráter provisório**, para estudo ou decisão conjunta; cada um mantém sua identidade. A separação depois se chama **desapensação**.
+- **Anexação:** união **definitiva**: o anexado passa a fazer parte do principal.
 - **Desentranhamento:** **retirada** de peça ou documento do processo, com registro e autorização.
 - **Desmembramento:** separação de parte de um processo, que passa a formar outro.
-- **Numeração das folhas:** a paginação (rubrica e carimbo) acompanha o processo, e **não se pode renumerar** sem registro.
 
-> **Pegadinha:** **autuação** é criar o processo; **juntada** é acrescentar a um processo já criado. Quem retira peça faz **desentranhamento**, e não "desapensação".
+> **Pegadinha:** **autuação** cria o processo; **juntada** acrescenta a um processo já criado. **Apensação** é provisória; **anexação** é definitiva. **Desentranhar** é tirar uma peça; **desapensar** é separar processos apensados.
 
 #### Tramitação e sistemas
 
-A **tramitação** é o caminho do documento. Hoje é controlada por sistemas informatizados, como o **SEI**, que gera NUP, controla prazos e registra cada passagem. Em processo eletrônico, a "autuação" e a "juntada" acontecem no sistema.
+A **tramitação** é o caminho do documento. Hoje é controlada por sistemas, como o **SEI**, que gera NUP, controla prazos e registra cada passagem. No processo eletrônico, autuação e juntada acontecem no sistema.
 
-> **Exemplo:** o aluno entrega um requerimento no protocolo. O protocolo **recebe**, **registra** (gera NUP), **classifica**, **autua** (forma o processo), **distribui** à secretaria e controla a **tramitação**. Quando o aluno entrega um documento que faltava, faz-se a **juntada**.
+> **Exemplo:** o aluno entrega um requerimento. O protocolo **recebe**, **registra** (NUP), **classifica**, **autua**, **distribui** à secretaria e controla a **tramitação**. Quando o aluno leva um documento que faltava, faz-se a **juntada**.
 
-> **Cai em prova:** a ordem e o significado das atividades; diferença entre autuação e juntada; apensação × anexação; o NUP; SEI como sistema de processo eletrônico.
+> **Cai em prova:** ordem e significado das atividades; autuação × juntada; apensação × anexação; NUP; SEI.
 
 **6. Avaliação de documentos.**
 
-> **Em 30 segundos:** **avaliar** é analisar os documentos para definir **prazos de guarda** e **destinação final** (eliminação ou guarda permanente). Quem avalia é a **CPAD**. O resultado vai para a **TTD**. Antes de avaliar, **classifica-se** (plano de classificação).
+> **Em 30 segundos:** **avaliar** é analisar os documentos para definir **prazos de guarda** e **destinação final** (eliminação ou guarda permanente). Quem avalia é a **CPAD**. O resultado vai para a **TTD**. Antes, **classifica-se** (plano de classificação).
 
 #### Classificação × avaliação
 
-- **Classificação:** organiza os documentos por **funções e atividades** do produtor (e não pela estrutura do organograma, que muda). Resulta no **plano (ou código) de classificação**, com estrutura hierárquica: classes, subclasses, grupos e subgrupos.
-- **Avaliação:** decide quanto tempo guardar e o que fazer ao final. Resulta na **TTD**.
+- **Classificação:** organiza os documentos por **funções e atividades** do produtor (e não pelo organograma, que muda). Resulta no **plano (ou código) de classificação**, hierárquico: classes, subclasses, grupos e subgrupos.
+- **Avaliação:** decide quanto tempo guardar e o destino final. Resulta na **TTD**.
 
-A ordem é: primeiro **classificar**, depois **avaliar**. A TTD usa as **classes** do plano.
+A ordem é: **classificar**, depois **avaliar**. A TTD usa as classes do plano.
 
 #### Quem avalia: CPAD
 
-A **Comissão Permanente de Avaliação de Documentos** é **multidisciplinar**: arquivistas, gestores, jurídico, e especialistas das áreas produtoras. Está prevista na regulamentação da Lei 8.159 (Decreto 4.073/2002).
+A **Comissão Permanente de Avaliação de Documentos** é **multidisciplinar** (arquivistas, gestores, área jurídica e especialistas das áreas produtoras). Na administração pública federal, está prevista no Decreto 4.073/2002, que regulamenta a Lei 8.159 (confira o artigo).
 
 #### Tabela de Temporalidade e Destinação (TTD)
 
-É o instrumento que define, para cada classe, os **prazos de guarda** em cada idade e a **destinação final**.
+Instrumento aprovado pela autoridade competente que define, para cada classe, os **prazos de guarda** em cada idade e a **destinação final**.
 
 | Campo | O que traz |
 | --- | --- |
 | Classe (assunto) | Código e nome conforme o plano de classificação |
-| **Prazo na fase corrente** | Por quanto tempo fica no setor |
-| **Prazo na fase intermediária** | Por quanto tempo fica no depósito |
+| **Prazo na fase corrente** | Quanto tempo fica no setor |
+| **Prazo na fase intermediária** | Quanto tempo fica no depósito |
 | **Destinação final** | **Eliminação** ou **guarda permanente** |
-| Observações | Condições, como amostragem ou documentos que exigem conferência |
+| Observações | Condições, como amostragem |
 
-Ao avaliar, consideram-se o **valor primário** (administrativo, legal, fiscal), o **valor secundário** (informativo, probatório), a **frequência de uso** e as **exigências legais** de guarda. Há ainda a possibilidade de **amostragem** (guarda de parte dos documentos). Os prazos de guarda são contados conforme a regra da própria TTD.
+Ao avaliar, consideram-se o **valor primário**, o **valor secundário**, a **frequência de uso** e as **exigências legais** de guarda. Pode haver **amostragem** (guarda de parte dos documentos).
 
-#### Métodos de arquivamento (básicos)
+#### Métodos de arquivamento
 
 | Método | Ordem | Observação |
 | --- | --- | --- |
-| **Alfabético** | Pelo nome (pessoas, firmas) | Considera-se o **sobrenome** primeiro; partículas como "de", "da", "dos" não contam |
+| **Alfabético** | Pelo nome (pessoas, firmas) | **Sobrenome** primeiro; partículas ("de", "da", "dos") não contam |
 | **Geográfico** | Por lugar (país, estado, cidade) | Usado quando o local é o elemento principal |
-| **Numérico** | Por número | Precisa de **índice**; é **indireto** |
-| **Ideográfico (por assunto)** | Por assunto | Pode ser alfabético, enciclopédico ou decimal |
+| **Numérico** | Por número | Precisa de **índice** |
+| **Ideográfico (por assunto)** | Por assunto | Alfabético, enciclopédico ou decimal |
 | **Cronológico** | Por data | Muito usado como critério auxiliar |
 
-#### Numérico: variações
+**Numérico:** no **simples**, os documentos recebem números em **ordem de entrada** e são arquivados nessa sequência. Precisa de **índice alfabético** para saber quem é cada número.
 
-- **Numérico simples:** os documentos recebem números em **ordem de entrada** (1, 2, 3...) e são arquivados nessa sequência. Precisa de **índice alfabético** para localizar quem é cada número.
-- **Numérico cronológico:** o número é acompanhado de data; ordem cronológica.
-- **Dígito-terminal:** o número é dividido em **grupos de dois dígitos**, lidos da **direita para a esquerda**. O último grupo é o **primário** e define a posição principal. Ex.: no número **12-34-56**, o primário é **56**, o secundário é **34** e o terciário é **12**. A vantagem é **distribuir uniformemente** os documentos (100 grupos primários, de 00 a 99) e reduzir erros.
+**Dígito-terminal:** o número é dividido em **grupos de dois dígitos**, lidos da **direita para a esquerda**. O último grupo é o **primário**. No número **12-34-56**, o primário é **56**, o secundário é **34** e o terciário é **12**. Distribui os documentos de modo uniforme (100 grupos primários, de 00 a 99) e reduz erros.
 
-#### Direto × indireto
+**Direto × indireto:**
 
 | | **Direto** | **Indireto** |
 | --- | --- | --- |
-| Consulta | Vai direto à pasta, sem consultar índice antes | Precisa **consultar um índice** antes |
-| Exemplo clássico | **Alfabético** | **Numérico** (e ideográfico com índice) |
+| Consulta | Vai direto à pasta | Precisa **consultar um índice** antes |
+| Exemplo clássico | **Alfabético** | **Numérico** |
 
-O **alfabético** é o exemplo clássico de método direto, e o **numérico** é o exemplo de indireto. Para geográfico e por assunto, a classificação direto/indireto varia conforme o autor: confira o que o enunciado afirma.
+Para geográfico e por assunto, a classificação direto/indireto **varia conforme o autor**: siga o que o enunciado afirma. **Alfanumérico** combina letras e números. **Mapotecas** guardam mapas e plantas na horizontal.
 
-#### Mistos e equipamentos
+> **Pegadinha:** **classificar** é organizar por função; **avaliar** é definir prazo e destino. E o **dígito-terminal** é lido **da direita para a esquerda**.
 
-- **Alfanumérico:** combina letras e números.
-- **Equipamentos:** arquivos de aço, estantes, armários, **mapotecas** (mapas e plantas, em posição horizontal), fichários, **pastas suspensas** e caixas-arquivo.
-
-> **Pegadinha:** **avaliação** e **classificação** não são a mesma coisa. Classificar é **organizar** por função; avaliar é **definir prazo e destino**. E **dígito-terminal** é lido **da direita para a esquerda**.
-
-> **Cai em prova:** o que é TTD e o que ela contém; quem faz a avaliação (CPAD); a ordem classificar → avaliar; métodos de arquivamento; dígito-terminal; numérico simples; direto × indireto.
+> **Cai em prova:** o que contém a TTD; CPAD; ordem classificar → avaliar; métodos de arquivamento; dígito-terminal; numérico simples; direto × indireto.
 
 **8. Tipologias documentais e suportes.**
 
-> **Em 30 segundos:** **espécie** é a forma do documento (ata, ofício, certidão). **Tipo documental** é a espécie **somada à atividade** que a gerou (ata de reunião de conselho). **Gênero** é o sistema de signos (textual, iconográfico, sonoro...). **Suporte** é o material. **Formato** é a configuração física.
+> **Em 30 segundos:** **espécie** é a configuração do documento pela disposição das informações (ata, ofício, certidão). **Tipo documental** é a espécie **somada à atividade** que a gerou (ata de reunião de conselho). **Gênero** é o sistema de signos (textual, iconográfico, sonoro...). **Suporte** é o material. **Formato** é a configuração física.
 
 #### Espécie × tipo
 
 | Conceito | Definição | Exemplos |
 | --- | --- | --- |
-| **Espécie** | Configuração que o documento assume conforme a disposição e a natureza das informações nele contidas | ata, ofício, relatório, certidão, contrato, parecer |
-| **Tipo documental** | Configuração que a **espécie** assume conforme a **atividade** que a gerou | ata de reunião, ofício de convocação, relatório anual de atividades, certidão de nascimento |
+| **Espécie** | Configuração que o documento assume conforme a disposição e a natureza das informações | ata, ofício, relatório, certidão, contrato, parecer |
+| **Tipo documental** | Configuração que a **espécie** assume conforme a **atividade** que a gerou | ata de reunião, ofício de convocação, relatório anual de atividades |
 
 > **Macete:** tipo = espécie + atividade. **Espécie é a forma; tipo é a forma mais a função.**
+
+> **Atenção:** o Dicionário de Terminologia Arquivística define o tipo como divisão da espécie, que por sua vez divide o gênero (gênero → espécie → tipo). As duas leituras levam à mesma conclusão: o tipo é mais específico que a espécie.
 
 #### Gêneros documentais
 
@@ -311,46 +294,44 @@ O **alfabético** é o exemplo clássico de método direto, e o **numérico** é
 | **Micrográfico** | microfilmes, microfichas |
 | **Informático (digital)** | arquivos eletrônicos, bancos de dados |
 
-Existem também **documentos de gêneros combinados**, como um dossiê com texto e fotografias.
-
 #### Suporte e formato
 
-- **Suporte:** o material em que a informação é registrada: **papel, filme, fita magnética, disco óptico** e outros.
-- **Formato:** configuração física do suporte: folha, livro, rolo, microficha, cartão.
+- **Suporte:** material em que a informação é registrada: **papel, filme, fita magnética, disco óptico**.
+- **Formato:** configuração física do documento ou suporte: folha, livro, rolo, planta.
 
-> **Pegadinha:** **suporte** (o material) não é **gênero** (o tipo de informação) nem **formato** (a configuração física). Papel é suporte; textual é gênero; folha avulsa é formato.
+> **Pegadinha:** papel é **suporte**; textual é **gênero**; folha avulsa é **formato**. Não confunda os três.
 
 #### Documentos digitais
 
-- **Documento nato digital:** produzido já em meio digital.
-- **Documento digitalizado:** resultado da conversão de documento físico em imagem digital.
-- Suportes digitais (disco, fita, nuvem) são frágeis e **obsoletos** rapidamente. Por isso, exigem **gestão e preservação**: migração de suportes e formatos, cópias de segurança e metadados.
+- **Nato digital:** produzido já em meio digital.
+- **Digitalizado:** resultado da conversão de documento físico em imagem digital.
+- Suportes digitais são frágeis e ficam **obsoletos** rápido. Exigem **migração** de suportes e formatos, **cópias de segurança** e **metadados**.
 
-> **Cai em prova:** espécie × tipo; o gênero de cada exemplo; suporte × formato; a ideia de que o digital exige preservação ativa.
+> **Cai em prova:** espécie × tipo; o gênero de cada exemplo; suporte × formato; o digital exige preservação ativa.
 
 **9. Microfilmagem.**
 
-> **Em 30 segundos:** microfilmagem é a reprodução reduzida de documentos em filme. A **Lei 5.433/1968** e o **Decreto 1.799/1996** dão ao microfilme **valor legal** de original. Os originais microfilmados podem ser eliminados, **exceto os de valor permanente (histórico)**, mediante procedimento e autorização.
+> **Em 30 segundos:** microfilmagem é a reprodução reduzida de documentos em filme. A **Lei 5.433/1968** e o **Decreto 1.799/1996** dão ao microfilme **valor legal** de original. Os originais microfilmados podem ser eliminados, **exceto os de valor histórico (permanente)**, mediante procedimento e autorização.
 
 #### Conceitos e vantagens
 
-- **Microfilmagem:** processo de **reprodução fotográfica reduzida** de documentos em filme. O resultado é a **microforma** (microfilme).
-- **Valor legal:** o microfilme, feito conforme a lei, produz os **mesmos efeitos** do documento original.
-- **Vantagens:** economia de **espaço**, proteção dos originais contra o manuseio, **segurança** (cópias em locais diferentes) e facilidade de reprodução.
-- **Desvantagens:** custo, necessidade de **leitor** ou equipamento, e risco de deterioração do filme se mal armazenado.
+- **Microfilmagem:** **reprodução fotográfica reduzida** de documentos em filme. O resultado é a **microforma**.
+- **Valor legal:** o microfilme feito conforme a lei produz os **mesmos efeitos** do original.
+- **Vantagens:** economia de **espaço**, proteção do original contra o manuseio, **segurança** (cópias em locais diferentes).
+- **Desvantagens:** custo, necessidade de **leitor** e risco de deterioração do filme se mal armazenado.
 
 #### Formatos de microforma
 
 | Formato | Descrição |
 | --- | --- |
-| **Rolo** | Filme em carretel, com imagens em sequência |
+| **Rolo** | Filme em bobina, com imagens em sequência |
 | **Jaqueta** | Envelope transparente que guarda tiras de filme |
-| **Microficha** | Filme em cartão retangular, com várias imagens |
-| **Cartão-janela (de abertura)** | Cartão com uma janela que guarda o fotograma |
+| **Microficha** | Folha de filme com várias imagens em linhas e colunas |
+| **Cartão-janela (de abertura)** | Cartão com abertura onde se fixa o fotograma |
 
 #### Procedimento
 
-**Preparação** dos documentos (higienização, retirar clipes, ordenar) → **filmagem** → **revelação** → **inspeção** (controle de qualidade) → **termo de abertura e encerramento** (declara o que foi microfilmado). A **eliminação** dos originais só vem **depois**, conforme a regra da lei e do órgão competente.
+**Preparação** dos documentos (higienização, retirar clipes, ordenar) → **filmagem** → **revelação** → **inspeção** (controle de qualidade) → **termo de encerramento** (e de abertura) do que foi microfilmado. A **eliminação** dos originais só vem **depois**, conforme a lei e o órgão competente (confira o texto da lei).
 
 #### Microfilmagem × digitalização
 
@@ -359,100 +340,94 @@ Existem também **documentos de gêneros combinados**, como um dossiê com texto
 | Natureza | **Analógica** (imagem em filme) | **Digital** (arquivo) |
 | Legislação | Lei 5.433/1968 e Decreto 1.799/1996 | Lei 12.682/2012 e Decreto 10.278/2020 |
 | Acesso | Leitor de microfilme | Computador e sistema |
-| Longevidade | Alta, quando armazenado corretamente | Exige migração e preservação digital contínuas |
+| Longevidade | Alta, se bem armazenado | Exige migração e preservação digital contínuas |
 
-> **Pegadinha:** microfilme **não é** digitalização. E a eliminação do original **não** vale para documento de **valor permanente**, que deve ser guardado.
+> **Pegadinha:** microfilme **não é** digitalização. E a eliminação do original **não** vale para documento de **valor histórico**, que deve ser guardado.
 
-> **Cai em prova:** as duas normas (5.433/1968 e 1.799/1996); o valor legal do microfilme; a exceção para o documento permanente; os formatos (rolo, jaqueta, microficha, cartão-janela); microfilmagem × digitalização.
+> **Cai em prova:** as duas normas (5.433/1968 e 1.799/1996); valor legal do microfilme; exceção para o documento permanente; formatos; microfilmagem × digitalização.
 
 **10. Automação.**
 
-> **Em 30 segundos:** automação usa **tecnologia** na gestão de documentos. **GED** gerencia documentos eletronicamente. **SIGAD** é o sistema que, além disso, aplica regras **arquivísticas** (classificação, TTD). **e-ARQ Brasil** é o modelo de requisitos para esses sistemas. A **digitalização** só tem valor de original se seguir a Lei 12.682/2012 e o Decreto 10.278/2020.
+> **Em 30 segundos:** automação usa **tecnologia** na gestão de documentos. **GED** gerencia documentos eletronicamente. **SIGAD** vai além e aplica regras **arquivísticas** (classificação, TTD). **e-ARQ Brasil** é o modelo de requisitos para esses sistemas. A **digitalização** tem o mesmo valor probatório do original se seguir a Lei 12.682/2012 e o Decreto 10.278/2020.
 
 #### GED × SIGAD × e-ARQ Brasil
 
-- **GED** (Gerenciamento Eletrônico de Documentos): conjunto de tecnologias para **captar, armazenar, indexar, recuperar e distribuir** documentos digitais. Um GED, sozinho, **não garante** a gestão arquivística.
-- **SIGAD** (Sistema Informatizado de Gestão Arquivística de Documentos): sistema que aplica os conceitos da arquivística (plano de classificação, TTD, controle do ciclo de vida, autenticidade).
-- **e-ARQ Brasil:** **modelo de requisitos** do Conarq para os sistemas informatizados de gestão arquivística (SIGAD).
-- **SEI** (Sistema Eletrônico de Informações): sistema de **processo eletrônico**, adotado por muitos órgãos federais, que substitui o papel e é regulado, em âmbito federal, pelo **Decreto 8.539/2015** (uso do meio eletrônico no processo administrativo).
+- **GED** (Gerenciamento Eletrônico de Documentos): tecnologias para **captar, armazenar, indexar, recuperar e distribuir** documentos digitais. Sozinho, **não garante** a gestão arquivística.
+- **SIGAD** (Sistema Informatizado de Gestão Arquivística de Documentos): aplica os conceitos da arquivística (plano de classificação, TTD, ciclo de vida, autenticidade).
+- **e-ARQ Brasil:** **modelo de requisitos** do Conarq para SIGAD.
+- **SEI** (Sistema Eletrônico de Informações): sistema de **processo eletrônico** de muitos órgãos federais. O Decreto 8.539/2015 trata do uso do meio eletrônico no processo administrativo federal.
 
 #### Digitalização com valor legal
 
-- **Lei 12.682/2012:** permite a elaboração e o armazenamento de documentos em meio eletrônico, óptico ou equivalente. O documento **digitalizado** que segue a lei e a legislação arquivística tem o mesmo valor probatório do original.
-- **Decreto 10.278/2020:** regulamenta a digitalização de documentos públicos e privados. Exige **padrões técnicos mínimos**, **metadados**, **assinatura eletrônica com certificado digital ICP-Brasil** e procedimento que garanta **integridade e autenticidade**. Documentos de **valor permanente** têm tratamento especial: a eliminação do original **não** é livre.
+- **Lei 12.682/2012:** autoriza o armazenamento de documentos em meio eletrônico, óptico ou equivalente. O documento digital feito conforme a lei tem o mesmo **valor probatório** do original. Constatada a integridade, o original pode ser destruído, **ressalvados os de valor histórico**.
+- **Decreto 10.278/2020:** regulamenta a digitalização. Exige **padrões técnicos mínimos**, **metadados** e **assinatura com certificado ICP-Brasil**, para garantir **integridade e autenticidade**. Detalhes (resolução, prazos) variam: confira o texto.
 
 #### Conceitos de documentos digitais
 
 - **Metadados:** dados que descrevem o documento (autor, data, assunto, formato).
 - **OCR:** reconhecimento óptico de caracteres, que torna o texto da imagem pesquisável.
-- **Assinatura digital:** técnica com **criptografia** e chaves (chave privada assina; chave pública verifica) que garante **autenticidade e integridade**.
+- **Assinatura digital:** usa **criptografia** (chave privada assina; chave pública verifica) e garante autenticidade e integridade.
 - **Autenticidade:** o documento é o que diz ser. **Integridade:** não foi alterado. **Confiabilidade:** capacidade de sustentar os fatos que atesta.
-- **Níveis de assinatura eletrônica** (Lei 14.063/2020): simples, avançada e qualificada. A **qualificada** usa certificado ICP-Brasil.
+- **Assinatura eletrônica** (Lei 14.063/2020): **simples, avançada e qualificada**. A **qualificada** usa certificado ICP-Brasil.
 
 #### Preservação digital
 
-Manter o acesso aos documentos digitais por longo prazo é desafio por causa da **obsolescência** de programas e equipamentos. As estratégias principais:
+O desafio é a **obsolescência** de programas e equipamentos. Estratégias:
 
-- **Backup:** cópias de segurança, em locais diferentes.
+- **Backup:** cópias de segurança em locais diferentes.
 - **Migração:** converter para formatos ou suportes mais atuais.
 - **Emulação:** recriar o ambiente antigo para rodar o formato antigo.
-- **Formatos abertos e padronizados** (como PDF/A) favorecem a longevidade.
-- **Repositório arquivístico digital confiável:** ambiente que garante a **cadeia de custódia** ininterrupta e a preservação.
+- **Formatos abertos** (como PDF/A) favorecem a longevidade.
+- **Repositório arquivístico digital confiável:** garante a **cadeia de custódia** ininterrupta.
 
-> **Pegadinha:** **GED** não é sinônimo de **SIGAD**. E digitalizar **não** autoriza eliminar automaticamente o documento original: depende da lei, da TTD e do valor do documento.
+> **Pegadinha:** **GED** não é sinônimo de **SIGAD**. E digitalizar **não** autoriza eliminar automaticamente o original: depende da lei, da TTD e do valor do documento.
 
-> **Cai em prova:** a diferença entre nato digital e digitalizado; para que servem metadados; o que é e-ARQ Brasil; as normas da digitalização; a ideia de migração e emulação.
+> **Cai em prova:** nato digital × digitalizado; metadados; e-ARQ Brasil; as normas da digitalização; migração e emulação.
 
 **11. Preservação, conservação e restauração.**
 
-> **Em 30 segundos:** **preservação** é o conjunto **amplo e preventivo** de medidas (ambiente, segurança, política). **Conservação** é o cuidado **direto** com o documento (higienização, acondicionamento). **Restauração** é a **intervenção especializada** em documento já danificado, sem alterar a informação. O vilão número um é a **instabilidade** de temperatura e umidade.
+> **Em 30 segundos:** **preservação** previne a deterioração (controle do ambiente, segurança, política). **Conservação**, no sentido didático mais comum, é o cuidado direto com o documento (higienização, acondicionamento). **Restauração** é a intervenção especializada em documento já danificado. O vilão número um é a **instabilidade** de temperatura e umidade.
 
 #### Preservação × conservação × restauração
 
 | | **Preservação** | **Conservação** | **Restauração** |
 | --- | --- | --- | --- |
-| Natureza | **Preventiva e ampla** | Cuidado **direto** e rotineiro | **Corretiva e especializada** |
+| Natureza | **Preventiva** e ampla | Cuidado **direto** e rotineiro | **Corretiva** e especializada |
 | Foco | Ambiente, política, segurança | O documento e sua guarda | O documento já **deteriorado** |
-| Exemplos | Controle de clima, plano de emergência, treinamento | Limpeza, acondicionamento, retirar clipes | Reparar rasgos, tratar papel quebradiço |
-| Quem faz | Toda a instituição | Equipe do arquivo | **Restaurador** (especialista) |
+| Exemplos | Controle de clima, plano de emergência | Limpeza, acondicionamento, retirar clipes | Reparar rasgos, tratar papel quebradiço |
+| Quem faz | Toda a instituição | Equipe do arquivo | **Restaurador** |
 
-> **Atenção:** em alguns textos oficiais (inclusive no Dicionário de Terminologia Arquivística), "conservação" aparece em sentido **mais amplo**, como a promoção da preservação e da restauração. Para prova, siga o sentido de cada questão: o mais cobrado é o da tabela acima.
+> **Atenção:** o **Dicionário Brasileiro de Terminologia Arquivística (2005)** define **preservação** como a prevenção da deterioração e de danos por controle ambiental e tratamento, e **conservação** como a **promoção da preservação e da restauração** (sentido mais amplo). Por isso, muitos textos usam "conservação" como guarda-chuva. Siga a definição dada pelo **enunciado**: se ele não definir, a tabela acima é a leitura didática mais comum.
 
 #### Agentes de deterioração
 
-- **Físicos:** **luz** (sobretudo a ultravioleta), **temperatura** e **umidade** inadequadas e instáveis.
-- **Químicos:** **acidez do papel** (papéis feitos com polpa de madeira), poluentes do ar, oxidação de **clipes e grampos metálicos** e de algumas tintas.
-- **Biológicos:** **fungos** (mofo, favorecidos por umidade alta e ar parado), **insetos** (brocas, cupins, traças, baratas) e **roedores**.
-- **Antrópicos (humanos):** manuseio inadequado, **furto**, vandalismo, uso de fita adesiva, dobras, cola imprópria.
+- **Físicos:** **luz** (sobretudo ultravioleta), **temperatura** e **umidade** inadequadas e instáveis.
+- **Químicos:** **acidez do papel**, poluentes do ar, oxidação de **clipes e grampos metálicos**.
+- **Biológicos:** **fungos** (favorecidos por umidade alta e ar parado), **insetos** (brocas, cupins, traças, baratas) e **roedores**.
+- **Antrópicos (humanos):** manuseio inadequado, **furto**, vandalismo, fita adesiva, dobras.
 - **Desastres:** **incêndio**, **inundação**, vazamentos.
 
 #### Condições ambientais
 
-- **Temperatura** e **umidade relativa** estáveis. Valores típicos para papel: cerca de **20 °C** e umidade em torno de **45% a 60%** (as faixas variam por fonte). O essencial é a **estabilidade**: oscilações fazem o papel dilatar e contrair.
-- **Umidade alta** (acima de cerca de 65%–70%) favorece fungos. **Umidade baixa** resseca e quebra o papel.
-- **Luz:** evitar a luz solar direta e a radiação ultravioleta. Usar cortinas e filtros.
-- **Ventilação:** o ar deve circular, para evitar bolsões úmidos.
-- **Higiene:** limpeza periódica do local, **proibido comer e beber** no acervo, controle de pragas.
+- **Temperatura e umidade relativa estáveis.** Valores típicos para papel: cerca de **20 °C** e umidade de **45% a 60%** (as faixas variam por fonte). O essencial é a **estabilidade**: oscilações fazem o papel dilatar e contrair.
+- **Umidade alta** (acima de cerca de 65%) favorece fungos. **Umidade baixa** resseca o papel.
+- **Luz:** evitar luz solar direta e radiação ultravioleta.
+- **Ventilação:** o ar deve circular.
+- **Higiene:** limpeza periódica, **proibido comer e beber** no acervo, controle de pragas.
 
-#### Medidas práticas de conservação
+#### Medidas práticas
 
 - **Higienização:** retirar poeira com trincha ou aspirador com filtro.
-- **Acondicionamento:** caixas e pastas de material **neutro** (livres de ácido), **sem contato direto com o chão**.
-- Retirar **clipes e grampos metálicos** (oxidam). Preferir clipes plásticos ou de material inerte.
-- **Não usar** fita adesiva comum, cola imprópria ou caneta de tinta instável para marcar documentos.
-- **Manuseio:** mãos limpas, mesa limpa, sem molhar o dedo para folhear.
+- **Acondicionamento:** caixas e pastas de material **neutro** (livre de ácido), **sem contato com o chão**.
+- Retirar **clipes e grampos metálicos** (oxidam). Evitar fita adesiva comum e cola imprópria.
+- **Manuseio:** mãos limpas, sem molhar o dedo para folhear.
 - **Segurança:** detectores de fumaça, extintores adequados, controle de acesso.
+- **Plano de emergência:** prevê responsáveis, prioridades de salvamento e procedimentos em caso de incêndio ou enchente.
 
-#### Restauração
+A **restauração** é feita por **profissional especializado**, com técnicas **reversíveis** sempre que possível, **documentação** do tratamento e **respeito à integridade** do documento.
 
-É feita por **profissional especializado**, usando técnicas **reversíveis** sempre que possível, com **documentação** do tratamento e **respeito à integridade** do documento. Não altera a informação nem "embeleza" o documento.
+> **Exemplo:** o arquivo tem fungos por causa da umidade de 75%. **Preservar** é corrigir o clima (desumidificador, ventilação). **Conservar** é higienizar e trocar caixas. **Restaurar** só entra se alguma folha ficar danificada.
 
-#### Plano de emergência
+> **Pegadinha:** o fator mais importante **não** é a temperatura baixa, e sim a **estabilidade** do clima. E clipe metálico não é inofensivo: enferruja e mancha o papel.
 
-O **plano de emergência** (ou plano de contingência) prevê o que fazer em caso de **incêndio, enchente ou outro desastre**: responsáveis, prioridades de salvamento, contatos e procedimentos.
-
-> **Exemplo:** o arquivo tem fungos por causa da umidade de 75%. A **preservação** é corrigir o clima (desumidificador, ventilação). A **conservação** é higienizar e trocar caixas. A **restauração** só entra se alguma folha ficar danificada.
-
-> **Pegadinha:** o fator mais importante **não** é a temperatura baixa, e sim a **estabilidade** do clima. E clipe metálico não é "inofensivo": enferruja e mancha o papel.
-
-> **Cai em prova:** preservação × conservação × restauração; os agentes de deterioração; temperatura e umidade estáveis; luz ultravioleta; retirar clipes metálicos; plano de emergência.
+> **Cai em prova:** os três conceitos (e o aviso do Dicionário); agentes de deterioração; estabilidade de temperatura e umidade; luz ultravioleta; retirar clipes metálicos.

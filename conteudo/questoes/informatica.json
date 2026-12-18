@@ -1,72 +1,240 @@
 [
  {
-  "q": "O campo \"Cco\" de um e-mail serve para:",
+  "q": "Sobre as memórias do computador, analise as afirmativas:\n\nI. A RAM é volátil: perde o conteúdo quando o computador é desligado.\nII. O SSD usa memória flash e não tem partes móveis.\nIII. A ROM/BIOS perde o conteúdo quando o computador é desligado.\n\nEstá correto o que se afirma em:",
   "opts": [
-   "Enviar cópia que todos os destinatários veem",
-   "Enviar cópia oculta",
-   "Encaminhar com anexos",
-   "Confirmar leitura"
+   "Apenas I e II.",
+   "Apenas I e III.",
+   "Apenas II e III.",
+   "I, II e III."
+  ],
+  "a": 0,
+  "exp": "RAM é volátil e SSD é flash, sem partes móveis. A ROM/BIOS é não volátil: guarda o programa de inicialização mesmo desligada, o que torna a III falsa.",
+  "t": "1",
+  "dif": 2
+ },
+ {
+  "q": "Uma conexão de internet de 200 Mbps (megabits por segundo) tem, no máximo, taxa de download aproximada de quantos megabytes por segundo (MB/s)?",
+  "opts": [
+   "1,6 MB/s",
+   "25 MB/s",
+   "200 MB/s",
+   "1.600 MB/s"
   ],
   "a": 1,
-  "exp": "Cco é cópia oculta: os outros destinatários não veem quem está nesse campo."
+  "exp": "Como 1 byte tem 8 bits, divide-se por 8: 200 ÷ 8 = 25 MB/s. A armadilha é confundir o \"b\" minúsculo (bit) com o \"B\" maiúsculo (byte).",
+  "t": "1",
+  "dif": 2
  },
  {
-  "q": "No Excel, o que acontece com a referência $A$1 ao copiar a fórmula para outra célula?",
+  "q": "Qual dos dispositivos a seguir é, ao mesmo tempo, de entrada e de saída de dados?",
   "opts": [
-   "Muda a coluna",
-   "Muda a linha",
-   "Não muda",
-   "Vira #REF!"
-  ],
-  "a": 2,
-  "exp": "O cifrão trava coluna e linha. $A$1 é referência absoluta."
- },
- {
-  "q": "Qual praga se espalha sozinha pela rede, sem precisar ser executada pelo usuário?",
-  "opts": [
-   "Vírus",
-   "Worm",
-   "Cavalo de Troia",
-   "Adware"
+   "Scanner",
+   "Impressora multifuncional",
+   "Projetor",
+   "Microfone"
   ],
   "a": 1,
-  "exp": "O worm se propaga sozinho. O vírus precisa que o arquivo infectado seja executado."
+  "exp": "A impressora multifuncional imprime (saída) e digitaliza (entrada). Scanner e microfone são só de entrada; o projetor é só de saída.",
+  "t": "1",
+  "dif": 1
  },
  {
-  "q": "O backup incremental copia:",
+  "q": "Um servidor seleciona um arquivo gravado em um pen drive e pressiona a tecla Delete. Nesse caso, o arquivo:",
   "opts": [
-   "Todos os arquivos",
-   "O que mudou desde o último backup completo",
-   "O que mudou desde o último backup de qualquer tipo",
-   "Só arquivos do sistema"
-  ],
-  "a": 2,
-  "exp": "Incremental: desde o último backup de qualquer tipo. Diferencial: desde o último completo."
- },
- {
-  "q": "O atalho Win+L no Windows:",
-  "opts": [
-   "Abre o Explorador de Arquivos",
-   "Bloqueia o computador",
-   "Mostra a área de trabalho",
-   "Abre o Gerenciador de Tarefas"
+   "vai para a Lixeira do computador e pode ser restaurado",
+   "é apagado sem passar pela Lixeira do Windows",
+   "é movido para uma pasta oculta do próprio pen drive",
+   "é enviado automaticamente para o OneDrive"
   ],
   "a": 1,
-  "exp": "Win+L bloqueia a tela. Win+E abre o Explorador e Win+D mostra a área de trabalho."
+  "exp": "Arquivos de pen drive e de unidade de rede não vão para a Lixeira: a exclusão é definitiva. Só os do HD interno passam por ela, e Shift+Delete a dispensa em qualquer caso.",
+  "t": "2",
+  "dif": 2
  },
  {
-  "q": "No Excel, qual função conta apenas as células que contêm números?",
+  "q": "No Windows 10, qual atalho abre diretamente o Gerenciador de Tarefas?",
   "opts": [
-   "=CONT.VALORES",
-   "=CONT.NÚM",
-   "=SOMA",
-   "=CONT.SE"
+   "Ctrl+Shift+Esc",
+   "Ctrl+Alt+Del",
+   "Win+L",
+   "Alt+F4"
+  ],
+  "a": 0,
+  "exp": "Ctrl+Shift+Esc vai direto ao Gerenciador de Tarefas. Ctrl+Alt+Del abre antes uma tela de segurança com várias opções, e é a tentação típica.",
+  "t": "2",
+  "dif": 1
+ },
+ {
+  "q": "Um servidor quer capturar a tela inteira do Windows e já deixar o arquivo de imagem salvo na pasta Imagens > Capturas de tela, sem precisar colar em nenhum programa. Deve usar:",
+  "opts": [
+   "Win+Print Screen",
+   "Print Screen",
+   "Alt+Print Screen",
+   "Win+Shift+S"
+  ],
+  "a": 0,
+  "exp": "Win+Print Screen captura a tela inteira e salva o arquivo. Print Screen e Alt+Print Screen apenas copiam a imagem (tela ou janela ativa) para a área de transferência, e Win+Shift+S é a captura de parte da tela.",
+  "t": "2",
+  "dif": 3
+ },
+ {
+  "q": "Um servidor arrasta com o mouse, sem usar nenhuma tecla, um arquivo da pasta Documentos do HD (C:) para um pen drive (E:). O que acontece com o arquivo?",
+  "opts": [
+   "É copiado: permanece em C: e surge uma cópia em E:",
+   "É movido: some de C: e passa a existir só em E:",
+   "É criado apenas um atalho em E:",
+   "É compactado e enviado para a Lixeira"
+  ],
+  "a": 0,
+  "exp": "Arrastar para outra unidade copia; para mover seria preciso segurar Shift. Só na mesma unidade o arrastar simples move.",
+  "t": "3",
+  "dif": 1
+ },
+ {
+  "q": "Um servidor tenta copiar um arquivo de vídeo de 6 GB para um pen drive formatado em FAT32, mas o Windows recusa. O motivo é que o sistema de arquivos FAT32:",
+  "opts": [
+   "limita cada arquivo a, no máximo, 4 GB",
+   "não permite gravar arquivos de vídeo",
+   "só reconhece unidades de rede",
+   "aceita no máximo 6 pastas por unidade"
+  ],
+  "a": 0,
+  "exp": "O FAT32 tem limite de 4 GB por arquivo; o exFAT, também usado em pen drives, não tem esse limite. O erro típico é culpar o tipo de arquivo ou a capacidade total do pen drive.",
+  "t": "3",
+  "dif": 3
+ },
+ {
+  "q": "Em uma planilha do Excel, A1=2, A2=3, A3=5, B1=10, B2=20 e B3=30. Na célula C1 foi digitada a fórmula =A1*$B$1, que depois foi copiada para C3. O valor exibido em C3 é:",
+  "opts": [
+   "50",
+   "150",
+   "100",
+   "30"
+  ],
+  "a": 0,
+  "exp": "Ao copiar para C3, A1 vira A3 (relativa), mas $B$1 não muda (absoluta): =A3*$B$1 = 5 × 10 = 50. Se $B$1 fosse relativa, viraria B3 e o resultado seria 150.",
+  "t": "4",
+  "dif": 2
+ },
+ {
+  "q": "Em um intervalo do Excel, as células A1 a A5 contêm 8, 3, 7, 10 e 5. O resultado da fórmula =CONT.SE(A1:A5;\">=7\") é:",
+  "opts": [
+   "2",
+   "3",
+   "4",
+   "5"
   ],
   "a": 1,
-  "exp": "CONT.NÚM conta números. CONT.VALORES conta qualquer célula não vazia."
+  "exp": "CONT.SE conta quantas células atendem ao critério. Atendem ≥ 7 os valores 8, 7 e 10, ou seja, 3. Quem lê \">7\" em vez de \">=7\" erra e marca 2.",
+  "t": "4",
+  "dif": 2
  },
  {
-  "q": "O protocolo de e-mail que mantém as mensagens no servidor e sincroniza vários aparelhos é o:",
+  "q": "No Excel, A1=2, A2=6, A3=8, A4=4 e B1=10, B2=20, B3=30, B4=40. O resultado de =SOMASE(A1:A4;\">5\";B1:B4) é:",
+  "opts": [
+   "50",
+   "14",
+   "100",
+   "70"
+  ],
+  "a": 0,
+  "exp": "O 1º argumento é o intervalo do critério, e o último é o que será somado. Os valores de A maiores que 5 estão nas linhas 2 e 3, então soma-se B2+B3 = 20+30 = 50. O 14 viria de somar os valores de A, e o 100, de somar toda a coluna B.",
+  "t": "4",
+  "dif": 3
+ },
+ {
+  "q": "No Excel, A1=5, A2=7 e A3=9. O resultado da fórmula =SOMA(A1:A2;A3*2) é:",
+  "opts": [
+   "30",
+   "21",
+   "39",
+   "24"
+  ],
+  "a": 0,
+  "exp": "O dois-pontos define o intervalo A1:A2 (5+7=12), o ponto e vírgula separa o item seguinte, A3*2=18. Total: 12 + 18 = 30. Já =SOMA(A1:A3) daria 21.",
+  "t": "4",
+  "dif": 2
+ },
+ {
+  "q": "No Excel, A1=7 (nota) e B1=70 (frequência, em %). A fórmula =SE(E(A1>=6;B1>=75);\"Aprovado\";\"Reprovado\") exibirá:",
+  "opts": [
+   "Aprovado",
+   "Reprovado",
+   "VERDADEIRO",
+   "#VALOR!"
+  ],
+  "a": 1,
+  "exp": "A função E exige que todas as condições sejam verdadeiras. A nota atende (7 ≥ 6), mas a frequência não (70 < 75); logo o teste é falso e o resultado é \"Reprovado\". Com OU, seria \"Aprovado\".",
+  "t": "4",
+  "dif": 2
+ },
+ {
+  "q": "No Excel, A1=10, A2=20, A3=30 e B1=100, B2=200, B3=300. Ao digitar =PROCV(25;A1:B3;2;0), o resultado exibido será:",
+  "opts": [
+   "#N/D",
+   "200",
+   "#REF!",
+   "#VALOR!"
+  ],
+  "a": 0,
+  "exp": "O último argumento 0 pede correspondência exata, e 25 não existe na primeira coluna do intervalo. Quando o PROCV não encontra o valor, o erro é #N/D; 200 só apareceria se a busca fosse por 20.",
+  "t": "4",
+  "dif": 3
+ },
+ {
+  "q": "Um servidor digitou, no Excel, =SOMAR(A1:A3), escrevendo errado o nome da função SOMA. O erro exibido na célula será:",
+  "opts": [
+   "#NOME?",
+   "#VALOR!",
+   "#REF!",
+   "#DIV/0!"
+  ],
+  "a": 0,
+  "exp": "#NOME? indica nome de função ou de intervalo escrito errado. #DIV/0! é divisão por zero, #REF! é referência inválida e #VALOR! é tipo de dado errado.",
+  "t": "4",
+  "dif": 2
+ },
+ {
+  "q": "No Word em português, qual atalho de teclado aplica negrito ao texto selecionado?",
+  "opts": [
+   "Ctrl+B",
+   "Ctrl+N",
+   "Ctrl+S",
+   "Ctrl+I"
+  ],
+  "a": 1,
+  "exp": "Na versão em português, Ctrl+N é negrito, Ctrl+I é itálico, Ctrl+S é sublinhado e Ctrl+B é salvar. No Word em inglês, Ctrl+B é negrito (Bold): é a pegadinha da troca.",
+  "t": "4",
+  "dif": 2
+ },
+ {
+  "q": "No Word em português, os atalhos Ctrl+P, Ctrl+T e Ctrl+L servem, respectivamente, para:",
+  "opts": [
+   "imprimir, selecionar tudo e localizar",
+   "imprimir, localizar e selecionar tudo",
+   "localizar, imprimir e selecionar tudo",
+   "selecionar tudo, imprimir e localizar"
+  ],
+  "a": 0,
+  "exp": "P de Print (imprimir), T de Tudo (selecionar tudo) e L de Localizar. Esses são atalhos da versão em português do Word.",
+  "t": "4",
+  "dif": 3
+ },
+ {
+  "q": "Ana enviou um e-mail com Para: Bruno; Cc: Carla; Cco: Davi. Bruno clicou em \"Responder a todos\". A resposta será entregue a:",
+  "opts": [
+   "Ana, apenas",
+   "Ana e Carla",
+   "Ana, Carla e Davi",
+   "Carla e Davi"
+  ],
+  "a": 1,
+  "exp": "Responder a todos atinge o remetente e quem estava em Para e Cc (exceto o próprio autor da resposta). Quem estava em Cco, no caso Davi, não é alcançado.",
+  "t": "5",
+  "dif": 2
+ },
+ {
+  "q": "Um servidor precisa ler o mesmo e-mail no computador e no celular, com as mensagens mantidas no servidor e sincronizadas nos dois aparelhos. O protocolo de recebimento mais adequado é o:",
   "opts": [
    "SMTP",
    "POP3",
@@ -74,72 +242,281 @@
    "FTP"
   ],
   "a": 2,
-  "exp": "IMAP sincroniza e mantém no servidor. POP3 baixa e, em geral, tira do servidor. SMTP envia."
+  "exp": "O IMAP mantém as mensagens no servidor e as sincroniza entre os aparelhos. O POP3, em geral, baixa as mensagens para um computador e as retira do servidor, e o SMTP serve para enviar.",
+  "t": "5",
+  "dif": 2
  },
  {
-  "q": "Um programa que criptografa os arquivos e exige pagamento para liberá-los é um:",
+  "q": "Sobre o correio eletrônico, assinale a alternativa INCORRETA.",
   "opts": [
-   "Spyware",
-   "Worm",
-   "Ransomware",
-   "Adware"
+   "Os destinatários em Cco não são vistos pelos demais destinatários.",
+   "Encaminhar uma mensagem mantém os anexos da original.",
+   "O protocolo SMTP é usado no envio de mensagens.",
+   "Quem estava em Cco recebe a resposta quando o remetente usa \"Responder a todos\"."
   ],
-  "a": 2,
-  "exp": "Ransomware sequestra os dados por criptografia e pede resgate."
+  "a": 3,
+  "exp": "Responder a todos alcança o remetente e os destinatários de Para e Cc, nunca os de Cco. As outras afirmações estão corretas.",
+  "t": "5",
+  "dif": 2
  },
  {
-  "q": "Qual dispositivo liga redes diferentes e distribui a conexão com a internet?",
+  "q": "Sobre a navegação anônima (janela InPrivate/anônima) de um navegador, analise as afirmativas:\n\nI. Não salva no computador o histórico, os cookies nem os dados de formulário da sessão.\nII. Impede que o provedor de internet e o site visitado saibam o que o usuário acessou.\nIII. Os arquivos baixados durante a sessão continuam no computador após o fechamento da janela.\n\nEstá correto o que se afirma em:",
   "opts": [
-   "Switch",
-   "Hub",
-   "Roteador",
-   "Placa de som"
-  ],
-  "a": 2,
-  "exp": "O roteador liga redes. O switch liga computadores dentro da mesma rede local."
- },
- {
-  "q": "Para apagar um arquivo sem enviá-lo à Lixeira, usa-se:",
-  "opts": [
-   "Ctrl+Delete",
-   "Shift+Delete",
-   "Alt+Delete",
-   "Ctrl+Z"
+   "Apenas I.",
+   "Apenas I e III.",
+   "Apenas II e III.",
+   "I, II e III."
   ],
   "a": 1,
-  "exp": "Shift+Delete exclui direto, sem passar pela Lixeira."
+  "exp": "A janela anônima só deixa de gravar rastros no próprio computador; não esconde a atividade do provedor, do site ou da empresa (II falsa), e os downloads permanecem (III verdadeira).",
+  "t": "6",
+  "dif": 3
  },
  {
-  "q": "O backup que copia só o que mudou desde o último backup COMPLETO é o:",
+  "q": "Um servidor fechou sem querer uma aba do navegador e deseja reabri-la. O atalho que reabre a última aba fechada é:",
   "opts": [
-   "Incremental",
-   "Diferencial",
-   "Diário",
-   "Espelhado"
+   "Ctrl+T",
+   "Ctrl+N",
+   "Ctrl+Shift+T",
+   "Ctrl+Shift+N"
+  ],
+  "a": 2,
+  "exp": "Ctrl+Shift+T reabre a última aba fechada. Ctrl+T abre uma aba nova em branco, Ctrl+N abre nova janela e Ctrl+Shift+N abre janela anônima (no Chrome e no Edge).",
+  "t": "6",
+  "dif": 1
+ },
+ {
+  "q": "A UFBA permite que fornecedores autorizados acessem, pela internet e mediante senha, uma parte restrita da rede interna da instituição. Essa parte da rede é chamada de:",
+  "opts": [
+   "Internet",
+   "Extranet",
+   "Intranet exclusiva dos servidores",
+   "Rede PAN"
   ],
   "a": 1,
-  "exp": "Diferencial: desde o último completo. Incremental: desde o último de qualquer tipo."
+  "exp": "Extranet é a parte da intranet aberta a parceiros externos autorizados, como fornecedores. A intranet comum é restrita aos próprios funcionários.",
+  "t": "6",
+  "dif": 2
  },
  {
-  "q": "A tentativa de enganar o usuário com um site falso para roubar dados é o:",
+  "q": "Em um buscador como o Google, a pesquisa site:ufba.br edital tem como objetivo:",
   "opts": [
-   "Phishing",
-   "DDoS",
-   "Backdoor",
-   "Rootkit"
+   "encontrar páginas que mencionem o termo edital somente dentro do site ufba.br",
+   "excluir o site ufba.br dos resultados sobre edital",
+   "buscar apenas arquivos do tipo edital",
+   "encontrar a frase exata \"ufba.br edital\""
   ],
   "a": 0,
-  "exp": "Phishing imita e-mails e sites reais para capturar dados da vítima."
+  "exp": "O operador site: limita a busca a um endereço. Para excluir um site seria preciso usar -site:, e para frase exata, aspas.",
+  "t": "7",
+  "dif": 1
  },
  {
-  "q": "Na computação em nuvem, o modelo SaaS corresponde a:",
+  "q": "Ao pesquisar no Google por edital UFBA filetype:pdf -2019, o usuário obtém resultados que:",
   "opts": [
-   "Infraestrutura alugada",
-   "Plataforma para desenvolver",
-   "Software pronto, usado pela internet",
-   "Rede local privada"
+   "são arquivos PDF sobre edital UFBA que não contêm o termo 2019",
+   "são páginas do site pdf sobre edital UFBA publicadas em 2019",
+   "são arquivos de qualquer tipo, exceto PDF, sobre edital UFBA",
+   "contêm a frase exata \"edital UFBA pdf 2019\""
+  ],
+  "a": 0,
+  "exp": "filetype:pdf restringe a PDFs e o hífen colado em 2019 exclui o termo. A banca costuma misturar operadores para ver se o candidato lê cada um separadamente.",
+  "t": "7",
+  "dif": 2
+ },
+ {
+  "q": "Um servidor usa um editor de planilhas diretamente pelo navegador, sem instalar nada no computador e sem se preocupar com servidores. Esse modelo de serviço em nuvem é o:",
+  "opts": [
+   "IaaS",
+   "PaaS",
+   "SaaS",
+   "DaaS"
   ],
   "a": 2,
-  "exp": "SaaS = software como serviço (ex.: e-mail e Office pela internet)."
+  "exp": "Programa pronto, usado pelo navegador, é SaaS (software como serviço). PaaS entrega plataforma para desenvolver e IaaS entrega infraestrutura alugada.",
+  "t": "8",
+  "dif": 1
+ },
+ {
+  "q": "Um ransomware criptografou os arquivos de uma pasta que estava sincronizada com a nuvem, e as versões criptografadas também foram enviadas para lá. Esse caso mostra que a sincronização com a nuvem:",
+  "opts": [
+   "pode replicar a alteração indesejada e, por isso, não substitui o backup",
+   "impede qualquer alteração de arquivos sem autorização",
+   "funciona como backup, pois guarda sempre a versão original",
+   "protege os arquivos, pois a nuvem não sofre ataques"
+  ],
+  "a": 0,
+  "exp": "A sincronização deixa a nuvem igual ao computador, inclusive nos arquivos apagados ou criptografados. Por isso não é backup, embora lixeira e histórico de versões ajudem em alguns serviços.",
+  "t": "8",
+  "dif": 3
+ },
+ {
+  "q": "Em uma rede local, os computadores recebem automaticamente endereço IP e demais configurações de rede, sem que o usuário digite nada. O protocolo responsável por isso é o:",
+  "opts": [
+   "DNS",
+   "DHCP",
+   "HTTPS",
+   "FTP"
+  ],
+  "a": 1,
+  "exp": "DHCP entrega o endereço IP automaticamente. DNS traduz nomes de sites em endereços IP, e a confusão entre os dois é clássica.",
+  "t": "9",
+  "dif": 2
+ },
+ {
+  "q": "Em uma rede local, o equipamento que liga os computadores entre si e envia os dados somente ao dispositivo de destino, e não a todas as portas, é o:",
+  "opts": [
+   "hub",
+   "switch",
+   "modem",
+   "access point"
+  ],
+  "a": 1,
+  "exp": "O switch envia os dados só ao destinatário. O hub repete o sinal para todas as portas e é obsoleto. O roteador, por sua vez, liga redes diferentes.",
+  "t": "9",
+  "dif": 2
+ },
+ {
+  "q": "A porta padrão usada pelo protocolo HTTPS é a:",
+  "opts": [
+   "80",
+   "443",
+   "25",
+   "110"
+  ],
+  "a": 1,
+  "exp": "HTTPS usa a 443; HTTP usa a 80. A 25 é do SMTP (envio de e-mail) e a 110, do POP3.",
+  "t": "9",
+  "dif": 1
+ },
+ {
+  "q": "Um funcionário altera, sem autorização, o valor de um contrato no sistema, e a mudança passa despercebida. Qual princípio da segurança da informação foi violado?",
+  "opts": [
+   "Confidencialidade",
+   "Integridade",
+   "Disponibilidade",
+   "Autenticidade"
+  ],
+  "a": 1,
+  "exp": "Alteração indevida do conteúdo fere a integridade. Vazamento fere a confidencialidade, e sistema fora do ar fere a disponibilidade.",
+  "t": "10",
+  "dif": 1
+ },
+ {
+  "q": "Qual das combinações a seguir caracteriza uma autenticação em dois fatores verdadeira, ou seja, com fatores de categorias diferentes?",
+  "opts": [
+   "Senha e código gerado no celular do usuário",
+   "Senha e pergunta secreta",
+   "Senha e PIN",
+   "Duas senhas diferentes"
+  ],
+  "a": 0,
+  "exp": "Senha é algo que se sabe, e o código do celular é algo que se tem: são duas categorias. Senha, PIN e pergunta secreta são todos conhecimento, o mesmo fator.",
+  "t": "10",
+  "dif": 2
+ },
+ {
+  "q": "Uma assinatura digital, por si só, garante:",
+  "opts": [
+   "autenticidade, integridade e não repúdio",
+   "confidencialidade do conteúdo do arquivo",
+   "disponibilidade do sistema de origem",
+   "criptografia de todo o conteúdo da mensagem"
+  ],
+  "a": 0,
+  "exp": "A assinatura prova quem assinou e que o documento não foi alterado, e o autor não pode negar o ato. Ela não garante sigilo: o conteúdo continua legível.",
+  "t": "10",
+  "dif": 2
+ },
+ {
+  "q": "Para enviar a Ana uma mensagem sigilosa usando criptografia assimétrica, o remetente deve cifrá-la com a chave:",
+  "opts": [
+   "privada da própria Ana",
+   "pública da própria Ana",
+   "privada do remetente",
+   "pública do remetente"
+  ],
+  "a": 1,
+  "exp": "Para o sigilo, cifra-se com a chave pública do destinatário, e só a chave privada dele decifra. A chave privada do remetente é usada para assinar, não para garantir sigilo.",
+  "t": "10",
+  "dif": 3
+ },
+ {
+  "q": "Um servidor recebeu um arquivo que se apresentava como uma foto, mas, ao abri-lo, um programa malicioso passou a dar acesso remoto ao computador. Esse arquivo, que se disfarça de algo legítimo e não se replica sozinho, é um:",
+  "opts": [
+   "cavalo de Troia (trojan)",
+   "worm",
+   "ransomware",
+   "adware"
+  ],
+  "a": 0,
+  "exp": "Disfarce de arquivo legítimo é a marca do cavalo de Troia. O worm se espalha sozinho pela rede, e o ransomware sequestra dados mediante resgate.",
+  "t": "11",
+  "dif": 2
+ },
+ {
+  "q": "Mesmo digitando corretamente o endereço do site do seu banco, um usuário é levado a uma página falsa porque o DNS foi adulterado. Esse golpe é chamado de:",
+  "opts": [
+   "phishing",
+   "pharming",
+   "smishing",
+   "sniffing"
+  ],
+  "a": 1,
+  "exp": "No pharming o usuário digita o endereço certo e é desviado por adulteração do DNS. No phishing, a vítima precisa morder a isca, como clicar em um link falso.",
+  "t": "11",
+  "dif": 3
+ },
+ {
+  "q": "O portal de um órgão público saiu do ar após receber um enorme número de acessos simultâneos, vindos de milhares de computadores infectados e controlados à distância. Esse ataque é um:",
+  "opts": [
+   "DDoS",
+   "ransomware",
+   "spoofing",
+   "keylogger"
+  ],
+  "a": 0,
+  "exp": "DDoS é o ataque de negação de serviço distribuído, feito por muitas máquinas (botnet), que viola a disponibilidade. Keylogger captura teclas, e ransomware pede resgate.",
+  "t": "11",
+  "dif": 2
+ },
+ {
+  "q": "Uma empresa faz backup completo no domingo e backups incrementais de segunda a quarta. Na quinta-feira ocorre uma perda total dos dados. Para restaurar tudo, é necessário usar:",
+  "opts": [
+   "apenas o backup de quarta-feira",
+   "o completo de domingo e o incremental de quarta-feira",
+   "o completo de domingo e todos os incrementais, em ordem",
+   "o completo de domingo e o primeiro incremental"
+  ],
+  "a": 2,
+  "exp": "No incremental, cada backup guarda só o que mudou desde o anterior; por isso a restauração exige o último completo e todos os incrementais, em sequência. É rápido de fazer, mas é o de restauração mais lenta.",
+  "t": "12",
+  "dif": 3
+ },
+ {
+  "q": "Assinale a alternativa INCORRETA sobre antivírus e firewall.",
+  "opts": [
+   "O antivírus detecta e remove malware.",
+   "O firewall filtra o tráfego da rede segundo regras.",
+   "O firewall remove os vírus já instalados no computador.",
+   "O antivírus precisa de atualização constante das assinaturas."
+  ],
+  "a": 2,
+  "exp": "O firewall controla conexões, não limpa vírus já instalados; essa é a função do antivírus. Um não substitui o outro.",
+  "t": "12",
+  "dif": 1
+ },
+ {
+  "q": "O tipo de backup que copia apenas os arquivos modificados desde o último backup completo, sem desmarcar o atributo de arquivamento, é o:",
+  "opts": [
+   "diferencial",
+   "incremental",
+   "completo",
+   "diário"
+  ],
+  "a": 0,
+  "exp": "O diferencial acumula tudo o que mudou desde o último completo e não desmarca o atributo. O incremental copia o que mudou desde o último backup de qualquer tipo e desmarca.",
+  "t": "12",
+  "dif": 2
  }
 ]

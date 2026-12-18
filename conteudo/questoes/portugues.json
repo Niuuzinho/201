@@ -1,145 +1,769 @@
 [
  {
-  "q": "Em \"___ muitas pessoas na fila\", qual forma está de acordo com a norma culta?",
+  "q": "A biblioteca municipal ampliou o horário de funcionamento, que agora vai até as 21h. A mudança atende a um pedido de estudantes, que reclamavam de não conseguir estudar depois do trabalho. Segundo a direção, o número de frequentadores noturnos deve crescer.\n\nSegundo o texto, a biblioteca ampliou o horário porque",
   "opts": [
-   "Haviam",
-   "Havia",
-   "Houveram",
-   "Haverão"
+   "o número de frequentadores noturnos já cresceu bastante.",
+   "estudantes pediram, já que não conseguiam estudar depois do trabalho.",
+   "a direção pretende reduzir os gastos com energia elétrica.",
+   "a prefeitura recebeu verba para reformar o prédio."
   ],
   "a": 1,
-  "exp": "No sentido de existir, \"haver\" é impessoal e fica sempre no singular."
+  "exp": "O texto liga a mudança a um pedido de estudantes que trabalhavam durante o dia. O aumento de frequentadores é apenas uma previsão (\"deve crescer\"), e as demais opções trazem informações que o texto não apresenta.",
+  "t": "1",
+  "dif": 1
  },
  {
-  "q": "Em qual frase a crase está correta?",
+  "q": "A biblioteca municipal ampliou o horário de funcionamento, que agora vai até as 21h. A mudança atende a um pedido de estudantes, que reclamavam de não conseguir estudar depois do trabalho. Segundo a direção, o número de frequentadores noturnos deve crescer.\n\nDo trecho \"ampliou o horário de funcionamento\", é possível concluir que",
   "opts": [
-   "Fui à pé até o prédio.",
-   "Refiro-me à você.",
-   "A reunião começa às 14h.",
-   "Ele começou à chover."
+   "antes da mudança, a biblioteca funcionava por menos tempo.",
+   "a biblioteca passou a abrir também aos domingos.",
+   "a biblioteca nunca tinha aberto à noite.",
+   "todos os estudantes da cidade passaram a ser atendidos."
+  ],
+  "a": 0,
+  "exp": "\"Ampliar\" pressupõe que o horário anterior era menor. As demais opções extrapolam: o texto não fala de domingos, não afirma que nunca houve horário noturno nem que todos os estudantes serão atendidos.",
+  "t": "1",
+  "dif": 2
+ },
+ {
+  "q": "O aplicativo da prefeitura permite agendar consultas sem sair de casa. No entanto, muitos idosos ainda dependem de filhos ou netos para usá-lo. Por isso, a prefeitura mantém também o atendimento presencial nos postos.\n\nA ideia central do texto é que",
+  "opts": [
+   "o atendimento presencial será encerrado porque o aplicativo o substituiu.",
+   "os idosos recusam a tecnologia por preconceito.",
+   "filhos e netos são responsáveis por agendar as consultas de todos os idosos.",
+   "o aplicativo facilita o agendamento, mas parte dos idosos precisa de ajuda, por isso o atendimento presencial continua."
+  ],
+  "a": 3,
+  "exp": "O texto apresenta a vantagem do aplicativo, a dificuldade de muitos idosos (\"No entanto\") e a manutenção do atendimento presencial. Encerrar o atendimento, falar em preconceito ou generalizar para \"todos\" os idosos é inventar ou exagerar.",
+  "t": "1",
+  "dif": 2
+ },
+ {
+  "q": "O aplicativo da prefeitura permite agendar consultas sem sair de casa. No entanto, muitos idosos ainda dependem de filhos ou netos para usá-lo. Por isso, a prefeitura mantém também o atendimento presencial nos postos.\n\nAssinale a alternativa que NÃO pode ser deduzida do texto.",
+  "opts": [
+   "Há idosos que dependem de familiares para usar o aplicativo.",
+   "O atendimento presencial nos postos continua existindo.",
+   "Nenhum idoso consegue usar o aplicativo sozinho.",
+   "O aplicativo permite marcar consultas sem ir ao posto."
   ],
   "a": 2,
-  "exp": "Há crase na indicação de horas. Não há antes de masculino, de pronome pessoal nem de verbo."
+  "exp": "O texto diz que \"muitos\" idosos dependem de ajuda, não que \"nenhum\" consiga usar sozinho: é generalização (\"nenhum\" é palavra absoluta). As outras três estão escritas ou decorrem diretamente do texto.",
+  "t": "1",
+  "dif": 3
  },
  {
-  "q": "Em \"Embora estivesse cansado, terminou o relatório\", a conjunção \"embora\" expressa:",
+  "q": "No diálogo telefônico \"Alô? Você está me ouvindo?\", a função da linguagem predominante é a",
   "opts": [
-   "Causa",
-   "Concessão",
-   "Conclusão",
-   "Condição"
+   "emotiva, pois expressa os sentimentos de quem fala.",
+   "fática, pois testa e mantém o contato entre os interlocutores.",
+   "referencial, pois informa um fato a respeito de um assunto.",
+   "metalinguística, pois explica o próprio código da língua."
   ],
   "a": 1,
-  "exp": "Embora, ainda que e mesmo que são conjunções concessivas."
+  "exp": "A função fática tem foco no canal: serve para iniciar, testar ou manter a comunicação (\"alô\", \"está me ouvindo?\"). Não há emoção, informação sobre um assunto nem comentário sobre a língua.",
+  "t": "1",
+  "dif": 1
  },
  {
-  "q": "Na Redação Oficial, o fecho para autoridade de hierarquia superior é:",
+  "q": "Leia o trecho: \"Misture a farinha com o leite, acrescente os ovos e leve ao forno por trinta minutos.\"\n\nO tipo textual predominante é",
   "opts": [
-   "Atenciosamente",
-   "Cordialmente",
-   "Respeitosamente",
-   "Saudações"
+   "injunção, pois o texto instrui o leitor sobre o que fazer.",
+   "narração, pois conta fatos em sequência no tempo.",
+   "descrição, pois apresenta características de um objeto.",
+   "exposição, pois explica um conceito sem tomar partido."
+  ],
+  "a": 0,
+  "exp": "Verbos no imperativo e ordem de execução indicam injunção (texto instrucional). A pegadinha é confundir a sequência de ações com narração: aqui o texto manda fazer, não conta o que aconteceu.",
+  "t": "2",
+  "dif": 1
+ },
+ {
+  "q": "Leia o trecho: \"O sistema de ponto eletrônico registra a entrada e a saída do servidor. Os dados seguem para a chefia, que confere a frequência ao fim do mês.\"\n\nO tipo textual predominante é",
+  "opts": [
+   "narração, pois relata fatos ocorridos com personagens.",
+   "argumentação, pois defende um ponto de vista com base em argumentos.",
+   "injunção, pois orienta o leitor por meio de ordens.",
+   "exposição, pois explica como algo funciona, em linguagem neutra."
+  ],
+  "a": 3,
+  "exp": "O trecho informa e explica o funcionamento do sistema, em 3ª pessoa e sem opinião. Não há enredo (narração), tese defendida (argumentação) nem verbos de comando (injunção).",
+  "t": "2",
+  "dif": 2
+ },
+ {
+  "q": "Leia o trecho: \"O trabalho remoto deve ser ampliado no serviço público, pois reduz custos e aumenta a produtividade, como mostram os dados de vários órgãos.\"\n\nO tipo textual predominante é",
+  "opts": [
+   "exposição, pois apenas informa sobre o trabalho remoto.",
+   "descrição, pois retrata as características do serviço público.",
+   "argumentação, pois o autor defende uma tese e a sustenta com argumentos.",
+   "narração, pois conta a história do trabalho remoto."
   ],
   "a": 2,
-  "exp": "\"Respeitosamente\" para superiores; \"Atenciosamente\" para mesma hierarquia ou inferior."
+  "exp": "O autor toma posição (\"deve ser ampliado\") e apresenta razões e dados. A pergunta-chave para separar exposição de argumentação é: o texto defende um lado ou só explica? Aqui defende.",
+  "t": "2",
+  "dif": 2
  },
  {
-  "q": "O pronome de tratamento usado para reitores de universidade é:",
+  "q": "Um texto publicado em jornal, sem assinatura de autor individual, que apresenta a posição do próprio veículo sobre a reforma de uma praça, é um(a)",
   "opts": [
-   "Vossa Excelência",
-   "Vossa Senhoria",
-   "Vossa Magnificência",
-   "Vossa Eminência"
+   "notícia.",
+   "editorial.",
+   "crônica.",
+   "carta do leitor."
+  ],
+  "a": 1,
+  "exp": "O editorial expressa a opinião do veículo e não é assinado por um autor. A notícia apenas informa o fato; a crônica comenta o cotidiano com leveza; a carta do leitor traz a opinião de quem lê o jornal.",
+  "t": "3",
+  "dif": 1
+ },
+ {
+  "q": "O gênero textual que registra por escrito o que ocorreu em uma reunião é a",
+  "opts": [
+   "ata.",
+   "circular.",
+   "portaria.",
+   "parecer."
+  ],
+  "a": 0,
+  "exp": "Ata é o registro escrito de uma reunião. Circular é comunicação com o mesmo conteúdo para vários destinatários; portaria determina ou designa; parecer é opinião técnica ou jurídica.",
+  "t": "3",
+  "dif": 1
+ },
+ {
+  "q": "Um humorista reescreve uma canção famosa, imitando sua melodia e seu formato, mas trocando a letra para criticar, com humor, o aumento dos preços. Essa relação entre os textos é uma",
+  "opts": [
+   "paráfrase, pois diz a mesma ideia do original com outras palavras.",
+   "citação, pois reproduz literalmente um trecho do original entre aspas.",
+   "alusão, pois apenas faz referência indireta ao original.",
+   "paródia, pois imita o original para subvertê-lo com humor ou crítica."
+  ],
+  "a": 3,
+  "exp": "A paródia imita o texto original para subverter seu sentido, quase sempre com humor ou crítica. A paráfrase concorda com o original e só o reformula.",
+  "t": "3",
+  "dif": 2
+ },
+ {
+  "q": "Assinale a alternativa em que todas as palavras estão corretamente acentuadas.",
+  "opts": [
+   "assembléia, saúde, hífen",
+   "juízo, hífens, tórax",
+   "ônibus, saída, heroico",
+   "enjoo, crêem, café"
   ],
   "a": 2,
-  "exp": "Reitores recebem \"Vossa Magnificência\", com o vocativo \"Magnífico Reitor\"."
+  "exp": "Ditongo aberto nas paroxítonas não leva acento (assembleia, heroico); o plural \"hifens\" não é acentuado (termina em ens); \"creem\" perdeu o acento no Acordo. Já ônibus (proparoxítona) e saída (hiato) estão certos.",
+  "t": "4",
+  "dif": 2
  },
  {
-  "q": "Qual alternativa está correta quanto à concordância?",
+  "q": "Assinale a alternativa em que todas as palavras estão grafadas corretamente quanto ao uso do hífen.",
   "opts": [
-   "Fazem dois anos que ele saiu.",
-   "Faz dois anos que ele saiu.",
-   "Fazem-se dois anos que ele saiu.",
-   "Foi feito dois anos que ele saiu."
+   "anti-social, autoescola, vice-reitor",
+   "antissocial, autoescola, recém-nascido",
+   "ultrassom, reeleição, sem terra",
+   "contra-regra, ex-diretor, coautor"
   ],
   "a": 1,
-  "exp": "\"Fazer\" indicando tempo decorrido é impessoal e fica no singular."
+  "exp": "Prefixo terminado em vogal + s ou r: junta e dobra (antissocial, contrarregra); vogal diferente: junta (autoescola); recém-, vice-, ex- e sem- sempre com hífen. Os erros nas demais são \"anti-social\", \"sem terra\" (sem-terra) e \"contra-regra\".",
+  "t": "4",
+  "dif": 3
  },
  {
-  "q": "Em \"Assisti ao filme ontem\", o verbo assistir tem o sentido de:",
+  "q": "Assinale a frase em que o emprego de \"por que / porque / porquê / por quê\" está correto.",
   "opts": [
-   "Ajudar",
-   "Ver",
-   "Morar",
-   "Estar presente sem ver"
+   "O servidor faltou porque estava doente.",
+   "Não sei porque o prazo foi prorrogado.",
+   "O porque da decisão ainda é desconhecido.",
+   "Você faltou ontem, por que?"
   ],
-  "a": 1,
-  "exp": "Assistir no sentido de ver pede a preposição \"a\". No sentido de ajudar, não pede preposição."
+  "a": 0,
+  "exp": "\"Porque\" é resposta ou causa. Nas demais: \"não sei por que\" (pergunta indireta), \"o porquê\" (substantivo) e \"por quê?\" (pergunta no fim da frase).",
+  "t": "4",
+  "dif": 1
  },
  {
-  "q": "Qual a classificação do \"se\" em \"Vendem-se casas\"?",
+  "q": "Assinale a frase em que a grafia e o emprego das palavras estão corretos.",
   "opts": [
-   "Índice de indeterminação do sujeito",
-   "Pronome apassivador",
-   "Pronome reflexivo",
-   "Conjunção condicional"
+   "Aquele mal servidor foi advertido pela chefia.",
+   "Daqui há dois dias termina o prazo de inscrição.",
+   "O chefe disse que a equipe trabalha de mais.",
+   "A nova proposta veio ao encontro dos interesses dos servidores."
   ],
-  "a": 1,
-  "exp": "É a passiva sintética: o verbo concorda com o sujeito (\"casas\"), por isso \"vendem-se\"."
+  "a": 3,
+  "exp": "\"Ao encontro de\" indica direção ou apoio. Erros: \"mal\" no lugar de \"mau servidor\" (oposto de bom); \"daqui a dois dias\" (futuro leva \"a\"); \"demais\" junto, no sentido de intensidade.",
+  "t": "4",
+  "dif": 2
  },
  {
-  "q": "Assinale a frase em que o pronome oblíquo está bem colocado:",
+  "q": "Complete: \"O chefe mandou que o ofício fosse ____, porque a data estava errada.\"",
   "opts": [
-   "Me disse a verdade.",
-   "Não disse-me nada.",
-   "Nada me disse.",
-   "Disse-me-ia a verdade, ontem."
+   "ratificado",
+   "deferido",
+   "retificado",
+   "infligido"
   ],
   "a": 2,
-  "exp": "A palavra negativa ou indefinida (nada) atrai o pronome: próclise. Não se começa frase com oblíquo átono."
+  "exp": "Retificar é corrigir, que combina com \"data errada\". Ratificar é confirmar; deferir é conceder; infligir é aplicar pena. A pegadinha é a troca de ratificar por retificar.",
+  "t": "4",
+  "dif": 2
  },
  {
-  "q": "A palavra \"porque\" está corretamente empregada em:",
+  "q": "Assinale a frase correta quanto à acentuação das formas verbais.",
   "opts": [
-   "Não sei porque ele faltou.",
-   "Por que você faltou?",
-   "Ele faltou por que estava doente.",
-   "Gostaria de saber o por que."
+   "Os servidores vem cedo e leem os e-mails.",
+   "Os servidores vêm cedo e leem os e-mails.",
+   "Os servidores vêm cedo e lêem os e-mails.",
+   "O servidor vêm cedo e leem os e-mails."
   ],
   "a": 1,
-  "exp": "\"Por que\" (separado) abre pergunta. \"Porque\" explica; \"o porquê\" é substantivo."
+  "exp": "No plural, vir leva circunflexo (vêm) e ler perde o acento (leem). Erros: \"vem\" no plural, \"lêem\" (acento extinto) e \"vêm\" com sujeito no singular (vem).",
+  "t": "4",
+  "dif": 2
  },
  {
-  "q": "Os termos \"eminente\" e \"iminente\" são:",
+  "q": "Em \"Embora o prazo estivesse curto, a equipe concluiu o relatório\", o conectivo \"embora\" expressa",
   "opts": [
-   "Sinônimos",
-   "Antônimos",
-   "Parônimos",
-   "Homógrafos"
+   "concessão.",
+   "causa.",
+   "condição.",
+   "conformidade."
+  ],
+  "a": 0,
+  "exp": "\"Embora\" indica um obstáculo que não impediu o fato (prazo curto, mas concluiu). Pede subjuntivo. A armadilha é confundir concessão com causa ou com oposição pura.",
+  "t": "5",
+  "dif": 1
+ },
+ {
+  "q": "Em \"O diretor disse ao assessor que seu relatório estava incompleto\", o principal problema de coesão é",
+  "opts": [
+   "a repetição desnecessária da palavra \"relatório\".",
+   "a ausência de conectivo entre as orações.",
+   "a contradição entre as informações do texto.",
+   "a ambiguidade do pronome \"seu\", que pode se referir ao diretor ou ao assessor."
+  ],
+  "a": 3,
+  "exp": "Quando o pronome possessivo pode retomar dois termos, a referência fica ambígua. Para corrigir, usa-se o termo específico (\"o relatório do assessor\") ou se reestrutura a frase.",
+  "t": "5",
+  "dif": 2
+ },
+ {
+  "q": "Em qual das frases o termo \"pois\" tem valor conclusivo?",
+  "opts": [
+   "Leve o casaco, pois a noite será fria.",
+   "Não saí de casa, pois chovia muito.",
+   "Estudou durante meses; merece, pois, a aprovação.",
+   "Fique atento, pois o prazo termina hoje."
   ],
   "a": 2,
-  "exp": "Parônimos: parecidos na forma, diferentes no sentido. Eminente = notável; iminente = prestes a acontecer."
+  "exp": "\"Pois\" depois do verbo e entre vírgulas conclui (= portanto). Nas demais, vem antes do verbo e explica ou justifica a oração anterior (valor de porque).",
+  "t": "5",
+  "dif": 2
  },
  {
-  "q": "Na redação oficial, o verbo que acompanha \"Vossa Excelência\" fica:",
+  "q": "No trecho \"Só peço isto: que sejam pontuais\", o pronome \"isto\" é um recurso de coesão classificado como",
   "opts": [
-   "Na 2ª pessoa",
-   "Na 3ª pessoa",
-   "Na 1ª pessoa",
-   "Em qualquer pessoa"
+   "anáfora, pois retoma algo já dito antes.",
+   "catáfora, pois antecipa o que será dito a seguir.",
+   "elipse, pois omite um termo facilmente recuperável.",
+   "repetição, pois reitera uma palavra-chave."
   ],
   "a": 1,
-  "exp": "Pronomes de tratamento levam verbo e possessivo na 3ª pessoa."
+  "exp": "O pronome aponta para \"que sejam pontuais\", que vem depois: antecipação é catáfora. Anáfora seria retomar algo já mencionado.",
+  "t": "5",
+  "dif": 3
  },
  {
-  "q": "Qual destas palavras recebe acento por ser proparoxítona?",
+  "q": "Assinale a frase que apresenta coesão, mas não coerência.",
   "opts": [
-   "Fácil",
-   "Música",
-   "Armazém",
-   "Café"
+   "Choveu muito, portanto os reservatórios secaram.",
+   "Choveu muito, portanto os reservatórios encheram.",
+   "Estudou pouco, por isso não foi aprovado.",
+   "Estava com febre; por isso, ficou em casa."
+  ],
+  "a": 0,
+  "exp": "O conectivo \"portanto\" liga as frases, mas a conclusão contradiz o conhecimento de mundo (chuva não seca reservatórios): há coesão sem coerência. Nas demais, a relação de causa e consequência é lógica.",
+  "t": "5",
+  "dif": 3
+ },
+ {
+  "q": "Em qual das frases \"como\" expressa causa?",
+  "opts": [
+   "O servidor trabalha como um relógio.",
+   "Como dizia o chefe, o prazo é inadiável.",
+   "Entregou os documentos, como pediram.",
+   "Como o sistema estava fora do ar, o atendimento foi suspenso."
+  ],
+  "a": 3,
+  "exp": "No início da frase, antes do verbo, \"como\" equivale a \"porque\" (causa). Nas demais, ele expressa comparação (como um relógio) e conformidade (como dizia, como pediram).",
+  "t": "5",
+  "dif": 2
+ },
+ {
+  "q": "Em \"Precisa-se de funcionários na secretaria\", o sujeito é",
+  "opts": [
+   "simples.",
+   "oculto.",
+   "indeterminado.",
+   "inexistente (oração sem sujeito)."
+  ],
+  "a": 2,
+  "exp": "O verbo \"precisar\" pede preposição, então o \"se\" é índice de indeterminação e o verbo fica no singular. Sujeito indeterminado existe, mas não se pode identificar; oração sem sujeito não tem sujeito algum.",
+  "t": "6",
+  "dif": 2
+ },
+ {
+  "q": "Assinale a frase que contém oração sem sujeito.",
+  "opts": [
+   "Bateram à porta do gabinete.",
+   "Havia muitos candidatos na fila do protocolo.",
+   "Existem muitos candidatos na fila do protocolo.",
+   "Chegamos cedo ao protocolo."
   ],
   "a": 1,
-  "exp": "Música é proparoxítona (mú-si-ca). Fácil é paroxítona em l; armazém e café são oxítonas."
+  "exp": "Haver no sentido de existir é impessoal. Nas demais há sujeito: indeterminado (\"Bateram\"), simples (\"muitos candidatos\", com existir) e oculto (\"nós\").",
+  "t": "6",
+  "dif": 2
+ },
+ {
+  "q": "Em \"Alugam-se salas comerciais\", a palavra \"se\" é",
+  "opts": [
+   "pronome apassivador.",
+   "índice de indeterminação do sujeito.",
+   "pronome reflexivo.",
+   "conjunção condicional."
+  ],
+  "a": 0,
+  "exp": "O verbo \"alugar\" é transitivo direto e concorda com o sujeito paciente (\"salas comerciais\"): passiva sintética. Com indeterminação, o verbo ficaria no singular.",
+  "t": "6",
+  "dif": 2
+ },
+ {
+  "q": "Leia: \"Os servidores, que faltaram, foram advertidos.\"\n\nA oração adjetiva entre vírgulas indica que",
+  "opts": [
+   "apenas alguns servidores faltaram e foram advertidos.",
+   "os servidores foram advertidos antes de faltar.",
+   "os servidores faltaram porque foram advertidos.",
+   "todos os servidores faltaram e foram advertidos."
+  ],
+  "a": 3,
+  "exp": "Entre vírgulas, a adjetiva é explicativa e vale para todo o grupo. Sem vírgulas (\"Os servidores que faltaram...\") seria restritiva: só os que faltaram.",
+  "t": "6",
+  "dif": 2
+ },
+ {
+  "q": "Em \"É certo que ele virá\", a oração \"que ele virá\" é subordinada substantiva",
+  "opts": [
+   "objetiva direta.",
+   "predicativa.",
+   "subjetiva.",
+   "completiva nominal."
+  ],
+  "a": 2,
+  "exp": "A oração exerce a função de sujeito de \"é certo\" (equivale a \"Isso é certo\"). Teste: trocar por \"isso\" e identificar a função do termo na frase.",
+  "t": "6",
+  "dif": 3
+ },
+ {
+  "q": "Assinale a alternativa que une corretamente as orações \"Li o relatório\" e \"O autor do relatório é meu colega\".",
+  "opts": [
+   "Li o relatório cujo o autor é meu colega.",
+   "Li o relatório cujo autor é meu colega.",
+   "Li o relatório que o autor dele é meu colega.",
+   "Li o relatório onde o autor é meu colega."
+  ],
+  "a": 1,
+  "exp": "\"Cujo\" indica posse, concorda com o termo seguinte e não admite artigo depois. \"Onde\" só vale para lugar físico, e \"que o autor dele\" repete a ideia de posse.",
+  "t": "6",
+  "dif": 2
+ },
+ {
+  "q": "Assinale a frase em que a concordância verbal está correta.",
+  "opts": [
+   "Houve muitas reclamações sobre o atendimento.",
+   "Houveram muitas reclamações sobre o atendimento.",
+   "Fazem dois anos que ele se aposentou.",
+   "Devem haver problemas no sistema."
+  ],
+  "a": 0,
+  "exp": "Haver (existir) e fazer (tempo) são impessoais: ficam no singular, e o auxiliar acompanha (\"deve haver\"). Os três erros são o plural nesses verbos.",
+  "t": "7",
+  "dif": 1
+ },
+ {
+  "q": "Assinale a frase em que a concordância está correta.",
+  "opts": [
+   "Precisam-se de assistentes administrativos.",
+   "Aluga-se salas comerciais.",
+   "Vende-se duas impressoras.",
+   "Precisa-se de assistentes administrativos."
+  ],
+  "a": 3,
+  "exp": "Com verbo que pede preposição, o \"se\" indetermina o sujeito e o verbo fica no singular. Com verbo transitivo direto, o verbo concorda com o paciente (\"alugam-se salas\", \"vendem-se impressoras\").",
+  "t": "7",
+  "dif": 2
+ },
+ {
+  "q": "Assinale a frase correta quanto à concordância nominal.",
+  "opts": [
+   "Seguem anexo os formulários, e a servidora está meio cansada.",
+   "Seguem anexos os formulários, e a servidora está meia cansada.",
+   "Seguem anexos os formulários, e a servidora está meio cansada.",
+   "Seguem anexos os formulários, e a servidora está bastantes cansada."
+  ],
+  "a": 2,
+  "exp": "\"Anexo\" é adjetivo e varia; \"meio\" e \"bastante\" como advérbios (= um pouco, muito) ficam invariáveis. Variam apenas quando são adjetivos ou numerais (meia hora; bastantes dúvidas).",
+  "t": "7",
+  "dif": 2
+ },
+ {
+  "q": "Assinale a frase em que a concordância verbal está correta.",
+  "opts": [
+   "Existe vários problemas no sistema.",
+   "Mais de um candidato chegou atrasado.",
+   "Hoje são dia 10 de dezembro.",
+   "Foi aprovadas as contas do órgão."
+  ],
+  "a": 1,
+  "exp": "\"Mais de um\" leva o verbo ao singular. Os erros: \"existe\" com sujeito plural (existem), \"hoje é dia 10\" e a passiva que deve concordar com o sujeito (foram aprovadas).",
+  "t": "7",
+  "dif": 2
+ },
+ {
+  "q": "Assinale a frase em que a regência verbal está correta.",
+  "opts": [
+   "Os servidores assistiram à palestra sobre segurança.",
+   "Prefiro o trabalho presencial do que o remoto.",
+   "O candidato aspira o cargo de analista.",
+   "Os visitantes chegaram no prédio às nove horas."
+  ],
+  "a": 0,
+  "exp": "Assistir no sentido de ver pede \"a\". Erros: preferir pede \"a\" (nunca \"do que\"); aspirar (desejar) pede \"a\"; chegar pede \"a\" (chegaram ao prédio).",
+  "t": "7",
+  "dif": 2
+ },
+ {
+  "q": "Assinale a frase que apresenta erro de regência.",
+  "opts": [
+   "Esqueci-me do prazo de entrega.",
+   "O atraso implica multa ao contratado.",
+   "Os alunos obedeceram às normas.",
+   "Prefiro estudar de manhã do que à noite."
+  ],
+  "a": 3,
+  "exp": "\"Preferir\" exige \"a\" e não admite \"do que\" nem \"mais\": \"prefiro estudar de manhã a estudar à noite\". As demais estão corretas: esquecer-se de, implicar (acarretar) sem preposição, obedecer a.",
+  "t": "7",
+  "dif": 3
+ },
+ {
+  "q": "Assinale a frase em que a regência verbal está correta.",
+  "opts": [
+   "O servidor simpatizou o novo chefe.",
+   "O servidor residiu a Salvador por dois anos.",
+   "O servidor agradeceu ao colega pela ajuda.",
+   "O servidor não gosta o atendimento por telefone."
+  ],
+  "a": 2,
+  "exp": "Agradecer algo a alguém. Os erros: simpatizar com, residir em e gostar de.",
+  "t": "7",
+  "dif": 2
+ },
+ {
+  "q": "Assinale a frase em que o emprego da crase está correto.",
+  "opts": [
+   "Começou à chover forte no fim da tarde.",
+   "Entregue o documento à Secretaria de Gestão.",
+   "Falei à ela sobre o prazo de entrega.",
+   "Vou à Salvador na próxima segunda-feira."
+  ],
+  "a": 1,
+  "exp": "Com a Secretaria (palavra feminina com artigo), há preposição + artigo. Não há crase antes de verbo, de pronome pessoal nem de cidade sem artigo (a Salvador).",
+  "t": "7",
+  "dif": 2
+ },
+ {
+  "q": "Assinale a frase em que a crase está empregada corretamente.",
+  "opts": [
+   "Ele chegou às 14h e se dedicou à leitura dos autos.",
+   "Ele chegou as 14h e se dedicou à leitura dos autos.",
+   "Ele chegou às 14h e se dedicou a leitura dos autos.",
+   "Ele chegou às 14h e se dedicou à ler os autos."
+  ],
+  "a": 0,
+  "exp": "Horas exigem crase (às 14h); \"dedicar-se a\" + a leitura gera crase; antes de verbo (ler) não há crase. Cada alternativa errada falha em um desses pontos.",
+  "t": "7",
+  "dif": 2
+ },
+ {
+  "q": "Assinale a frase em que o sinal de crase está empregado corretamente.",
+  "opts": [
+   "Fui à pé até o setor de protocolo.",
+   "Respondeu à todos os questionamentos.",
+   "Os documentos foram entregues à uma colega.",
+   "O candidato referiu-se àquele edital em sua petição."
+  ],
+  "a": 3,
+  "exp": "\"Referir-se a\" + aquele forma \"àquele\". Não há crase antes de palavra masculina (a pé), de pronome indefinido sem artigo (a todos) ou de artigo indefinido (a uma).",
+  "t": "7",
+  "dif": 3
+ },
+ {
+  "q": "Assinale a frase corretamente pontuada.",
+  "opts": [
+   "Os alunos, estudaram para a prova.",
+   "Todos sabem, que o prazo terminou.",
+   "Maria, a nova chefe, chegou cedo.",
+   "O diretor, por exemplo assinou o ofício."
+  ],
+  "a": 2,
+  "exp": "O aposto fica entre vírgulas. Erros típicos: vírgula entre sujeito e verbo, vírgula entre verbo e oração subordinada substantiva e vírgula isolada onde o termo intercalado exigiria duas.",
+  "t": "7",
+  "dif": 1
+ },
+ {
+  "q": "Assinale a frase corretamente pontuada.",
+  "opts": [
+   "O prazo porém, terminou ontem.",
+   "O prazo, porém, terminou ontem.",
+   "O chefe solicitou, o relatório ontem.",
+   "Os candidatos que faltaram, serão eliminados."
+  ],
+  "a": 1,
+  "exp": "O conectivo intercalado vem entre duas vírgulas. As demais têm vírgula indevida: antes de um conectivo sem par, entre verbo e objeto e entre sujeito e verbo.",
+  "t": "7",
+  "dif": 2
+ },
+ {
+  "q": "Assinale a frase em que o emprego dos dois-pontos está adequado.",
+  "opts": [
+   "Faltam três itens: papel, caneta e grampo.",
+   "Os documentos exigidos são: ofício e ata.",
+   "Precisamos de: papel e caneta.",
+   "O chefe disse que: o prazo acabou."
+  ],
+  "a": 0,
+  "exp": "Dois-pontos anunciam enumeração depois de uma oração completa. Não se usam logo após verbo que exige complemento (são, precisamos de) nem após \"que\".",
+  "t": "7",
+  "dif": 2
+ },
+ {
+  "q": "Assinale a frase em que a colocação do pronome está correta.",
+  "opts": [
+   "Nunca avisaram-me sobre o prazo.",
+   "Me entregue o relatório hoje.",
+   "O chefe tinha dito-me que viria.",
+   "Nunca me avisaram sobre o prazo."
+  ],
+  "a": 3,
+  "exp": "A negação (nunca) é palavra atrativa e puxa o pronome para antes do verbo. Não se começa frase com oblíquo átono e não se usa ênclise depois de particípio.",
+  "t": "7",
+  "dif": 2
+ },
+ {
+  "q": "Assinale a frase em que a colocação do pronome está correta.",
+  "opts": [
+   "Lhe entregarei o relatório amanhã.",
+   "Não entregar-lhe-ei o relatório amanhã.",
+   "Entregar-lhe-ei o relatório amanhã.",
+   "Entregarei-lhe o relatório amanhã."
+  ],
+  "a": 2,
+  "exp": "Futuro do presente sem atrativo pede mesóclise. Erros: pronome no início da frase, mesóclise depois de negação (que exige próclise: \"não lhe entregarei\") e ênclise com futuro.",
+  "t": "7",
+  "dif": 3
+ },
+ {
+  "q": "Em \"Li Machado de Assis durante as férias\", a figura de linguagem presente é a",
+  "opts": [
+   "metáfora, pois há comparação implícita por semelhança.",
+   "metonímia, pois o autor é usado no lugar da obra.",
+   "hipérbole, pois há exagero de uma ideia.",
+   "eufemismo, pois se suaviza uma ideia desagradável."
+  ],
+  "a": 1,
+  "exp": "Autor pela obra é metonímia (relação, não semelhança). A pegadinha é confundir metonímia com metáfora.",
+  "t": "8",
+  "dif": 2
+ },
+ {
+  "q": "Em qual das frases há comparação, e não metáfora?",
+  "opts": [
+   "Ela é forte como um touro.",
+   "O tempo é um rio que não para.",
+   "Sua voz era música para os ouvidos.",
+   "Aquele chefe é uma pedra."
+  ],
+  "a": 0,
+  "exp": "A comparação traz o conectivo (\"como\"). Na metáfora, a semelhança é implícita e a identificação é direta (\"é um rio\", \"é música\", \"é uma pedra\").",
+  "t": "8",
+  "dif": 1
+ },
+ {
+  "q": "Complete: \"O pedido de férias do servidor foi ____ pela chefia, que autorizou o afastamento.\"",
+  "opts": [
+   "diferido",
+   "descriminado",
+   "emergido",
+   "deferido"
+  ],
+  "a": 3,
+  "exp": "Deferir é conceder, aprovar, o que combina com \"autorizou\". Diferir é adiar ou ser diferente, o oposto do contexto. Descriminar e emergir não têm relação com o sentido.",
+  "t": "8",
+  "dif": 3
+ },
+ {
+  "q": "Frase original: \"Apesar do atraso na entrega, o ofício foi aceito pela chefia.\"\n\nA reescrita mantém o sentido e a correção gramatical em:",
+  "opts": [
+   "Por causa do atraso na entrega, o ofício foi aceito pela chefia.",
+   "Embora houve atraso na entrega, o ofício foi aceito pela chefia.",
+   "Embora tenha havido atraso na entrega, o ofício foi aceito pela chefia.",
+   "Já que houve atraso na entrega, o ofício foi aceito pela chefia."
+  ],
+  "a": 2,
+  "exp": "\"Apesar de\" expressa concessão, como \"embora\", que pede subjuntivo. Erros: trocar concessão por causa (por causa de, já que) e usar indicativo (houve) com \"embora\".",
+  "t": "9",
+  "dif": 2
+ },
+ {
+  "q": "Frase original: \"O diretor assinou o ofício ontem.\"\n\nA reescrita, na voz passiva, mantém o sentido e a correção em:",
+  "opts": [
+   "O diretor foi assinado pelo ofício ontem.",
+   "O ofício foi assinado pelo diretor ontem.",
+   "O ofício foram assinado pelo diretor ontem.",
+   "O ofício será assinado pelo diretor ontem."
+  ],
+  "a": 1,
+  "exp": "Na passiva, o objeto vira sujeito, o verbo ser concorda com ele, no mesmo tempo da frase original, e o agente vem com \"por\". Erros: inversão de papéis, concordância e tempo verbal.",
+  "t": "9",
+  "dif": 1
+ },
+ {
+  "q": "Frase original: \"A prefeitura aprovou a obra, pois havia verba disponível.\"\n\nA reescrita mantém o sentido e a correção em:",
+  "opts": [
+   "A prefeitura aprovou a obra porque havia verba disponível.",
+   "A prefeitura aprovou a obra; portanto, havia verba disponível.",
+   "A prefeitura aprovou a obra, embora houvesse verba disponível.",
+   "A prefeitura aprovou a obra, caso houvesse verba disponível."
+  ],
+  "a": 0,
+  "exp": "\"Pois\" antes do verbo é explicativo (causa), como \"porque\". As outras trocas mudam a relação: conclusão invertida (portanto), concessão (embora) e condição (caso).",
+  "t": "9",
+  "dif": 2
+ },
+ {
+  "q": "Frase original: O chefe disse: \"Entregarei o relatório amanhã.\"\n\nA transposição para o discurso indireto, mantendo o sentido e a correção, está em:",
+  "opts": [
+   "O chefe disse que entregarei o relatório amanhã.",
+   "O chefe disse que entregou o relatório no dia seguinte.",
+   "O chefe disse que entregaria o relatório ontem.",
+   "O chefe disse que entregaria o relatório no dia seguinte."
+  ],
+  "a": 3,
+  "exp": "Do discurso direto para o indireto mudam pessoa, tempo verbal e marcadores de tempo: \"entregarei\" vira \"entregaria\" e \"amanhã\" passa a \"no dia seguinte\". Os erros mantêm a pessoa, trocam o tempo ou invertem a data.",
+  "t": "9",
+  "dif": 3
+ },
+ {
+  "q": "O uso de \"mandioca\", \"aipim\" e \"macaxeira\" para designar o mesmo alimento é exemplo de variação",
+  "opts": [
+   "social.",
+   "histórica.",
+   "regional.",
+   "situacional."
+  ],
+  "a": 2,
+  "exp": "A diferença depende do lugar onde se fala: variação regional (diatópica). A pegadinha é confundir variação regional com social (grupo ou escolaridade).",
+  "t": "10",
+  "dif": 1
+ },
+ {
+  "q": "Sobre variação linguística, é correto afirmar que",
+  "opts": [
+   "as variedades regionais indicam falta de escolaridade de quem as usa.",
+   "o texto oficial pede norma culta e registro formal, e as demais variedades são adequadas a outros contextos.",
+   "a gíria é sempre erro, mesmo entre amigos.",
+   "só a norma-padrão é uma forma legítima de uso da língua."
+  ],
+  "a": 1,
+  "exp": "Variação não é erro: é adequação ao contexto. O documento oficial exige registro formal; a conversa informal admite coloquialismos. Julgar a fala pela origem regional ou social é preconceito linguístico.",
+  "t": "10",
+  "dif": 2
+ },
+ {
+  "q": "O atributo da redação oficial que impede marcas pessoais do redator, fazendo o texto falar em nome do órgão, é a",
+  "opts": [
+   "impessoalidade.",
+   "concisão.",
+   "padronização.",
+   "clareza."
+  ],
+  "a": 0,
+  "exp": "Impessoalidade significa que quem comunica é o órgão, não a pessoa: sem opinião, primeira pessoa subjetiva ou gosto pessoal. Concisão é dizer o máximo com poucas palavras; padronização é seguir o modelo.",
+  "t": "11",
+  "dif": 1
+ },
+ {
+  "q": "O pronome de tratamento adequado a um reitor de universidade é",
+  "opts": [
+   "Vossa Excelência.",
+   "Vossa Senhoria.",
+   "Vossa Eminência.",
+   "Vossa Magnificência."
+  ],
+  "a": 3,
+  "exp": "Reitores de universidade recebem \"Vossa Magnificência\". A pegadinha é usar Excelência, que é reservada a altas autoridades como ministros e parlamentares.",
+  "t": "11",
+  "dif": 1
+ },
+ {
+  "q": "Assinale a frase adequada à redação oficial quanto ao uso do pronome de tratamento.",
+  "opts": [
+   "Vossa Excelência sabeis que seu pedido foi atendido.",
+   "Vossa Excelência sabe que vosso pedido foi atendido.",
+   "Vossa Excelência sabe que seu pedido foi atendido.",
+   "Vossa Excelência sabe que seu pedido foi atendido, e a gente agradece."
+  ],
+  "a": 2,
+  "exp": "Formas de tratamento levam verbo e possessivo na 3ª pessoa (sabe, seu). Erros: verbo na 2ª pessoa, possessivo \"vosso\" e a expressão coloquial \"a gente\", incompatível com o registro formal.",
+  "t": "11",
+  "dif": 2
+ },
+ {
+  "q": "Para propor ao Presidente da República a edição de um ato normativo, o ministro de Estado utiliza",
+  "opts": [
+   "o telegrama.",
+   "a exposição de motivos.",
+   "a ata.",
+   "o parecer."
+  ],
+  "a": 1,
+  "exp": "Exposição de motivos é o documento do ministro ao Presidente para propor ato normativo, informar algo relevante ou submeter assunto à decisão dele. Telegrama é comunicação urgente e sintética.",
+  "t": "11",
+  "dif": 2
+ },
+ {
+  "q": "Sobre o correio eletrônico (e-mail) na comunicação oficial, é correto afirmar que",
+  "opts": [
+   "deve ter assunto claro e linguagem formal, sem coloquialismos nem emojis.",
+   "não pode ter valor documental por ser eletrônico.",
+   "admite gírias, por ser um meio mais informal.",
+   "dispensa o assunto, pois o corpo da mensagem já explica tudo."
+  ],
+  "a": 0,
+  "exp": "O e-mail pode ter valor documental e exige o mesmo registro formal dos demais documentos, com assunto claro. A informalidade do meio não autoriza gírias ou emojis.",
+  "t": "11",
+  "dif": 1
+ },
+ {
+  "q": "Assinale o trecho mais adequado a um ofício.",
+  "opts": [
+   "Acho que o processo já foi mandado pra Diretoria.",
+   "Gosto de informar que o processo seguiu para a Diretoria.",
+   "Excelente notícia: o processo, finalmente, seguiu para a Diretoria.",
+   "Informo que o processo foi encaminhado à Diretoria."
+  ],
+  "a": 3,
+  "exp": "Redação oficial é impessoal, formal e objetiva: verbos como \"informo\" e \"encaminho\", sem gíria (pra), sem primeira pessoa subjetiva (acho, gosto) e sem adjetivo de opinião (excelente).",
+  "t": "11",
+  "dif": 2
  }
 ]

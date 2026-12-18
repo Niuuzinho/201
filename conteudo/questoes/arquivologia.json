@@ -1,112 +1,522 @@
 [
  {
-  "q": "A passagem de documentos para o arquivo permanente chama-se:",
+  "q": "A passagem física de documentos do arquivo corrente para o arquivo intermediário é denominada:",
   "opts": [
-   "Transferência",
-   "Recolhimento",
-   "Eliminação",
-   "Arranjo"
+   "recolhimento",
+   "transferência",
+   "eliminação",
+   "arranjo"
   ],
   "a": 1,
-  "exp": "Transferência: corrente para intermediário. Recolhimento: para o permanente."
+  "exp": "Transferência vai do corrente ao intermediário. Recolhimento é a entrada no arquivo permanente, a troca que mais derruba o candidato.",
+  "t": "4 e 7",
+  "dif": 1
  },
  {
-  "q": "O instrumento que define prazos de guarda e destinação dos documentos é:",
+  "q": "Os documentos do arquivo permanente são aqueles que possuem valor:",
   "opts": [
-   "Plano de classificação",
-   "Tabela de Temporalidade e Destinação (TTD)",
-   "Inventário",
-   "Protocolo"
-  ],
-  "a": 1,
-  "exp": "A TTD resulta da avaliação e registra prazos de guarda e destinação final."
- },
- {
-  "q": "Documentos de valor permanente:",
-  "opts": [
-   "Podem ser eliminados após microfilmagem",
-   "Nunca são eliminados",
-   "Ficam no arquivo corrente",
-   "São eliminados após 5 anos"
-  ],
-  "a": 1,
-  "exp": "Permanentes são guardados para sempre, inclusive depois de microfilmados."
- },
- {
-  "q": "O valor secundário de um documento é:",
-  "opts": [
-   "Administrativo",
-   "Fiscal",
-   "Histórico e informativo",
-   "Legal"
+   "primário, de interesse exclusivo do produtor",
+   "administrativo, legal e fiscal",
+   "secundário, histórico, probatório e informativo",
+   "temporário, até o fim do prazo da TTD"
   ],
   "a": 2,
-  "exp": "Primário interessa a quem produziu; secundário interessa à sociedade (histórico)."
+  "exp": "Documentos permanentes têm valor secundário (histórico, probatório e informativo) e guarda definitiva. Valor administrativo, legal e fiscal é o valor primário.",
+  "t": "4 e 7",
+  "dif": 1
  },
  {
-  "q": "O método alfabético de arquivamento é:",
+  "q": "Um processo de aposentadoria foi concluído e deixou de ser consultado com frequência, mas ainda deve ser guardado por prazo definido na tabela de temporalidade. Esse documento deve ser levado ao arquivo:",
   "opts": [
-   "Indireto",
-   "Direto",
-   "Numérico",
-   "Cronológico"
+   "corrente, por meio de recolhimento",
+   "permanente, por meio de transferência",
+   "permanente, por meio de eliminação",
+   "intermediário, por meio de transferência"
+  ],
+  "a": 3,
+  "exp": "Documento de uso esporádico que aguarda o fim do prazo da TTD passa do corrente ao intermediário por transferência. Recolhimento só ocorre depois, e apenas para guarda permanente.",
+  "t": "4 e 7",
+  "dif": 2
+ },
+ {
+  "q": "Sobre a teoria das três idades, assinale a alternativa INCORRETA.",
+  "opts": [
+   "O arquivo corrente reúne documentos de uso frequente, mantidos perto do setor produtor.",
+   "O arquivo intermediário guarda documentos que aguardam eliminação ou recolhimento.",
+   "O arquivo permanente conserva documentos de valor secundário, que não são eliminados.",
+   "O arquivo intermediário reúne documentos de valor secundário, de interesse exclusivo da pesquisa."
+  ],
+  "a": 3,
+  "exp": "O valor do intermediário ainda é primário, em esgotamento. O valor secundário caracteriza o permanente. A pegadinha é trocar o valor de uma idade pelo da outra.",
+  "t": "4 e 7",
+  "dif": 2
+ },
+ {
+  "q": "A eliminação de documentos públicos, segundo a Lei 8.159/1991, depende de:",
+  "opts": [
+   "decisão do chefe do setor produtor, sem outras formalidades",
+   "autorização da instituição arquivística pública, na sua esfera de competência",
+   "aprovação do Conarq em todos os casos",
+   "simples transferência para o arquivo intermediário"
   ],
   "a": 1,
-  "exp": "Alfabético e geográfico são diretos: dispensam índice para a busca."
+  "exp": "A eliminação exige autorização da instituição arquivística pública (art. 9º), com base na TTD. Decisão isolada do setor produtor não basta.",
+  "t": "4 e 7",
+  "dif": 2
  },
  {
-  "q": "O princípio arquivístico que impede misturar documentos de origens diferentes é o da:",
+  "q": "Em uma instituição, os documentos de um fundo foram recolhidos ao arquivo permanente. Em relação ao tratamento dado a eles nessa idade, é correto afirmar que:",
   "opts": [
-   "Organicidade",
-   "Proveniência",
-   "Unicidade",
-   "Cumulatividade"
+   "devem ser eliminados quando perderem o valor administrativo",
+   "passam por arranjo e descrição, e o acesso é facilitado por instrumentos de pesquisa",
+   "ficam sob a guarda do setor produtor, que controla as consultas",
+   "têm a gestão documental como atividade principal"
   ],
   "a": 1,
-  "exp": "Proveniência (respeito aos fundos): documentos de um produtor não se misturam com os de outro."
+  "exp": "No permanente cabem custodiar, preservar, descrever e dar acesso. A gestão atua nas idades corrente e intermediária, e documento permanente não se elimina.",
+  "t": "4 e 7",
+  "dif": 3
  },
  {
-  "q": "A Lei 8.159/1991 trata:",
+  "q": "Associe os termos às descrições: I. Guia; II. Inventário; III. Índice. (1) lista de nomes, assuntos ou lugares com remissão ao local onde estão; (2) visão geral dos fundos de uma instituição; (3) descrição das unidades de arquivamento de um fundo. A associação correta é:",
   "opts": [
-   "Da LAI",
-   "Da política nacional de arquivos públicos e privados",
-   "Da digitalização",
-   "Do microfilme"
+   "I-1, II-2, III-3",
+   "I-2, II-3, III-1",
+   "I-3, II-1, III-2",
+   "I-2, II-1, III-3"
   ],
   "a": 1,
-  "exp": "A Lei 8.159 dispõe sobre a política nacional de arquivos públicos e privados."
+  "exp": "Guia dá visão sumária dos fundos; inventário descreve as unidades de um fundo; índice remete nomes, assuntos ou lugares ao local onde estão.",
+  "t": "4 e 7",
+  "dif": 3
  },
  {
-  "q": "Os documentos do arquivo corrente são usados:",
+  "q": "Na fase corrente, o documento retirado da pasta por empréstimo costuma ser substituído por uma:",
   "opts": [
-   "Raramente",
-   "Com frequência",
-   "Nunca",
-   "Só por historiadores"
-  ],
-  "a": 1,
-  "exp": "No corrente o uso é frequente e os documentos ficam perto de quem os produziu."
- },
- {
-  "q": "O microfilme tem:",
-  "opts": [
-   "Valor apenas informativo",
-   "Valor legal de documento original",
-   "Valor só se for permanente",
-   "Nenhum valor probatório"
-  ],
-  "a": 1,
-  "exp": "Lei 5.433/1968: o microfilme tem valor legal. O original pode ser eliminado, exceto os permanentes."
- },
- {
-  "q": "O número que identifica de forma única um processo no governo federal é o:",
-  "opts": [
-   "NUP",
-   "CNPJ",
-   "TTD",
-   "GED"
+   "guia-fora",
+   "minuta",
+   "listagem de eliminação",
+   "microficha"
   ],
   "a": 0,
-  "exp": "NUP: Número Único de Protocolo."
+  "exp": "A guia-fora (ou ficha de empréstimo) marca o lugar do documento emprestado e permite localizá-lo depois.",
+  "t": "4 e 7",
+  "dif": 1
+ },
+ {
+  "q": "O princípio arquivístico segundo o qual os documentos de uma origem não devem ser misturados com os de outra é o da:",
+  "opts": [
+   "proveniência",
+   "cumulatividade",
+   "unicidade",
+   "organicidade"
+  ],
+  "a": 0,
+  "exp": "Proveniência (respeito aos fundos) separa os documentos por produtor. Organicidade trata da relação dos documentos com a estrutura e as funções do produtor.",
+  "t": "1",
+  "dif": 1
+ },
+ {
+  "q": "A relação natural entre os documentos de um arquivo, que refletem a estrutura, as funções e as atividades do produtor, caracteriza o princípio da:",
+  "opts": [
+   "indivisibilidade",
+   "unicidade",
+   "proveniência",
+   "organicidade"
+  ],
+  "a": 3,
+  "exp": "Organicidade: os documentos espelham o que o produtor é e faz. Proveniência diz de onde vêm; indivisibilidade protege o fundo de ser dividido.",
+  "t": "1",
+  "dif": 2
+ },
+ {
+  "q": "Conjunto de documentos de mesma proveniência, isto é, produzidos por uma mesma entidade, é denominado:",
+  "opts": [
+   "série",
+   "fundo",
+   "dossiê",
+   "processo"
+  ],
+  "a": 1,
+  "exp": "Fundo é o conjunto da mesma origem. Série reúne documentos de mesma espécie ou tipo; dossiê reúne por assunto ou pessoa.",
+  "t": "1",
+  "dif": 2
+ },
+ {
+  "q": "Um setor guarda todas as folhas de ponto de seus servidores, organizadas em sequência por ano. Esse conjunto, formado por documentos de mesma espécie, constitui uma:",
+  "opts": [
+   "série documental",
+   "dossiê",
+   "biblioteca",
+   "coleção de museu"
+  ],
+  "a": 0,
+  "exp": "Série é a sequência de documentos de mesma espécie ou tipo. Dossiê agrupa por assunto ou pessoa, e não por espécie.",
+  "t": "1",
+  "dif": 2
+ },
+ {
+  "q": "Sobre arquivo, biblioteca e museu, é correto afirmar que:",
+  "opts": [
+   "o arquivo reúne obras publicadas e o museu reúne objetos de arquivo",
+   "a biblioteca nasce da atividade de quem a produz e é orgânica",
+   "o museu reúne objetos, e o arquivo reúne documentos orgânicos produzidos ou recebidos no exercício de atividades",
+   "o arquivo e a biblioteca reúnem documentos acumulados de forma orgânica"
+  ],
+  "a": 2,
+  "exp": "O arquivo é orgânico e decorre de atividades; a biblioteca reúne obras e o museu, objetos. A pegadinha é atribuir à biblioteca a organicidade do arquivo.",
+  "t": "1",
+  "dif": 3
+ },
+ {
+  "q": "Não é função arquivística, na abordagem de Couture e Rousseau:",
+  "opts": [
+   "classificação",
+   "descrição",
+   "difusão",
+   "edição"
+  ],
+  "a": 3,
+  "exp": "As sete funções são criação, avaliação, aquisição, classificação, descrição, difusão e conservação. Edição é a intrusa.",
+  "t": "1",
+  "dif": 2
+ },
+ {
+  "q": "A atividade do protocolo que consiste em cadastrar os dados do documento e atribuir-lhe um número é o:",
+  "opts": [
+   "registro",
+   "recebimento",
+   "desentranhamento",
+   "arranjo"
+  ],
+  "a": 0,
+  "exp": "No registro o documento ganha um número. No governo federal, o Número Único de Protocolo (NUP).",
+  "t": "5",
+  "dif": 1
+ },
+ {
+  "q": "A formação do processo, com capa, numeração das folhas e registro de abertura, chama-se:",
+  "opts": [
+   "juntada",
+   "apensação",
+   "autuação",
+   "anexação"
+  ],
+  "a": 2,
+  "exp": "Autuação forma o processo. Juntada acrescenta documento ou processo a um processo já autuado.",
+  "t": "5",
+  "dif": 2
+ },
+ {
+  "q": "A união de processos em caráter provisório, para estudo ou decisão conjunta, mantendo cada um a sua identidade, é a:",
+  "opts": [
+   "anexação",
+   "apensação",
+   "autuação",
+   "desmembramento"
+  ],
+  "a": 1,
+  "exp": "Apensação é provisória (a separação é a desapensação). Anexação é definitiva: o anexado passa a integrar o principal.",
+  "t": "5",
+  "dif": 2
+ },
+ {
+  "q": "Um requerente pediu a retirada de um documento já inserido em processo em andamento, e a autoridade autorizou, com registro do ato. Esse procedimento é denominado:",
+  "opts": [
+   "desapensação",
+   "desentranhamento",
+   "juntada",
+   "desmembramento"
+  ],
+  "a": 1,
+  "exp": "Desentranhar é retirar peça ou documento do processo. Desapensar é separar processos apensados; desmembrar é separar parte do processo para formar outro.",
+  "t": "5",
+  "dif": 3
+ },
+ {
+  "q": "Em relação ao protocolo, assinale a alternativa INCORRETA.",
+  "opts": [
+   "Recebe, registra, distribui e controla a tramitação de documentos.",
+   "Atua, em regra, na fase corrente, no arquivo corrente.",
+   "No governo federal, o processo é identificado pelo Número Único de Protocolo.",
+   "Sua função principal é definir o destino final e os prazos de guarda dos documentos."
+  ],
+  "a": 3,
+  "exp": "Definir prazos e destino final é papel da avaliação (CPAD e TTD), não do protocolo.",
+  "t": "5",
+  "dif": 2
+ },
+ {
+  "q": "O instrumento que define os prazos de guarda de cada classe documental e a destinação final (eliminação ou guarda permanente) é a:",
+  "opts": [
+   "Tabela de Temporalidade e Destinação",
+   "listagem de recolhimento",
+   "plano de classificação",
+   "guia de transferência"
+  ],
+  "a": 0,
+  "exp": "A TTD, aprovada pela autoridade competente, traz prazos nas fases corrente e intermediária e a destinação final.",
+  "t": "6",
+  "dif": 1
+ },
+ {
+  "q": "A comissão responsável por analisar os documentos e propor prazos de guarda e destinação, de composição multidisciplinar, é a:",
+  "opts": [
+   "CPAD",
+   "Conarq",
+   "SINAR",
+   "NOBRADE"
+  ],
+  "a": 0,
+  "exp": "A Comissão Permanente de Avaliação de Documentos (CPAD) avalia e subsidia a TTD. O Conarq define a política nacional de arquivos.",
+  "t": "6",
+  "dif": 2
+ },
+ {
+  "q": "Na gestão documental, a ordem correta entre duas operações é:",
+  "opts": [
+   "avaliar os documentos e, depois, classificá-los pelo plano",
+   "classificar os documentos pelo plano e, depois, avaliá-los para elaborar a TTD",
+   "eliminar os documentos e, depois, classificá-los",
+   "descrever os documentos e, depois, avaliá-los"
+  ],
+  "a": 1,
+  "exp": "A classificação organiza por funções e atividades, e a TTD usa essas classes. Avaliar sem classificar inverte o processo.",
+  "t": "6",
+  "dif": 2
+ },
+ {
+  "q": "No método de arquivamento dígito-terminal, o número 45-18-92 é lido em grupos de dois dígitos. O grupo primário é:",
+  "opts": [
+   "45",
+   "18",
+   "92",
+   "451892"
+  ],
+  "a": 2,
+  "exp": "A leitura é da direita para a esquerda: 92 é o primário, 18 o secundário e 45 o terciário.",
+  "t": "6",
+  "dif": 3
+ },
+ {
+  "q": "No método numérico simples, para descobrir em qual pasta está o documento de determinada pessoa, é necessário:",
+  "opts": [
+   "procurar diretamente pelo sobrenome",
+   "consultar antes um índice alfabético",
+   "verificar a data mais recente",
+   "ler o número da direita para a esquerda"
+  ],
+  "a": 1,
+  "exp": "O numérico é indireto: os documentos seguem a ordem de entrada e o índice alfabético diz o número de cada pessoa.",
+  "t": "6",
+  "dif": 2
+ },
+ {
+  "q": "Segundo a Lei 8.159/1991, a gestão de documentos é o conjunto de procedimentos e operações técnicas referentes à produção, tramitação, uso, avaliação e arquivamento de documentos em fase:",
+  "opts": [
+   "permanente, apenas",
+   "corrente e intermediária",
+   "apenas intermediária",
+   "apenas corrente"
+  ],
+  "a": 1,
+  "exp": "A gestão atua nas fases corrente e intermediária, visando à eliminação ou ao recolhimento. A fase permanente é de custódia e difusão.",
+  "t": "2",
+  "dif": 1
+ },
+ {
+  "q": "O órgão vinculado ao Arquivo Nacional que define a política nacional de arquivos e é o órgão central do Sinar é o:",
+  "opts": [
+   "Conarq",
+   "CPAD",
+   "SEI",
+   "Protocolo Geral"
+  ],
+  "a": 0,
+  "exp": "O Conselho Nacional de Arquivos (Conarq) define a política nacional e é o órgão central do Sinar. A CPAD é comissão de cada instituição.",
+  "t": "2",
+  "dif": 2
+ },
+ {
+  "q": "As informações classificadas em grau reservado têm restrição de acesso por prazo máximo de:",
+  "opts": [
+   "5 anos",
+   "15 anos",
+   "25 anos",
+   "50 anos"
+  ],
+  "a": 0,
+  "exp": "Os prazos máximos da LAI são: ultrassecreta, 25 anos; secreta, 15; reservada, 5. Quem troca os números erra.",
+  "t": "2",
+  "dif": 3
+ },
+ {
+  "q": "O levantamento da situação dos arquivos de uma instituição, feito antes de qualquer intervenção, que serve de base ao programa de gestão documental, é o:",
+  "opts": [
+   "diagnóstico",
+   "recolhimento",
+   "arranjo",
+   "desentranhamento"
+  ],
+  "a": 0,
+  "exp": "O diagnóstico levanta volume, estado, organização, instalações e pessoal. Intervir (eliminar ou reorganizar) vem depois.",
+  "t": "3",
+  "dif": 1
+ },
+ {
+  "q": "No diagnóstico de arquivos, o volume documental costuma ser medido em:",
+  "opts": [
+   "metros lineares",
+   "quilos por caixa",
+   "número de pastas apenas",
+   "metros quadrados da sala"
+  ],
+  "a": 0,
+  "exp": "O volume é expresso em metros lineares, a extensão que os documentos ocupam na estante.",
+  "t": "3",
+  "dif": 2
+ },
+ {
+  "q": "A configuração que o documento assume conforme a disposição e a natureza das informações nele contidas, como ata, ofício e certidão, é a:",
+  "opts": [
+   "espécie documental",
+   "tipo documental",
+   "suporte",
+   "formato"
+  ],
+  "a": 0,
+  "exp": "Espécie é a forma (ata, ofício). Tipo é a espécie somada à atividade que a gerou, como ata de reunião de conselho.",
+  "t": "8",
+  "dif": 2
+ },
+ {
+  "q": "Fotografias, desenhos e gravuras pertencem, quanto ao gênero, ao documento:",
+  "opts": [
+   "textual",
+   "cartográfico",
+   "iconográfico",
+   "sonoro"
+  ],
+  "a": 2,
+  "exp": "Iconográfico: imagem estática (foto, desenho, gravura). Cartográfico é de mapas e plantas.",
+  "t": "8",
+  "dif": 2
+ },
+ {
+  "q": "Considere as afirmações: I. papel é um suporte; II. rolo é um formato; III. textual é um gênero. Estão corretas:",
+  "opts": [
+   "apenas I e II",
+   "apenas II e III",
+   "apenas I e III",
+   "I, II e III"
+  ],
+  "a": 3,
+  "exp": "As três estão corretas: papel é suporte, rolo é formato e textual é gênero. A banca mistura os três conceitos para confundir.",
+  "t": "8",
+  "dif": 3
+ },
+ {
+  "q": "A reprodução fotográfica reduzida de documentos em filme, cujo resultado é a microforma, chama-se:",
+  "opts": [
+   "digitalização",
+   "microfilmagem",
+   "restauração",
+   "arranjo"
+  ],
+  "a": 1,
+  "exp": "Microfilmagem é analógica, em filme. Digitalização gera arquivo digital.",
+  "t": "9",
+  "dif": 2
+ },
+ {
+  "q": "As normas que dão valor legal ao microfilme são:",
+  "opts": [
+   "Lei 5.433/1968 e Decreto 1.799/1996",
+   "Lei 12.682/2012 e Decreto 10.278/2020",
+   "Lei 8.159/1991 e Decreto 4.073/2002",
+   "Lei 12.527/2011 e Decreto 8.539/2015"
+  ],
+  "a": 0,
+  "exp": "Lei 5.433/1968 e Decreto 1.799/1996 tratam da microfilmagem. Lei 12.682/2012 e Decreto 10.278/2020 são da digitalização.",
+  "t": "9",
+  "dif": 2
+ },
+ {
+  "q": "Após microfilmar documentos conforme a lei, é correto afirmar que a eliminação dos originais:",
+  "opts": [
+   "é vedada para todos os documentos",
+   "é obrigatória, sem exceção",
+   "pode ocorrer nos termos da lei, exceto para os de valor histórico (permanente)",
+   "pode ocorrer sem nenhuma autorização"
+  ],
+  "a": 2,
+  "exp": "A eliminação segue procedimento legal e não vale para documentos de valor histórico. Quem diz que todo original pode ser destruído erra.",
+  "t": "9",
+  "dif": 3
+ },
+ {
+  "q": "O sistema que aplica conceitos arquivísticos, como plano de classificação e TTD, à gestão de documentos digitais é o:",
+  "opts": [
+   "GED, que sozinho garante a gestão arquivística",
+   "SIGAD, modelado pelos requisitos do e-ARQ Brasil",
+   "OCR, que reconhece caracteres",
+   "emulador de formatos antigos"
+  ],
+  "a": 1,
+  "exp": "O SIGAD incorpora regras arquivísticas, e o e-ARQ Brasil traz seus requisitos. GED sozinho não garante gestão arquivística.",
+  "t": "10",
+  "dif": 2
+ },
+ {
+  "q": "A estratégia de preservação digital que consiste em converter os documentos para formatos ou suportes mais atuais é a:",
+  "opts": [
+   "emulação",
+   "migração",
+   "autuação",
+   "apensação"
+  ],
+  "a": 1,
+  "exp": "Migração converte para formatos ou suportes atuais. Emulação recria o ambiente antigo para executar o formato antigo.",
+  "t": "10",
+  "dif": 2
+ },
+ {
+  "q": "Documento produzido já em meio digital é denominado:",
+  "opts": [
+   "digitalizado",
+   "microfilmado",
+   "nato digital",
+   "analógico"
+  ],
+  "a": 2,
+  "exp": "Nato digital nasce em meio digital. Digitalizado é a conversão de documento físico em imagem digital.",
+  "t": "10",
+  "dif": 1
+ },
+ {
+  "q": "Entre os fatores para a preservação de documentos em papel, o mais importante quanto ao clima é:",
+  "opts": [
+   "a temperatura muito baixa",
+   "a estabilidade da temperatura e da umidade",
+   "a luz solar direta",
+   "a ausência total de ventilação"
+  ],
+  "a": 1,
+  "exp": "As oscilações fazem o papel dilatar e contrair. Luz solar direta e ar parado prejudicam, e não é o frio que decide.",
+  "t": "11",
+  "dif": 2
+ },
+ {
+  "q": "A oxidação de clipes e grampos metálicos que mancha o papel é um agente de deterioração:",
+  "opts": [
+   "físico",
+   "químico",
+   "biológico",
+   "mecânico, causado só por manuseio"
+  ],
+  "a": 1,
+  "exp": "Oxidação é processo químico. A prática correta é retirar clipes e grampos metálicos.",
+  "t": "11",
+  "dif": 1
  }
 ]

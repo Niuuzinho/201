@@ -1,0 +1,227 @@
+[
+ {
+  "f": "RAM × SSD: qual perde o conteúdo ao desligar?",
+  "v": "**RAM** é volátil (perde). **SSD/HD** guardam de forma permanente. ROM/BIOS também é não volátil.",
+  "t": "1"
+ },
+ {
+  "f": "Mbps × MBps",
+  "v": "**Mbps** (b minúsculo) = megabit por segundo (velocidade de internet). **MB/s** = megabyte. 1 byte = 8 bits; 100 Mbps ≈ 12,5 MB/s.",
+  "t": "1"
+ },
+ {
+  "f": "Impressora multifuncional: entrada, saída ou ambas?",
+  "v": "**Entrada e saída** (imprime e digitaliza). Também: monitor touch, pen drive, HD externo.",
+  "t": "1"
+ },
+ {
+  "f": "Hardware × software × firmware",
+  "v": "**Hardware**: parte física. **Software**: programas. **Firmware**: programa gravado em chip (BIOS/UEFI).",
+  "t": "1"
+ },
+ {
+  "f": "Tipos de software",
+  "v": "**Básico** (sistema: Windows, Linux) · **Aplicativo** (Word, navegador) · **Utilitário** (antivírus, compactador, backup).",
+  "t": "1"
+ },
+ {
+  "f": "HD × SSD",
+  "v": "**HD**: magnético, partes móveis, mais barato por GB. **SSD**: flash, sem partes móveis, mais rápido e resistente. Desfragmentar só em HD.",
+  "t": "1"
+ },
+ {
+  "f": "Delete × Shift+Delete",
+  "v": "**Delete** envia à Lixeira (restaurável). **Shift+Delete** apaga definitivamente, após confirmação.",
+  "t": "2"
+ },
+ {
+  "f": "O que NÃO vai para a Lixeira?",
+  "v": "Arquivos de **pen drive** e de **unidade de rede** (exclusão definitiva). Os do HD interno vão.",
+  "t": "2"
+ },
+ {
+  "f": "Atalho do Gerenciador de Tarefas",
+  "v": "**Ctrl+Shift+Esc** (direto). **Ctrl+Alt+Del** abre antes uma tela de segurança.",
+  "t": "2"
+ },
+ {
+  "f": "Win+E · Win+D · Win+L · Win+I · Win+R",
+  "v": "**E**xplorador · **D**esktop (área de trabalho) · **L**ock (bloqueia) · **I**nstalações/Configurações · **R**un (Executar).",
+  "t": "2"
+ },
+ {
+  "f": "Print Screen × Win+Print Screen",
+  "v": "**Print Screen**: só copia (precisa colar). **Win+Print Screen**: salva o arquivo em Imagens > Capturas de tela. **Win+Shift+S**: captura parte da tela. **Alt+Print**: só a janela ativa.",
+  "t": "2"
+ },
+ {
+  "f": "Arrastar arquivo: mover ou copiar?",
+  "v": "**Mesma unidade**: move. **Outra unidade**: copia. **Ctrl** força copiar; **Shift** força mover; **Alt** cria atalho.",
+  "t": "3"
+ },
+ {
+  "f": "Ctrl+X/V × Ctrl+C/V",
+  "v": "**Ctrl+X** + Ctrl+V move (o original some). **Ctrl+C** + Ctrl+V copia (o original fica).",
+  "t": "3"
+ },
+ {
+  "f": "FAT32 × exFAT × NTFS",
+  "v": "**FAT32**: limite de **4 GB por arquivo**. **exFAT**: sem esse limite (pen drives). **NTFS**: padrão do Windows, com permissões.",
+  "t": "3"
+ },
+ {
+  "f": "Caracteres proibidos em nome de arquivo",
+  "v": "`\\ / : * ? \" < > |`",
+  "t": "3"
+ },
+ {
+  "f": "Referências do Excel",
+  "v": "**Relativa** A1 (ajusta tudo) · **Absoluta** $A$1 (nada muda) · **Mista** $A1 ou A$1 (trava só coluna ou só linha). **F4** alterna.",
+  "t": "4"
+ },
+ {
+  "f": "SOMASE: ordem dos argumentos",
+  "v": "=SOMASE(**intervalo do critério**; **critério**; **intervalo a somar**).",
+  "t": "4"
+ },
+ {
+  "f": "CONT.NÚM × CONT.VALORES × CONT.SE",
+  "v": "CONT.NÚM: só números. CONT.VALORES: células não vazias. CONT.SE: as que atendem ao critério.",
+  "t": "4"
+ },
+ {
+  "f": "SE com E × OU",
+  "v": "**E**: todas as condições verdadeiras. **OU**: basta uma.",
+  "t": "4"
+ },
+ {
+  "f": "PROCV: regras",
+  "v": "Busca na **1ª coluna** e só traz dados **à direita**. Último argumento **0** (ou FALSO) = exato. Não achou: **#N/D**.",
+  "t": "4"
+ },
+ {
+  "f": "Erros do Excel",
+  "v": "**#DIV/0!** divisão por zero · **#NOME?** nome errado · **#REF!** referência inválida · **#VALOR!** tipo errado · **#N/D** não encontrado · **####** coluna estreita.",
+  "t": "4"
+ },
+ {
+  "f": "SOMA(A1:A3) × SOMA(A1;A3)",
+  "v": "Dois-pontos = **intervalo** inteiro. Ponto e vírgula = só as **células listadas**.",
+  "t": "4"
+ },
+ {
+  "f": "Atalhos do Word em português",
+  "v": "**Ctrl+N** negrito · **Ctrl+I** itálico · **Ctrl+S** sublinhado · **Ctrl+B** salvar · **P** imprimir · **T** selecionar tudo · **L** localizar.",
+  "t": "4"
+ },
+ {
+  "f": "PowerPoint: transição × animação; F5 × Shift+F5",
+  "v": "**Transição**: entre slides. **Animação**: nos objetos dentro do slide. **F5**: do primeiro slide. **Shift+F5**: do slide atual.",
+  "t": "4"
+ },
+ {
+  "f": "Para × Cc × Cco",
+  "v": "**Para**: destinatário principal. **Cc**: cópia visível a todos. **Cco**: cópia **oculta**.",
+  "t": "5"
+ },
+ {
+  "f": "Responder × Responder a todos × Encaminhar",
+  "v": "Responder: ao remetente. Responder a todos: remetente + Para + Cc (**nunca Cco**). Encaminhar: a terceiros, **com anexos**.",
+  "t": "5"
+ },
+ {
+  "f": "SMTP × POP3 × IMAP",
+  "v": "**SMTP** envia · **POP3** baixa ao PC (e tira do servidor) · **IMAP** sincroniza, mensagens ficam no servidor.",
+  "t": "5"
+ },
+ {
+  "f": "Internet × intranet × extranet",
+  "v": "**Internet**: pública, mundial. **Intranet**: interna da organização. **Extranet**: parte da intranet aberta a parceiros autorizados.",
+  "t": "6"
+ },
+ {
+  "f": "Atalhos de aba do navegador",
+  "v": "**Ctrl+T** nova aba · **Ctrl+Shift+T** reabre a fechada · **Ctrl+W** fecha · **Ctrl+H** histórico · **Ctrl+J** downloads · **Ctrl+D** favorito.",
+  "t": "6"
+ },
+ {
+  "f": "Janela anônima: Chrome/Edge × Firefox",
+  "v": "Chrome e Edge (InPrivate): **Ctrl+Shift+N**. Firefox (privativa): **Ctrl+Shift+P**. Não grava rastro **no PC**, mas não esconde do provedor nem do site.",
+  "t": "6"
+ },
+ {
+  "f": "Operadores do Google",
+  "v": "**\"aspas\"** frase exata · **-termo** exclui · **site:** dentro do site · **filetype:** tipo de arquivo · **OR** um ou outro · **intitle:** no título.",
+  "t": "7"
+ },
+ {
+  "f": "SaaS × PaaS × IaaS",
+  "v": "**SaaS**: programa pronto (Gmail). **PaaS**: plataforma para desenvolver. **IaaS**: servidores/rede alugados.",
+  "t": "8"
+ },
+ {
+  "f": "Sincronização é backup?",
+  "v": "**Não.** Apagou ou criptografou aqui, pode replicar na nuvem. Backup é cópia independente.",
+  "t": "8"
+ },
+ {
+  "f": "PAN · LAN · MAN · WAN",
+  "v": "**PAN**: poucos metros. **LAN**: prédio. **MAN**: cidade. **WAN**: país/mundo (a internet).",
+  "t": "9"
+ },
+ {
+  "f": "Roteador × switch × hub × modem",
+  "v": "**Roteador**: liga redes diferentes. **Switch**: liga a rede local e envia só ao destino. **Hub**: repete a todos. **Modem**: converte o sinal da operadora.",
+  "t": "9"
+ },
+ {
+  "f": "DNS × DHCP",
+  "v": "**DNS**: nome → IP. **DHCP**: entrega o IP automaticamente. Portas: DNS 53, HTTP 80, HTTPS 443, SMTP 25, POP3 110, IMAP 143.",
+  "t": "9"
+ },
+ {
+  "f": "Princípios da segurança",
+  "v": "**CID**: Confidencialidade, Integridade, Disponibilidade. Mais: **autenticidade** e **não repúdio**. Vazou, alterou, saiu do ar: três princípios.",
+  "t": "10"
+ },
+ {
+  "f": "Criptografia simétrica × assimétrica",
+  "v": "**Simétrica**: uma chave só, rápida (AES). **Assimétrica**: par público/privado (RSA). Sigilo: cifra com a pública do **destinatário**.",
+  "t": "10"
+ },
+ {
+  "f": "Assinatura × certificado digital",
+  "v": "**Assinatura**: chave **privada** assina, pública confere; garante autenticidade, integridade, não repúdio (**sem sigilo**). **Certificado**: liga chave pública a identidade; emitido por **AC** (ICP-Brasil).",
+  "t": "10"
+ },
+ {
+  "f": "Vírus × worm × trojan",
+  "v": "**Vírus**: infecta arquivos, precisa de ação do usuário. **Worm**: se espalha sozinho pela rede. **Trojan**: disfarçado, não se replica.",
+  "t": "11"
+ },
+ {
+  "f": "Ransomware, spyware, keylogger, backdoor",
+  "v": "Ransomware: sequestra dados e pede resgate. Spyware: espiona. Keylogger: grava teclas. Backdoor: acesso remoto escondido.",
+  "t": "11"
+ },
+ {
+  "f": "Phishing × pharming; DoS × DDoS",
+  "v": "**Phishing**: isca (você clica). **Pharming**: digita o endereço certo e é desviado (DNS). **DDoS**: DoS vindo de muitas máquinas (botnet), ataca a disponibilidade.",
+  "t": "11"
+ },
+ {
+  "f": "Antivírus × firewall",
+  "v": "**Antivírus**: detecta e remove malware. **Firewall**: filtra conexões por regras e **não** remove vírus. Um não substitui o outro.",
+  "t": "12"
+ },
+ {
+  "f": "Backups: completo × incremental × diferencial",
+  "v": "**Completo**: tudo; restaura só ele. **Incremental**: desde o último backup; restaura completo + todos. **Diferencial**: desde o último completo; restaura completo + último. Completo e incremental **desmarcam** o atributo.",
+  "t": "12"
+ },
+ {
+  "f": "Regra de backup 3-2-1",
+  "v": "**3** cópias, em **2** tipos de mídia, **1** fora do local (nuvem, outro prédio).",
+  "t": "12"
+ }
+]

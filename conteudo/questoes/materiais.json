@@ -1,90 +1,522 @@
 [
  {
-  "q": "Na curva ABC, os itens da classe A são:",
+  "q": "Na classificação de materiais pela curva ABC, os itens são ordenados de acordo com o:",
   "opts": [
-   "Muitos itens de pouco valor",
-   "Poucos itens que concentram a maior parte do valor",
-   "Itens sem substituto",
-   "Itens perecíveis"
+   "grau de criticidade para a operação",
+   "prazo de validade de cada item",
+   "valor de consumo (consumo multiplicado pelo preço unitário)",
+   "risco de acidente no manuseio"
   ],
-  "a": 1,
-  "exp": "Classe A: cerca de 20% dos itens e 80% do valor. Classe C: muitos itens de pouco valor."
+  "a": 2,
+  "exp": "A curva ABC trata do valor. Criticidade é o critério do XYZ, perecibilidade e periculosidade são outros critérios; a armadilha é confundir ABC com importância operacional.",
+  "t": "1-2",
+  "dif": 1
  },
  {
-  "q": "O ponto de pedido é calculado por:",
+  "q": "Na classificação XYZ, entendida como critério de criticidade, o material classe Z é aquele que:",
   "opts": [
-   "Estoque máximo − estoque mínimo",
-   "Consumo médio × tempo de reposição + estoque mínimo",
-   "Consumo ÷ estoque médio",
-   "Estoque mínimo × 2"
+   "tem criticidade baixa: sua falta causa pouco prejuízo",
+   "concentra a maior parte do valor consumido",
+   "é perecível e deve ser usado primeiro",
+   "tem criticidade alta: sua falta para a operação e não há substituto"
   ],
-  "a": 1,
-  "exp": "Quando o estoque cai a esse nível, faz-se o pedido de compra."
+  "a": 3,
+  "exp": "Z é o mais crítico; X é o menos crítico. Quem inverte Z e X erra a questão. Concentrar valor é característica da classe A da curva ABC.",
+  "t": "1-2",
+  "dif": 1
  },
  {
-  "q": "PEPS significa:",
+  "q": "Em um almoxarifado, um parafuso de baixo preço, de uso pouco frequente, tem fornecedor único e sua falta pararia a linha de atendimento da unidade. Esse item deve ser tratado como:",
   "opts": [
-   "Primeiro que entra, primeiro que sai",
-   "Primeiro que entra, por último que sai",
-   "Preço de estoque por saída",
-   "Pedido emergencial por solicitação"
+   "de alta criticidade, ainda que possa ser classe C na curva ABC",
+   "classe A, porque é importante para a operação",
+   "de baixa criticidade, porque seu preço é baixo",
+   "material permanente, porque dura bastante"
   ],
   "a": 0,
-  "exp": "PEPS: o material mais antigo sai primeiro. UEPS: o último que entra sai primeiro."
+  "exp": "Valor (ABC) e criticidade (XYZ) são critérios independentes: item barato pode ser muito crítico. A armadilha é achar que importância operacional vira classe A.",
+  "t": "1-2",
+  "dif": 2
  },
  {
-  "q": "No recebimento definitivo de material, verifica-se:",
+  "q": "O valor anual de consumo de cinco itens, em R$ mil, é: 90, 60, 20, 18 e 12 (total de 200). Usando o corte pelo percentual acumulado (A até cerca de 80%, B até cerca de 95%, C o restante), o item de R$ 20 mil pertence à classe:",
   "opts": [
-   "Apenas a quantidade",
-   "Qualidade e especificação, com o aceite",
-   "Somente a nota fiscal",
-   "O preço de mercado"
+   "A, pois é o terceiro maior valor",
+   "C, pois representa só 10% do total",
+   "B, pois o acumulado vai de 75% para 85%",
+   "A, pois o acumulado ainda não chegou a 95%"
+  ],
+  "a": 2,
+  "exp": "Percentuais: 45%, 30%, 10%, 9% e 6%; acumulados: 45, 75, 85, 94 e 100. Os dois primeiros ficam em A (75%), o terceiro e o quarto em B (até 94%) e o último em C. O que vale é o corte pelo acumulado, não a posição na fila.",
+  "t": "1-2",
+  "dif": 2
+ },
+ {
+  "q": "Um notebook comprado para uso do setor durante vários anos, que conserva sua identidade física e é controlado por número de patrimônio, é classificado como material:",
+  "opts": [
+   "de consumo, pois é usado diariamente",
+   "permanente, controlado por tombamento",
+   "perecível, pois se desgasta com o tempo",
+   "de reposição, pois pode ser substituído"
   ],
   "a": 1,
-  "exp": "Provisório: quantidade e aspecto. Definitivo: qualidade, especificação e aceite."
+  "exp": "Material permanente dura mais e mantém a identidade física; em regra é incorporado ao patrimônio e tombado. Consumo é o que se esgota ou perde a identidade em pouco tempo, como papel e toner.",
+  "t": "1-2",
+  "dif": 2
  },
  {
-  "q": "O giro de estoque é calculado por:",
+  "q": "O CATMAT, utilizado no governo federal, é:",
   "opts": [
-   "Consumo ÷ estoque médio",
-   "Estoque médio ÷ consumo",
-   "Estoque máximo − mínimo",
-   "Consumo × prazo"
+   "o catálogo de materiais, com descrição padronizada e código de cada item",
+   "o sistema de cadastro unificado de fornecedores",
+   "o catálogo de serviços contratados pela Administração",
+   "o registro de bens permanentes tombados"
   ],
   "a": 0,
-  "exp": "Giro = consumo ÷ estoque médio. Quanto maior, menos tempo o material fica parado."
+  "exp": "CATMAT é o catálogo de materiais e CATSER o de serviços; o cadastro de fornecedores é o SICAF. Cuidado com a troca de siglas parecidas.",
+  "t": "1-2",
+  "dif": 2
  },
  {
-  "q": "No governo federal, o cadastro unificado de fornecedores é o:",
+  "q": "Assinale a alternativa INCORRETA sobre a classificação de materiais.",
   "opts": [
-   "SIAPE",
-   "SICAF",
-   "SEI",
-   "SIAFI"
+   "A curva ABC classifica os materiais de acordo com a criticidade para a operação.",
+   "Uma boa classificação evita que um mesmo item apareça em dois grupos.",
+   "Materiais inflamáveis e tóxicos são classificados como perigosos quanto à periculosidade.",
+   "Alimentos e medicamentos são exemplos de materiais perecíveis."
   ],
-  "a": 1,
-  "exp": "SICAF: Sistema de Cadastramento Unificado de Fornecedores."
+  "a": 0,
+  "exp": "A curva ABC é por valor de consumo; a criticidade é o critério do XYZ. As demais frases estão corretas: a classificação evita duplicidade e perecibilidade e periculosidade são critérios usuais.",
+  "t": "1-2",
+  "dif": 3
  },
  {
-  "q": "Na curva ABC, os itens de classe C são:",
+  "q": "A padronização de materiais tem como principal objetivo:",
   "opts": [
-   "Poucos e de alto valor",
-   "Muitos e de pouco valor",
-   "Os mais críticos",
-   "Os perecíveis"
+   "atribuir um código único a cada item do catálogo",
+   "descrever o item com medidas e normas técnicas",
+   "reduzir a variedade de itens, escolhendo modelos e marcas-padrão",
+   "separar os itens perigosos dos itens comuns"
   ],
-  "a": 1,
-  "exp": "Classe C: grande quantidade de itens que representam pouco valor."
+  "a": 2,
+  "exp": "Padronizar reduz variedade e gera economia de escala. Atribuir código é codificação; descrever com precisão é especificação.",
+  "t": "1-2",
+  "dif": 2
  },
  {
-  "q": "A conferência qualitativa verifica:",
+  "q": "A atribuição de um código único a cada material, que pode ser representado por código de barras, tem como principal vantagem:",
   "opts": [
-   "Quantidade de volumes",
-   "Se o material está conforme a especificação do pedido",
-   "O preço da nota",
-   "O endereço de entrega"
+   "aumentar o estoque de segurança de todos os itens",
+   "identificar o item sem depender de nomes diferentes, evitando erros e duplicidade",
+   "dispensar a pesquisa de preços na compra",
+   "transformar material de consumo em permanente"
   ],
   "a": 1,
-  "exp": "A conferência qualitativa confere qualidade e especificação; a quantitativa, a quantidade."
+  "exp": "A codificação identifica pelo código, e não pelo nome, e evita que o mesmo item seja registrado várias vezes. Ela não altera estoque nem natureza do material.",
+  "t": "1-2",
+  "dif": 1
+ },
+ {
+  "q": "Quanto à demanda, um material que é comprado apenas quando surge uma necessidade eventual, como uma peça rara de equipamento, é classificado como material:",
+  "opts": [
+   "de estoque, de uso regular",
+   "de classe A, por ser raro",
+   "de consumo imediato, por ser perecível",
+   "de não estoque, adquirido sob demanda"
+  ],
+  "a": 3,
+  "exp": "Material de estoque tem uso regular e é mantido no almoxarifado; o de não estoque é comprado sob demanda, quando a necessidade aparece.",
+  "t": "1-2",
+  "dif": 1
+ },
+ {
+  "q": "Em um almoxarifado, o consumo médio de um item é de 15 unidades por dia, o tempo de reposição é de 12 dias e o estoque de segurança é de 80 unidades. O ponto de pedido é de:",
+  "opts": [
+   "180 unidades",
+   "95 unidades",
+   "340 unidades",
+   "260 unidades"
+  ],
+  "a": 3,
+  "exp": "PP = C × TR + Es = 15 × 12 + 80 = 180 + 80 = 260. A armadilha é esquecer de somar o estoque de segurança (180).",
+  "t": "3",
+  "dif": 1
+ },
+ {
+  "q": "Um item tem estoque de segurança de 50 unidades e lote de compra de 400 unidades. O estoque máximo é de:",
+  "opts": [
+   "350 unidades",
+   "200 unidades",
+   "450 unidades",
+   "400 unidades"
+  ],
+  "a": 2,
+  "exp": "Emáx = Es + LC = 50 + 400 = 450. Confundir com o ponto de pedido ou subtrair o estoque mínimo são erros comuns.",
+  "t": "3",
+  "dif": 2
+ },
+ {
+  "q": "Considere estoque de segurança de 60 unidades e lote de compra de 500 unidades, com consumo constante. O estoque médio é de:",
+  "opts": [
+   "560 unidades",
+   "310 unidades",
+   "250 unidades",
+   "280 unidades"
+  ],
+  "a": 1,
+  "exp": "Estoque médio = Es + LC ÷ 2 = 60 + 250 = 310; confere com (60 + 560) ÷ 2 = 310. A armadilha é usar só o lote dividido por dois ou somar sem dividir.",
+  "t": "3",
+  "dif": 3
+ },
+ {
+  "q": "A demanda anual de um item é de 1.800 unidades, o custo de cada pedido é de R$ 100 e o custo de manter uma unidade em estoque por ano é de R$ 4. O lote econômico de compra, pela fórmula LEC = raiz de (2 × D × S ÷ H), é de:",
+  "opts": [
+   "90 unidades",
+   "600 unidades",
+   "450 unidades",
+   "300 unidades"
+  ],
+  "a": 3,
+  "exp": "2 × 1.800 × 100 ÷ 4 = 90.000, cuja raiz quadrada é 300. A armadilha é esquecer a raiz (90.000) ou trocar S e H.",
+  "t": "3",
+  "dif": 3
+ },
+ {
+  "q": "O consumo de um item em um ano foi de 3.600 unidades e o estoque médio foi de 450 unidades. O giro do estoque nesse período foi de:",
+  "opts": [
+   "8 vezes",
+   "0,125 vez",
+   "12 vezes",
+   "3.150 vezes"
+  ],
+  "a": 0,
+  "exp": "Giro = consumo ÷ estoque médio = 3.600 ÷ 450 = 8. Inverter a divisão dá 0,125, erro típico.",
+  "t": "3",
+  "dif": 2
+ },
+ {
+  "q": "Um almoxarifado tem 900 unidades em estoque, e o consumo médio é de 30 unidades por dia. A cobertura do estoque é de:",
+  "opts": [
+   "27.000 dias",
+   "30 dias",
+   "3 dias",
+   "870 dias"
+  ],
+  "a": 1,
+  "exp": "Cobertura = estoque ÷ consumo médio = 900 ÷ 30 = 30 dias. Multiplicar em vez de dividir é a armadilha.",
+  "t": "3",
+  "dif": 1
+ },
+ {
+  "q": "Um almoxarifado recebeu 200 unidades a R$ 5,00 e, depois, 100 unidades a R$ 8,00. Saíram 250 unidades. Pelo método PEPS, o custo da saída e o valor do estoque final são, respectivamente:",
+  "opts": [
+   "R$ 1.550,00 e R$ 250,00",
+   "R$ 1.400,00 e R$ 400,00",
+   "R$ 1.450,00 e R$ 350,00",
+   "R$ 1.400,00 e R$ 250,00"
+  ],
+  "a": 1,
+  "exp": "No PEPS sai primeiro o que entrou primeiro: 200 × 5 + 50 × 8 = 1.400. Sobram 50 × 8 = 400, os preços mais recentes. Quem aplica a lógica do último que entra obtém 1.550.",
+  "t": "3",
+  "dif": 2
+ },
+ {
+  "q": "Com os mesmos dados (200 unidades a R$ 5,00 e depois 100 unidades a R$ 8,00, com saída de 250 unidades), pelo método UEPS o custo da saída é de:",
+  "opts": [
+   "R$ 1.400,00",
+   "R$ 1.450,00",
+   "R$ 1.250,00",
+   "R$ 1.550,00"
+  ],
+  "a": 3,
+  "exp": "No UEPS sai primeiro o último que entrou: 100 × 8 + 150 × 5 = 800 + 750 = 1.550. Com preços subindo, o UEPS tem maior custo de saída que o PEPS (1.400).",
+  "t": "3",
+  "dif": 3
+ },
+ {
+  "q": "Uma empresa tem em estoque 200 unidades a R$ 5,00 e 300 unidades a R$ 10,00. Pelo custo médio ponderado, o custo de uma saída de 100 unidades é de:",
+  "opts": [
+   "R$ 800,00",
+   "R$ 500,00",
+   "R$ 750,00",
+   "R$ 1.000,00"
+  ],
+  "a": 0,
+  "exp": "Custo total = 200 × 5 + 300 × 10 = 4.000; custo médio = 4.000 ÷ 500 = 8. Saída = 100 × 8 = 800. A média simples dos preços (7,50) é a armadilha.",
+  "t": "3",
+  "dif": 3
+ },
+ {
+  "q": "O consumo médio de um item é de 25 unidades por dia. Admite-se um atraso de até 6 dias na entrega. O estoque de segurança, calculado por consumo médio × tempo de atraso tolerado, é de:",
+  "opts": [
+   "31 unidades",
+   "19 unidades",
+   "150 unidades",
+   "625 unidades"
+  ],
+  "a": 2,
+  "exp": "Es = 25 × 6 = 150. Somar ou subtrair os números em vez de multiplicar não tem sentido na fórmula.",
+  "t": "3",
+  "dif": 2
+ },
+ {
+  "q": "Quanto aos métodos de avaliação de estoque, é correto afirmar que:",
+  "opts": [
+   "o PEPS não é aceito pela legislação fiscal brasileira",
+   "o UEPS é o único método aceito pela legislação fiscal",
+   "o UEPS não é aceito pela legislação fiscal brasileira, enquanto o PEPS e o custo médio são aceitos",
+   "nenhum dos três métodos é aceito pela legislação fiscal"
+  ],
+  "a": 2,
+  "exp": "O UEPS (LIFO) não é aceito; PEPS e custo médio ponderado são aceitos. A armadilha é trocar PEPS por UEPS.",
+  "t": "3",
+  "dif": 1
+ },
+ {
+  "q": "Sobre o inventário rotativo (cíclico), assinale a afirmativa correta.",
+  "opts": [
+   "Conta todos os itens em data única do ano, com o almoxarifado parado.",
+   "Conta apenas os itens de classe C, que são a maioria.",
+   "É realizado somente quando há suspeita de desvio de material.",
+   "Conta partes do estoque ao longo do ano, sem parar a operação, e conta mais vezes os itens de classe A."
+  ],
+  "a": 3,
+  "exp": "O rotativo conta por partes e dá mais frequência aos itens A, de maior valor. A contagem geral de todos os itens em data definida é o inventário geral (periódico).",
+  "t": "3",
+  "dif": 3
+ },
+ {
+  "q": "Em um setor, o material só é recebido no momento em que vai ser usado, mantendo o estoque próximo de zero, o que exige fornecedores muito confiáveis. Esse sistema é conhecido como:",
+  "opts": [
+   "just in time",
+   "lote econômico de compra",
+   "inventário rotativo",
+   "avaliação por custo médio"
+  ],
+  "a": 0,
+  "exp": "O JIT reduz o estoque a quase zero e depende da pontualidade do fornecedor. Kanban é o sistema de cartões que sinaliza a reposição; o LEC calcula a quantidade por pedido.",
+  "t": "3",
+  "dif": 2
+ },
+ {
+  "q": "Para a aquisição de bens e serviços comuns, cujo padrão de desempenho pode ser definido no edital por especificações usuais de mercado, a modalidade de licitação da Lei 14.133/2021 é o:",
+  "opts": [
+   "leilão",
+   "concurso",
+   "pregão",
+   "diálogo competitivo"
+  ],
+  "a": 2,
+  "exp": "Pregão é a modalidade para bens e serviços comuns. Leilão serve para vender bens e concurso escolhe trabalho técnico, científico ou artístico.",
+  "t": "4-6",
+  "dif": 1
+ },
+ {
+  "q": "Para a venda de bens da Administração, como mobiliário inservível, a Lei 14.133/2021 prevê a modalidade de:",
+  "opts": [
+   "pregão",
+   "leilão",
+   "concorrência",
+   "concurso"
+  ],
+  "a": 1,
+  "exp": "Leilão é a modalidade de alienação (venda) de bens. A armadilha é pensar que pregão serve para vender; ele serve para comprar bens e serviços comuns.",
+  "t": "4-6",
+  "dif": 1
+ },
+ {
+  "q": "Entre as modalidades de licitação previstas na Lei 14.133/2021 NÃO se encontra:",
+  "opts": [
+   "convite",
+   "concorrência",
+   "diálogo competitivo",
+   "concurso"
+  ],
+  "a": 0,
+  "exp": "Convite e tomada de preços eram da Lei 8.666/1993 e deixaram de existir. As modalidades atuais são pregão, concorrência, concurso, leilão e diálogo competitivo.",
+  "t": "4-6",
+  "dif": 2
+ },
+ {
+  "q": "Um órgão contrata, sem licitação, uma empresa que é a única fornecedora exclusiva do equipamento de que precisa, pois a competição é inviável. Essa hipótese é de:",
+  "opts": [
+   "inexigibilidade de licitação",
+   "dispensa de licitação",
+   "pregão eletrônico",
+   "concurso público"
+  ],
+  "a": 0,
+  "exp": "Na inexigibilidade a competição é inviável, como na exclusividade do fornecedor. Na dispensa a licitação seria possível, mas a lei a dispensa (valor baixo, emergência).",
+  "t": "4-6",
+  "dif": 2
+ },
+ {
+  "q": "Sobre o sistema de registro de preços, é correto afirmar que:",
+  "opts": [
+   "a Administração fica obrigada a comprar toda a quantidade registrada",
+   "só pode ser usado para venda de bens inservíveis",
+   "os preços ficam registrados em ata, mas a Administração não é obrigada a comprar a quantidade estimada",
+   "dispensa qualquer procedimento prévio de seleção de fornecedores"
+  ],
+  "a": 2,
+  "exp": "No registro de preços o fornecedor mantém o preço durante a vigência da ata e a Administração contrata conforme a necessidade, sem obrigação de comprar tudo; é útil quando a demanda é incerta.",
+  "t": "4-6",
+  "dif": 2
+ },
+ {
+  "q": "A pesquisa de preços é etapa do planejamento da contratação. Para estimar o valor com segurança, ela deve:",
+  "opts": [
+   "depender de uma única cotação do fornecedor preferido",
+   "usar várias fontes, como painéis de preços, contratações similares e fornecedores",
+   "ser dispensada nas compras de menor valor sempre",
+   "ser feita apenas depois de assinado o contrato"
+  ],
+  "a": 1,
+  "exp": "A pesquisa deve combinar várias fontes e não pode se apoiar em uma só cotação. Ela ocorre antes da contratação, no planejamento.",
+  "t": "4-6",
+  "dif": 2
+ },
+ {
+  "q": "No governo federal, o sistema que reúne o cadastro de fornecedores e seus dados de habilitação é o:",
+  "opts": [
+   "CATMAT",
+   "CATSER",
+   "PEPS",
+   "SICAF"
+  ],
+  "a": 3,
+  "exp": "SICAF é o Sistema de Cadastramento Unificado de Fornecedores. CATMAT e CATSER são catálogos de materiais e serviços, e PEPS é método de avaliação de estoque.",
+  "t": "4-6",
+  "dif": 1
+ },
+ {
+  "q": "Sobre a compra centralizada de materiais em uma organização, é correto afirmar que sua principal vantagem é:",
+  "opts": [
+   "a maior agilidade para atender necessidades locais urgentes",
+   "a autonomia de cada unidade para escolher fornecedor",
+   "a eliminação do planejamento e da pesquisa de preços",
+   "o ganho de escala e a padronização, com tendência a menores preços"
+  ],
+  "a": 3,
+  "exp": "A compra centralizada ganha em escala e padronização. Agilidade para necessidades locais é vantagem da compra descentralizada.",
+  "t": "4-6",
+  "dif": 2
+ },
+ {
+  "q": "Observe as afirmativas sobre compras públicas na Lei 14.133/2021. I. Inexigibilidade ocorre quando a competição é inviável. II. A tomada de preços continua sendo modalidade para obras de menor valor. III. Dispensa ocorre quando a licitação seria possível, mas a lei a dispensa. Está correto o que se afirma em:",
+  "opts": [
+   "I e II, apenas",
+   "II e III, apenas",
+   "I e III, apenas",
+   "I, II e III"
+  ],
+  "a": 2,
+  "exp": "A afirmativa II é falsa: tomada de preços e convite não existem na Lei 14.133. A I e a III descrevem corretamente inexigibilidade e dispensa.",
+  "t": "4-6",
+  "dif": 3
+ },
+ {
+  "q": "No recebimento de material, a conferência que verifica se a especificação, a validade, a marca e a ausência de avarias estão de acordo com o pedido é a:",
+  "opts": [
+   "conferência quantitativa",
+   "conferência qualitativa",
+   "conferência documental",
+   "conferência de endereçamento"
+  ],
+  "a": 1,
+  "exp": "A qualitativa trata do como: especificação, validade, marca, avarias. A quantitativa conta, pesa ou mede (quanto).",
+  "t": "7-10",
+  "dif": 2
+ },
+ {
+  "q": "No almoxarifado, o cotejo documental, feito na chegada do material, consiste em comparar a nota fiscal com:",
+  "opts": [
+   "o inventário geral do ano anterior",
+   "o código de barras dos itens já estocados",
+   "a lista de materiais perigosos do setor",
+   "a nota de empenho (ou o pedido), conferindo fornecedor, item, quantidade e preço"
+  ],
+  "a": 3,
+  "exp": "A nota fiscal (do fornecedor) é confrontada com a nota de empenho (da Administração). Fornecedor, item, quantidade e preço precisam bater.",
+  "t": "7-10",
+  "dif": 2
+ },
+ {
+  "q": "Ao receber uma remessa em que veio quantidade superior à que foi pedida e empenhada, o almoxarife deve:",
+  "opts": [
+   "recusar ou devolver o excedente, recebendo apenas o contratado",
+   "receber tudo e alterar a nota de empenho",
+   "receber o excedente e reduzir o pedido seguinte",
+   "descartar o excedente sem registro"
+  ],
+  "a": 0,
+  "exp": "Quantidade a mais é recusada ou devolvida; não se altera o empenho para acomodar o excesso. Quantidade a menos é recebida com registro da falta.",
+  "t": "7-10",
+  "dif": 1
+ },
+ {
+  "q": "Para armazenar alimentos e medicamentos, que têm prazo de validade, a regra de saída mais adequada é a FEFO, na qual sai primeiro o item:",
+  "opts": [
+   "que entrou primeiro, qualquer que seja a validade",
+   "que vence primeiro",
+   "de maior valor unitário",
+   "que tem o menor giro"
+  ],
+  "a": 1,
+  "exp": "FEFO é ordem de validade; PEPS é ordem de entrada. A armadilha é confundir as duas, pois um lote que entrou depois pode vencer antes.",
+  "t": "7-10",
+  "dif": 2
+ },
+ {
+  "q": "Na armazenagem de materiais, é prática recomendada:",
+  "opts": [
+   "guardar os materiais mais pesados nas prateleiras mais altas",
+   "guardar os materiais perigosos e inflamáveis separados, em local adequado",
+   "reduzir os corredores para ampliar o espaço de estocagem",
+   "guardar os itens de maior saída nos fundos do galpão"
+  ],
+  "a": 1,
+  "exp": "Perigosos e inflamáveis ficam separados e em local adequado. Itens pesados vão embaixo, corredores devem ficar livres e os de maior saída perto da porta.",
+  "t": "7-10",
+  "dif": 2
+ },
+ {
+  "q": "No endereçamento do almoxarifado, quando o item é guardado em qualquer vaga livre, com apoio de sistema para registrar onde foi colocado, tem-se o endereçamento:",
+  "opts": [
+   "fixo",
+   "por validade (FEFO)",
+   "por criticidade (XYZ)",
+   "livre (aleatório)"
+  ],
+  "a": 3,
+  "exp": "No endereçamento fixo o item tem sempre o mesmo lugar; no livre ele ocupa qualquer vaga disponível, e o sistema registra o endereço.",
+  "t": "7-10",
+  "dif": 3
+ },
+ {
+  "q": "Na Lei 14.133/2021, o recebimento definitivo do objeto contratado ocorre:",
+  "opts": [
+   "após a verificação de qualidade e quantidade e a emissão do aceite, por servidor ou comissão",
+   "logo após a entrega, apenas com a assinatura do transportador",
+   "antes da entrega, com base na nota de empenho",
+   "só depois de transcorrido o prazo de validade do material"
+  ],
+  "a": 0,
+  "exp": "O provisório é a verificação inicial logo após a entrega; o definitivo só vem depois de conferidas qualidade e quantidade e dado o aceite. O recebimento não afasta a responsabilidade do contratado por vícios posteriores.",
+  "t": "7-10",
+  "dif": 3
+ },
+ {
+  "q": "Na sequência dos estágios da despesa pública, a verificação de que o credor cumpriu sua obrigação, na qual entram a nota fiscal e o recebimento do material, corresponde à:",
+  "opts": [
+   "reserva da dotação, que é o empenho",
+   "autorização de saída do recurso, que é o pagamento",
+   "liquidação",
+   "especificação do item, que é a catalogação"
+  ],
+  "a": 2,
+  "exp": "A ordem é empenho, liquidação e pagamento. O empenho reserva a dotação e cria a obrigação; a liquidação confere a entrega (nota fiscal e recebimento); o pagamento vem por último.",
+  "t": "7-10",
+  "dif": 3
  }
 ]

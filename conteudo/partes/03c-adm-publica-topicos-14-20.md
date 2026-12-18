@@ -29,7 +29,7 @@ São os bens do domínio nacional pertencentes a pessoas jurídicas de direito p
 - **Desafetação:** o bem deixa de ter destinação pública (por lei ou ato administrativo) e vira dominical. Só depois disso pode ser alienado (arts. 100 e 101).
 - **Não sujeitos a usucapião** (art. 102), **impenhoráveis** (a cobrança contra o poder público segue o regime de precatórios) e, em regra, **não podem ser oferecidos em garantia** (hipoteca, penhor).
 - O uso comum pode ser gratuito ou **retribuído** (pago), conforme a lei da entidade (art. 103). Exemplo: pedágio, estacionamento rotativo.
-- **Alienação** (Lei 14.133, art. 76): imóvel da administração direta, autárquica e fundacional exige **autorização legislativa**, avaliação prévia e, em regra, licitação na modalidade **leilão**. Móvel exige avaliação e licitação, também com **hipóteses de dispensa** (doação, permuta e outras; confira no texto da lei).
+- **Alienação** (Lei 14.133, art. 76): imóvel da administração direta, autárquica e fundacional exige **autorização legislativa**, avaliação prévia e licitação na modalidade **leilão**. Móvel exige avaliação e licitação. Nos dois casos há **hipóteses de dispensa** (doação, permuta e outras; confira no texto da lei).
 
 > **Pegadinha:** "Bem público de uso especial pode ser vendido a qualquer momento." Errado. Enquanto afetado, é inalienável. Antes é preciso **desafetar**.
 
@@ -38,7 +38,7 @@ São os bens do domínio nacional pertencentes a pessoas jurídicas de direito p
 - **Inventário:** conferência física e contábil dos bens. Tipos usuais: **inicial** (primeiro registro), **anual** (fechamento do exercício), de **transferência de responsabilidade** (quando muda o responsável pela unidade), de **extinção ou transformação** do órgão e **eventual** (feito a qualquer tempo, por necessidade).
 - **Termo de responsabilidade:** o servidor que recebe o bem assina e **responde** pela guarda e pelo uso. Se o bem some por culpa, pode ser **responsabilizado** (reposição e sanções).
 - **Baixa:** retirada do bem do patrimônio (doação, venda, inservibilidade, furto, perda). Exige **processo** e registro.
-- **Classificação de bens móveis para desfazimento** (Decreto 9.373/2018, confira): **ocioso** (sem uso, mas utilizável), **recuperável** (conserto custa até certo limite do valor), **antieconômico** (manutenção cara ou obsoleto) e **irrecuperável** (sem uso possível). Formas de destino: venda, **cessão**, **doação**, **permuta** e inutilização ou abandono, como última opção.
+- **Classificação de bens móveis para desfazimento** (na administração federal, o Decreto 9.373/2018; confira se está vigente): **ocioso** (sem uso, mas utilizável), **recuperável** (o conserto custa até certo limite do valor do bem), **antieconômico** (manutenção cara ou obsoleto) e **irrecuperável** (sem uso possível). Destinos possíveis: venda, **cessão**, **doação**, **permuta**; inutilização ou abandono só em último caso.
 - **Depreciação:** perda de valor do bem pelo uso, desgaste ou obsolescência, **registrada na contabilidade** ao longo da vida útil (método das quotas constantes é o mais comum). **Reavaliação** atualiza o valor; **redução ao valor recuperável** registra perdas maiores.
 - Imóveis da **União** são cadastrados e geridos pela **SPU** (Secretaria do Patrimônio da União).
 
@@ -46,7 +46,7 @@ São os bens do domínio nacional pertencentes a pessoas jurídicas de direito p
 
 > **Cai em prova:** diferença consumo × permanente (**2 anos**); os três tipos de bem público; **inalienabilidade enquanto afetado**; **usucapião proibido**; o que é inventário, baixa, termo de responsabilidade e depreciação.
 
-> **Macete:** "**C**omum e **E**special são **E**ngessados (inalienáveis); **D**ominical é **D**isponível".
+> **Macete:** uso comum e uso especial = bens **afetados** (inalienáveis); **dominical** = **disponível** para venda.
 
 ---
 
@@ -69,14 +69,14 @@ Programa do MMA que orienta órgãos de todos os Poderes e esferas a incorporar 
 | **Contratações públicas sustentáveis** | Critérios ambientais em compras e serviços |
 | **Construções sustentáveis** | Reformas e obras com eficiência energética e uso de água |
 
-> **Atenção:** o eixo de compras se chama **contratações públicas sustentáveis** (antes aparecia como "compras e licitações sustentáveis"); a prova pode usar qualquer das formas. Fique com a ideia, não com a palavra exata.
+> **Atenção:** o eixo de compras se chama **contratações públicas sustentáveis**; materiais antigos o chamam de "licitações sustentáveis" e listam só cinco eixos (sem "construções sustentáveis"). Fique com a ideia, não com a palavra exata.
 
 #### Conceitos e normas ligados ao tema
 
 - **5 Rs:** **repensar**, **recusar**, **reduzir**, **reutilizar**, **reciclar**. Repensar e recusar vêm antes do consumo.
-- **Coleta seletiva solidária** (Decreto 5.940/2006): resíduos recicláveis descartados pelos órgãos federais são separados e destinados a **associações e cooperativas de catadores**.
+- **Coleta seletiva solidária:** na administração federal, os resíduos recicláveis descartados pelos órgãos são separados na origem e destinados a **associações e cooperativas de catadores**. Foi criada pelo Decreto 5.940/2006 (confira se está vigente: decreto posterior sobre resíduos pode tê-lo substituído).
 - **Política Nacional de Resíduos Sólidos** (Lei 12.305/2010): ordem de prioridade: **não geração, redução, reutilização, reciclagem, tratamento** dos resíduos e **disposição final ambientalmente adequada** dos rejeitos.
-- **Critérios de sustentabilidade nas contratações** (Decreto 7.746/2012): a administração federal pode exigir práticas sustentáveis (menor impacto, logística reversa, produtos reciclados, eficiência) nas compras e obras.
+- **Critérios de sustentabilidade nas contratações:** a administração federal pode exigir práticas sustentáveis (menor impacto ambiental, produtos reciclados, eficiência) nas compras e obras. Regulamentação: Decreto 7.746/2012 (confira se está vigente).
 - **Lei 14.133/2021:** **desenvolvimento nacional sustentável** é **princípio** (art. 5º) e **objetivo** (art. 11) da licitação.
 - **Tripé da sustentabilidade:** ambiental, **social** e econômico.
 
@@ -90,17 +90,17 @@ Programa do MMA que orienta órgãos de todos os Poderes e esferas a incorporar 
 
 ### 16. Atendimento e Carta de Serviços
 
-> **Em 30 segundos:** A **Lei 13.460/2017** é o **Código de Defesa do Usuário do Serviço Público**: fixa direitos e deveres do usuário, manda divulgar a **Carta de Serviços ao Usuário**, cria **ouvidorias** (resposta conclusiva em **30 dias**, prorrogável **uma vez**) e **conselhos de usuários**, e exige **avaliação continuada**. O **Decreto 9.094/2017** simplifica o atendimento (sem firma reconhecida, sem autenticação de cópia).
+> **Em 30 segundos:** A **Lei 13.460/2017** é conhecida como **Código de Defesa do Usuário do Serviço Público**: fixa direitos e deveres do usuário, manda divulgar a **Carta de Serviços ao Usuário**, cria **ouvidorias** (resposta conclusiva em **30 dias**, prorrogável **uma vez**) e **conselhos de usuários**, e exige **avaliação continuada**. O **Decreto 9.094/2017** simplifica o atendimento (sem firma reconhecida, sem autenticação de cópia).
 
 #### Alcance da Lei 13.460/2017
 
-Aplica-se à administração direta, indireta e fundacional de **todos os entes** (União, estados, DF e municípios) e, **subsidiariamente**, a serviços públicos prestados por **particulares** (concessionárias, por exemplo). Não afasta o CDC, a LAI e o Marco Civil da Internet, quando cabíveis.
+Aplica-se à administração pública **direta e indireta** de **todos os entes** (União, estados, DF e municípios) e, **subsidiariamente**, a serviços públicos prestados por **particulares** (concessionárias, por exemplo). Não afasta normas específicas do setor nem o **CDC**, quando houver relação de consumo.
 
 #### Diretrizes do atendimento (art. 5º)
 
 - **Urbanidade, respeito, acessibilidade e cortesia**.
 - **Presunção de boa-fé** do usuário.
-- Atendimento por **ordem de chegada**, ressalvadas **urgência**, **agendamento** e as **prioridades legais**: pessoas com deficiência, idosos, gestantes, lactantes e pessoas com crianças de colo.
+- Atendimento por **ordem de chegada**, ressalvados os casos de **urgência** e as **prioridades previstas em lei** (veja a Atenção abaixo).
 - **Igualdade** de tratamento, sem discriminação.
 - Cumprimento de **prazos** e de **horários** divulgados.
 - Autenticação de documento **pelo próprio agente**, à vista do original; **proibido** exigir reconhecimento de firma, **salvo dúvida de autenticidade**.
@@ -109,13 +109,13 @@ Aplica-se à administração direta, indireta e fundacional de **todos os entes*
 #### Direitos básicos e deveres do usuário
 
 - **Direitos (art. 6º):** participar do acompanhamento e da avaliação do serviço; escolher o serviço com **liberdade**; **acessar informações** claras; ter **dados pessoais protegidos**; atuação integrada dos órgãos; **comunicação prévia** de suspensão do serviço.
-- **Deveres (art. 8º):** usar o serviço **adequadamente**, com **urbanidade e boa-fé**; prestar informações **verdadeiras e pertinentes**; **colaborar** com a prestação; **preservar** os bens públicos usados no serviço.
+- **Deveres (art. 8º):** usar o serviço **adequadamente**, com **urbanidade e boa-fé**; prestar as informações **pertinentes** quando solicitadas; **colaborar** com a prestação; **preservar** os bens públicos usados no serviço.
 
 > **Pegadinha:** o usuário tem **dever** de agir com boa-fé e de preservar bens públicos. "O usuário só tem direitos" é errado.
 
 #### Carta de Serviços ao Usuário
 
-Divulgada (no site do órgão, por exemplo) e **atualizada periodicamente**. Informa de forma clara:
+Prevista no **art. 7º**. Divulgada no site do órgão e **atualizada periodicamente**. Informa de forma clara:
 
 - os **serviços oferecidos**;
 - **requisitos e documentos** necessários;
@@ -128,22 +128,22 @@ Divulgada (no site do órgão, por exemplo) e **atualizada periodicamente**. Inf
 - O usuário pode apresentar **manifestação** (reclamação, sugestão, elogio, denúncia, solicitação). A identificação do requerente é exigida, mas **não se pode exigir o motivo** da manifestação.
 - A **ouvidoria** recebe, analisa e encaminha as manifestações, propõe melhorias e pode promover **mediação e conciliação**.
 - Resposta **conclusiva em 30 dias**, prorrogável **uma única vez**, por igual período, mediante justificativa (art. 16).
-- **Conselhos de usuários:** órgãos consultivos, de acompanhamento e fiscalização do serviço.
-- **Avaliação continuada** dos serviços (satisfação, qualidade, cumprimento dos compromissos), em geral feita **pelo menos uma vez por ano**; resultados são divulgados.
+- **Conselhos de usuários:** órgãos **consultivos**, que acompanham e avaliam a prestação do serviço e propõem melhorias.
+- **Avaliação continuada** dos serviços (satisfação, qualidade, cumprimento dos compromissos), com pesquisa de satisfação; a periodicidade mínima é anual (confira no art. 23); resultados são divulgados.
 
 #### Simplificação: Decreto 9.094/2017 e Lei 13.726/2018
 
 - **Dispensa** de reconhecimento de firma e de autenticação de cópia (o servidor confere com o original).
-- Vedado exigir **prova de fato já comprovado** em base de dados do governo ou documento já apresentado.
-- A **Lei 13.726/2018** (racionalização de atos e procedimentos) reforça a dispensa de firma e cópia autenticada e criou o **Selo de Desburocratização**.
+- Vedado exigir **prova de fato já comprovado** em documento já apresentado ou em base de dados do governo.
+- A **Lei 13.726/2018** (racionalização de atos e procedimentos) reforça a dispensa de firma e de cópia autenticada e criou o **Selo de Desburocratização e Simplificação**.
 
-> **Atenção:** **prioridade legal** de atendimento está na **Lei 10.048/2000** (idosos 60+, gestantes, lactantes, pessoas com deficiência, pessoas com crianças de colo). Dentro dos idosos, os **80 anos ou mais** têm prioridade especial (Estatuto da Pessoa Idosa).
+> **Atenção:** a **prioridade legal** de atendimento está na **Lei 10.048/2000**: pessoas com deficiência, idosos (60 anos ou mais), gestantes, lactantes e pessoas com crianças de colo, entre outras que leis recentes acrescentaram (confira na lei). Entre os idosos, os de **80 anos ou mais** têm prioridade especial (Estatuto da Pessoa Idosa).
 
 > **Cai em prova:** prazo da ouvidoria (**30 dias**, prorrogável **1 vez**); conteúdo da Carta de Serviços; presunção de boa-fé; fim da exigência de firma reconhecida; **ordem de chegada** com ressalvas; deveres do usuário.
 
 > **Macete:** ouvidoria: "**30 + 30**" no máximo, com justificativa.
 
-Veja também **Atendimento ao Público** (matéria específica).
+Veja também **Atendimento** (matéria específica).
 
 ---
 
@@ -175,7 +175,7 @@ Também se citam **autenticidade** (origem confiável) e **irretratabilidade** o
 
 #### Ameaças comuns
 
-- **Engenharia social:** enganar a pessoa (telefone, mensagem) para obter senha ou acesso. É a porta de entrada mais frequente porque atinge o **fator humano**.
+- **Engenharia social:** enganar a pessoa (telefone, mensagem) para obter senha ou acesso. Atinge o **fator humano**, geralmente o elo mais fraco.
 - **Phishing:** mensagem falsa que imita banco, órgão ou chefe para roubar dados.
 - **Malware** (vírus, ransomware): ransomware sequestra arquivos e pede resgate.
 
@@ -195,43 +195,44 @@ Também se citam **autenticidade** (origem confiável) e **irretratabilidade** o
 
 ### 18. Redação oficial
 
-> **Em 30 segundos:** Conteúdo igual ao de **Língua Portuguesa, item 11** (que aparece duas vezes no edital, vale revisar). Redação oficial é **impessoal, formal, clara, concisa e padronizada**. Pelo **Manual de Redação da Presidência (3ª edição)**, aviso e memorando seguem o **padrão ofício**. Tratamento: **3ª pessoa**.
+> **Em 30 segundos:** Mesmo tema de **Língua Portuguesa, item 11** (aparece duas vezes no edital; vale revisar lá). Redação oficial é **impessoal, formal, clara, concisa e padronizada**. Pelo **Manual de Redação da Presidência (3ª edição)**, aviso, ofício e memorando seguem o **padrão ofício** (mesma diagramação). Tratamento na **3ª pessoa**.
 
-Aqui só o essencial. Os detalhes (partes do documento, tipos, regras de pontuação) estão no item de Português.
+Aqui só o essencial. Partes do documento, tipos e pontuação estão no item de Português.
 
 #### Atributos (características)
 
-- **Impessoalidade:** o texto não expressa opinião nem simpatia pessoal; fala em nome do **órgão**, para o **interesse público**.
+- **Impessoalidade:** sem opinião ou simpatia pessoal; fala em nome do **órgão**, para o **interesse público**.
 - **Formalidade e padronização:** norma culta, sem gírias, com formato uniforme.
 - **Clareza e concisão:** dizer o necessário com poucas palavras, sem ambiguidade.
 - **Coesão e coerência:** ligação entre as ideias e sentido lógico.
 
-#### Documentos e padrões
+#### Documentos
 
 | Documento | Para que serve |
 |---|---|
-| **Ofício** | Comunicação externa e, no padrão atual, também **entre unidades do mesmo órgão** (absorveu aviso e memorando) |
+| **Ofício** | Comunicação oficial, em geral **externa** (padrão ofício) |
+| **Memorando** | Comunicação **entre unidades** do mesmo órgão (padrão ofício) |
 | **Requerimento** | Pedido dirigido a uma autoridade |
 | **Ata** | Registro de reunião |
-| **Portaria, Decreto** | Atos normativos ou administrativos |
+| **Portaria, decreto** | Atos administrativos ou normativos |
 
 #### Fecho e tratamento
 
-- **Fechos:** "**Respeitosamente**" para autoridades **superiores**; "**Atenciosamente**" para **mesma hierarquia ou inferior** (padrão do item de Português; confira o texto do edital).
-- **Pronomes de tratamento:** **Vossa Excelência** (autoridades como ministros, deputados, juízes), **Vossa Senhoria** (demais autoridades e particulares), **Vossa Magnificência** (**reitores** de universidades).
-- Concordância na **3ª pessoa**; exemplo: "**Vossa Excelência** fez **seu** pedido", não "vosso pedido". O pronome é usado para **falar com** a pessoa; **Sua** Excelência é usado para **falar sobre** ela.
+- **Fechos** (como no item de Português): "**Respeitosamente**" para autoridades **superiores**; "**Atenciosamente**" para **mesma hierarquia ou inferior**. A 3ª edição do Manual pode ter simplificado os fechos (confira no Manual); em prova, siga o enunciado.
+- **Vossa Excelência**: altas autoridades (ministros, deputados, juízes). **Vossa Senhoria**: demais autoridades e particulares. **Vossa Magnificência**: **reitores** de universidades.
+- Concordância na **3ª pessoa**: "**Vossa Excelência** fez **seu** pedido", não "vosso pedido". O pronome serve para **falar com** a pessoa; **Sua** Excelência, para **falar sobre** ela.
 - **Doutor** não é pronome de tratamento: é título acadêmico.
-- O **Decreto 9.758/2019** padroniza o tratamento nas comunicações do governo federal (forma simples "Senhor/Senhora" mais o cargo); a prova pode seguir ou o Manual ou esta norma, então leia o enunciado.
+- O **Decreto 9.758/2019** simplificou o tratamento na administração federal (forma "Senhor/Senhora" mais o cargo). Se o enunciado citar o decreto, ele manda; se citar o Manual, siga o Manual.
 
-> **Pegadinha:** "Aviso e memorando continuam como documentos distintos no Manual atual". Errado (3ª edição): passaram ao **padrão ofício**.
+> **Pegadinha:** "Aviso, ofício e memorando têm formatos diferentes." Errado no Manual atual: têm o **mesmo formato** (padrão ofício); o que muda é quem emite e a quem se dirige.
 
-> **Cai em prova:** vocativo e pronome adequados ao cargo (reitor = **Vossa Magnificência**); fecho conforme a hierarquia; 3ª pessoa; atributos; padrão ofício.
+> **Cai em prova:** pronome adequado ao cargo (reitor = **Vossa Magnificência**); fecho conforme a hierarquia; 3ª pessoa; atributos; padrão ofício.
 
 ---
 
 ### 19. Instituições Federais de Ensino Superior
 
-> **Em 30 segundos:** Universidades têm **autonomia didático-científica, administrativa e de gestão financeira e patrimonial** (**CF, art. 207**), com **indissociabilidade entre ensino, pesquisa e extensão**. Gestão **democrática** e colegiada (LDB, art. 56). Reitor nomeado pelo **Presidente da República** a partir de **lista tríplice**. Técnicos seguem o **PCCTAE (Lei 11.091/2005)**; o **Assistente em Administração** é **nível D**.
+> **Em 30 segundos:** Universidades têm **autonomia didático-científica, administrativa e de gestão financeira e patrimonial** (**CF, art. 207**), com **indissociabilidade entre ensino, pesquisa e extensão**. Gestão **democrática** e colegiada (LDB, art. 56). Reitor nomeado pelo **Presidente da República** a partir de **lista tríplice**. Técnicos seguem o **PCCTAE (Lei 11.091/2005)**; o **Assistente em Administração** é do **nível de classificação D**.
 
 #### Constituição e LDB
 
@@ -247,23 +248,23 @@ Aqui só o essencial. Os detalhes (partes do documento, tipos, regras de pontua�
 
 #### Escolha do reitor
 
-- **Lei 9.192/1995:** reitores e vice-reitores de universidades federais são **nomeados pelo Presidente da República**, escolhidos entre **professores** de nível mais elevado da carreira ou **doutores**, a partir de **lista tríplice** formada pelo **colegiado máximo** da instituição.
-- A **consulta à comunidade** é prática consolidada, mas a lista é do colegiado; o Presidente pode, pela lei, escolher **qualquer dos três**. Mandato de **quatro anos** (confira no Estatuto).
+- **Lei 9.192/1995:** reitores e vice-reitores de universidades federais são **nomeados pelo Presidente da República**, escolhidos entre **professores** dos níveis mais elevados da carreira ou **doutores**, a partir de **lista tríplice** organizada pelo **colegiado máximo** da instituição.
+- A **consulta à comunidade** é prática consolidada, mas a lista é do colegiado; o Presidente pode, pela lei, escolher **qualquer dos três**. O mandato costuma ser de **quatro anos** (confira no Estatuto).
 
 #### PCCTAE (Lei 11.091/2005)
 
 - Plano de carreira dos **cargos técnico-administrativos em educação** das IFES, servidores sob a **Lei 8.112**.
 - **Níveis de classificação:** **A, B, C, D e E**. **Assistente em Administração = nível D** (nível médio).
-- **Progressão por capacitação profissional:** passa ao **padrão de vencimento** seguinte ao obter certificação em programa de capacitação compatível com o cargo.
-- **Progressão por mérito profissional:** passa ao padrão seguinte a cada **18 meses** de efetivo exercício, desde que obtenha resultado satisfatório na **avaliação de desempenho**.
-- **Incentivo à qualificação:** **percentual** sobre o vencimento para quem tem **escolaridade superior** à exigida para o cargo.
+- **Progressão por capacitação profissional:** muda o **nível de capacitação** (dentro do mesmo cargo e nível de classificação) ao obter certificação em programa de capacitação compatível com o cargo.
+- **Progressão por mérito profissional:** muda para o **padrão de vencimento** seguinte, a cada **18 meses** de interstício, com resultado satisfatório na **avaliação de desempenho** (confira o prazo no texto da lei).
+- **Incentivo à qualificação:** **percentual** sobre o vencimento para quem tem **educação formal superior** à exigida para o cargo.
 
 | | Progressão por capacitação | Progressão por mérito | Incentivo à qualificação |
 |---|---|---|---|
 | Exige | Curso/certificação | **Avaliação de desempenho** | Titulação acima da exigida |
-| Resultado | Novo padrão de vencimento | Novo padrão de vencimento | Percentual no vencimento |
+| Resultado | Novo nível de capacitação | Novo padrão de vencimento | Percentual no vencimento |
 
-> **Atenção:** progressão **não é promoção**: é a mudança de **padrão** dentro do mesmo nível. Confirme os percentuais no texto da lei; as provas costumam cobrar o nome do instituto, não o número.
+> **Atenção:** progressão **não é promoção**: o servidor continua no mesmo cargo e nível de classificação. Confirme prazos e percentuais no texto da lei; as provas costumam cobrar o nome do instituto, não o número.
 
 #### Avaliação e planejamento
 
@@ -272,51 +273,51 @@ Aqui só o essencial. Os detalhes (partes do documento, tipos, regras de pontua�
 
 > **Cai em prova:** os três eixos da autonomia; indissociabilidade; **lista tríplice**; níveis do PCCTAE; diferença entre progressão por capacitação e por mérito; 70% docentes nos colegiados.
 
-> **Macete:** autonomia **D**idática-científica, **A**dministrativa, **G**estão financeira e patrimonial: "**DAG**".
+> **Macete:** autonomia em três dimensões: **didático-científica**, **administrativa** e de **gestão financeira e patrimonial**.
 
 ---
 
 ### 20. Estatuto e Regimento Geral da UFBA
 
-> **Em 30 segundos:** A UFBA é **autarquia federal** vinculada ao **Ministério da Educação**, com sede em **Salvador**, com **autonomia** (CF, art. 207). Estatuto e Regimento Geral organizam a **reitoria**, os **órgãos colegiados deliberativos** e as **unidades**, tudo sob gestão democrática. Os **nomes e competências exatos** devem ser lidos no documento oficial.
+> **Em 30 segundos:** A UFBA é uma **universidade federal** (autarquia, vinculada ao **Ministério da Educação**), sediada em **Salvador**, com **autonomia** (CF, art. 207). O Estatuto e o Regimento Geral organizam reitoria, colegiados e unidades, sob gestão democrática. **Nomes, competências e artigos exatos: a conferir no texto oficial.**
 
-> **Atenção:** não tenho acesso ao texto oficial do Estatuto e do Regimento Geral. Este roteiro mostra **o que costuma ser cobrado** e a lógica geral. **Confira nomes, composições, competências e artigos** no [Estatuto e Regimento Geral da UFBA](https://www.ufba.br/arquivos/estatuto-e-regimento-geral): é a fonte da prova.
+> **Atenção:** o texto oficial do Estatuto e do Regimento Geral **não foi consultado** na preparação deste material. Abaixo está só o que é **geral** e seguro, mais um roteiro do que estudar. **Nomes de conselhos, composições, competências e números de artigo: a conferir no Estatuto oficial** (procure no site da UFBA, ufba.br, ou no link indicado no edital).
 
-#### Natureza jurídica
+#### Natureza jurídica (geral)
 
-- **Autarquia federal**: pessoa jurídica de direito público, integra a administração **indireta** da União, com patrimônio e receitas próprios e **vinculada ao MEC** (vinculação e supervisão, não subordinação hierárquica).
-- Criada em **1946**; sede e foro em **Salvador**.
-- **Autonomia** didático-científica, administrativa e de gestão financeira e patrimonial, na forma da CF (art. 207) e da LDB.
+- **Autarquia federal**: pessoa jurídica de direito público da administração **indireta** da União, com patrimônio e receitas próprios, **vinculada ao MEC** (vinculação e supervisão, não subordinação hierárquica).
+- Sede em **Salvador**.
+- **Autonomia** didático-científica, administrativa e de gestão financeira e patrimonial (CF, art. 207; LDB, art. 53), com indissociabilidade entre ensino, pesquisa e extensão e gestão democrática (veja o item 19).
 
 #### Estatuto e Regimento Geral
 
-- **Estatuto:** norma básica: finalidades, princípios, estrutura, órgãos.
-- **Regimento Geral:** detalha o funcionamento, normas de ensino, pesquisa, extensão, vida acadêmica e disciplina. Ambos obedecem à **Constituição, à LDB e às leis federais**.
-- Além deles, os **regimentos internos** de cada unidade e **resoluções** dos conselhos.
+- **Estatuto:** norma básica da universidade (finalidades, princípios, estrutura, órgãos).
+- **Regimento Geral:** detalha o funcionamento (ensino, pesquisa, extensão, vida acadêmica, disciplina).
+- Ambos obedecem à **Constituição, à LDB e às leis federais**. Unidades e conselhos ainda têm regimentos e resoluções próprios.
 
-#### Estrutura (visão geral)
+#### Estrutura (visão geral; nomes a conferir)
 
-- **Reitoria:** órgão **executivo** superior, dirigido pelo **reitor**, com **vice-reitor** e **pró-reitorias** (ensino, pesquisa, extensão, administração, gestão de pessoas e outras).
-- **Órgãos colegiados deliberativos** superiores: em geral o **Conselho Universitário (CONSUNI)** é o órgão máximo; há conselhos acadêmicos de ensino e de pesquisa e extensão, e um **conselho de curadores** de fiscalização financeira (nomes a conferir).
-- **Unidades universitárias:** faculdades, escolas e institutos, com **departamentos** e **colegiados de curso**.
-- **Órgãos suplementares:** apoiam as atividades (bibliotecas, museus, editora, hospital universitário, núcleos).
+- **Reitoria:** órgão **executivo**, dirigido pelo **reitor**, com **vice-reitor** e **pró-reitorias**.
+- **Conselhos (colegiados deliberativos):** em universidades federais há um **conselho superior** (em geral chamado Conselho Universitário), conselhos acadêmicos e um conselho de fiscalização financeira. **Quais existem na UFBA, como se chamam e o que decidem: a conferir no Estatuto oficial.**
+- **Unidades universitárias:** faculdades, escolas e institutos, com departamentos e colegiados de curso (a conferir).
+- **Órgãos suplementares:** apoiam as atividades (por exemplo, bibliotecas, museus, hospital universitário; a conferir).
 
 #### O que estudar no documento oficial
 
-- **Princípios** e finalidades da universidade (ensino, pesquisa, extensão; gestão democrática; gratuidade).
-- Quem **decide o quê**: competências do reitor, do Conselho Universitário e dos demais conselhos.
-- **Composição** dos colegiados e proporção de representantes (docentes, técnicos, estudantes).
+- **Princípios** e finalidades da universidade.
+- Quem **decide o quê**: competências do reitor e de cada conselho.
+- **Composição** dos colegiados e proporção de docentes, técnicos e estudantes (lembre: docentes têm **70%** dos assentos, LDB art. 56).
 - **Escolha** de reitor e de dirigentes de unidade.
 - **Estrutura** das unidades e dos órgãos suplementares.
 
 > **Pegadinha:** trocar **órgão executivo** (reitoria) por **órgão deliberativo** (conselho). O reitor **executa**; o conselho **delibera**.
 
-> **Cai em prova:** natureza de **autarquia** vinculada ao MEC; princípios; diferença entre estatuto e regimento; qual órgão é máximo; quem preside o conselho universitário (confira no Estatuto).
+> **Cai em prova:** natureza de **autarquia** vinculada ao MEC; princípios; diferença entre estatuto e regimento; qual órgão é máximo e quem o preside (confira no Estatuto).
 
 > **Revisão rápida:**
 >
 > - Autarquia federal, vinculada ao MEC, sede em Salvador.
-> - Autonomia de três dimensões (CF 207).
-> - Reitoria é executiva; conselhos são deliberativos.
+> - Autonomia em três dimensões (CF 207).
+> - Reitoria executa; conselhos deliberam.
 > - Unidades (faculdades, escolas, institutos) e órgãos suplementares.
 > - Nomes e competências: **ler o Estatuto oficial**.

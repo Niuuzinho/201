@@ -1,0 +1,227 @@
+[
+ {
+  "f": "Qual a diferença entre organização **formal** e **informal**?",
+  "v": "Formal: a do organograma, planejada, com cargos e regras escritas. Informal: nasce das relações pessoais e não aparece no desenho oficial.",
+  "t": "1"
+ },
+ {
+  "f": "Amplitude de controle **larga** gera estrutura...?",
+  "v": "**Achatada** (poucos níveis). Amplitude **estreita** gera estrutura **alta** (muitos níveis).",
+  "t": "1"
+ },
+ {
+  "f": "Delegação: o que se transfere?",
+  "v": "A **autoridade** para executar. A **responsabilidade final** continua com quem delegou.",
+  "t": "1"
+ },
+ {
+  "f": "Estrutura **linear**",
+  "v": "Hierarquia rígida, um só chefe por subordinado. Simples e clara, mas lenta e sobrecarrega o chefe.",
+  "t": "1"
+ },
+ {
+  "f": "Estrutura **funcional**",
+  "v": "Especialistas mandam na sua área; o subordinado recebe ordens de vários chefes. Perde a unidade de comando.",
+  "t": "1"
+ },
+ {
+  "f": "**Linha-staff**: quem faz o quê?",
+  "v": "A **linha** decide e executa. O **staff** apenas **assessora**, sem comando.",
+  "t": "1"
+ },
+ {
+  "f": "Estrutura **matricial**",
+  "v": "**Dupla subordinação**: chefe da função e chefe do projeto. Flexível, mas gera conflito de autoridade.",
+  "t": "1"
+ },
+ {
+  "f": "Quais estruturas **preservam** a unidade de comando?",
+  "v": "Linear e linha-staff. Funcional e matricial a **quebram**.",
+  "t": "1"
+ },
+ {
+  "f": "Organização **mecanicista × orgânica**",
+  "v": "Mecanicista: rígida, centralizada, para ambiente **estável**. Orgânica: flexível, descentralizada, para ambiente **instável**.",
+  "t": "1"
+ },
+ {
+  "f": "Macete da departamentalização",
+  "v": "Funcional = por **qual tarefa**; produto = por **o quê**; geográfica = por **onde**; clientela = para **quem**; processo = em **que etapa**.",
+  "t": "1"
+ },
+ {
+  "f": "As 4 funções do PODC",
+  "v": "**P**lanejamento, **O**rganização, **D**ireção, **C**ontrole. O planejamento vem **primeiro**.",
+  "t": "2"
+ },
+ {
+  "f": "Os 3 tipos de controle",
+  "v": "**Prévio** (antes da ação), **concomitante** (durante), **posterior** (depois, avalia o resultado).",
+  "t": "2"
+ },
+ {
+  "f": "Níveis de planejamento",
+  "v": "**Estratégico**: cúpula, longo prazo, organização toda. **Tático**: gerências, médio prazo, uma área. **Operacional**: execução, curto prazo, tarefa.",
+  "t": "2"
+ },
+ {
+  "f": "Missão × visão × meta",
+  "v": "Missão: razão de ser. Visão: onde se quer chegar. Meta: objetivo **quantificado e com prazo**.",
+  "t": "2"
+ },
+ {
+  "f": "SWOT: o que é interno e o que é externo?",
+  "v": "**Forças e fraquezas**: ambiente **interno**. **Oportunidades e ameaças**: ambiente **externo**.",
+  "t": "2"
+ },
+ {
+  "f": "As 4 perspectivas do **BSC** (Kaplan e Norton)",
+  "v": "Financeira, clientes, processos internos, aprendizado e crescimento.",
+  "t": "2"
+ },
+ {
+  "f": "Eficiência × eficácia × efetividade",
+  "v": "Eficiência: fazer **certo** (meios). Eficácia: atingir o **resultado** (fins). Efetividade: **mudar a realidade**, impacto duradouro.",
+  "t": "2"
+ },
+ {
+  "f": "**Taylor**",
+  "v": "Administração científica. Foco na **tarefa**; tempos e movimentos; \"uma melhor maneira\"; homem econômico.",
+  "t": "2"
+ },
+ {
+  "f": "**Fayol**",
+  "v": "Teoria clássica. Foco na **estrutura**; 14 princípios; prever, organizar, comandar, coordenar e controlar; **unidade de comando**.",
+  "t": "2"
+ },
+ {
+  "f": "**Weber**",
+  "v": "Burocracia. Formalismo, **impessoalidade**, hierarquia, regras escritas. Autoridade **racional-legal** (outras: tradicional e carismática).",
+  "t": "2"
+ },
+ {
+  "f": "**Mayo**",
+  "v": "Relações humanas. Experiência de **Hawthorne**, grupos informais, foco nas pessoas, homem social.",
+  "t": "2"
+ },
+ {
+  "f": "**Simon**",
+  "v": "Teoria das decisões. **Racionalidade limitada**: busca-se solução **satisfatória**, não ótima.",
+  "t": "2"
+ },
+ {
+  "f": "Herzberg: higiênicos × motivacionais",
+  "v": "**Higiênicos**: evitam a insatisfação. **Motivacionais**: geram satisfação.",
+  "t": "2"
+ },
+ {
+  "f": "McGregor: Teoria X × Y",
+  "v": "**X**: pessoas evitam o trabalho e exigem controle. **Y**: pessoas buscam responsabilidade.",
+  "t": "2"
+ },
+ {
+  "f": "**AS IS × TO BE**",
+  "v": "AS IS: processo **atual** (\"como é\"). TO BE: processo **futuro**, melhorado (\"como será\").",
+  "t": "3"
+ },
+ {
+  "f": "**SIPOC**",
+  "v": "**S**uppliers, **I**nputs, **P**rocess, **O**utputs, **C**ustomers: fornecedores, entradas, processo, saídas, clientes.",
+  "t": "3"
+ },
+ {
+  "f": "Tipos de processo",
+  "v": "**Finalísticos**: entregam valor ao cidadão. **De apoio**: sustentam os demais (compras, RH). **Gerenciais**: planejamento e monitoramento.",
+  "t": "3"
+ },
+ {
+  "f": "Hierarquia dos processos",
+  "v": "Macroprocesso → processo → subprocesso → atividade → tarefa.",
+  "t": "3"
+ },
+ {
+  "f": "Símbolos do fluxograma",
+  "v": "Oval: início/fim. Retângulo: atividade. **Losango**: decisão (sim/não).",
+  "t": "3"
+ },
+ {
+  "f": "Reengenharia × melhoria contínua",
+  "v": "Reengenharia (Hammer e Champy): redesenho **radical**. Melhoria contínua (Kaizen): mudanças **graduais**.",
+  "t": "3"
+ },
+ {
+  "f": "**Benchmarking**",
+  "v": "Comparar-se com as **melhores práticas**, de dentro ou de fora da organização, para aprender e melhorar.",
+  "t": "3"
+ },
+ {
+  "f": "As fases do **PDCA**",
+  "v": "**P**lan (planejar), **D**o (executar), **C**heck (verificar), **A**ct (agir: corrigir ou **padronizar**). \"A\" não é avaliar.",
+  "t": "4"
+ },
+ {
+  "f": "**Ishikawa × Pareto × 5W2H**",
+  "v": "Ishikawa: **causas** (espinha de peixe, 6M). Pareto: **prioridades** (80/20). 5W2H: **plano de ação**.",
+  "t": "4"
+ },
+ {
+  "f": "Os **6M** do Ishikawa",
+  "v": "Método, mão de obra, máquina, material, meio ambiente e medida.",
+  "t": "4"
+ },
+ {
+  "f": "Histograma × gráfico de controle × dispersão",
+  "v": "Histograma: **distribuição** dos dados. Controle: **variação no tempo**, com limites. Dispersão: **relação** entre duas variáveis.",
+  "t": "4"
+ },
+ {
+  "f": "Os **5S**",
+  "v": "Seiri (utilização), Seiton (organização), Seiso (limpeza), Seiketsu (padronização), Shitsuke (disciplina).",
+  "t": "4"
+ },
+ {
+  "f": "Matriz **GUT**",
+  "v": "**G**ravidade, **U**rgência, **T**endência. Serve para priorizar problemas.",
+  "t": "4"
+ },
+ {
+  "f": "Gurus: quem disse o quê?",
+  "v": "Deming: PDCA e 14 pontos. Juran: **adequação ao uso**. Crosby: **zero defeito**. Ishikawa: **CCQ**. Feigenbaum: **TQC**.",
+  "t": "4"
+ },
+ {
+  "f": "**ISO 9001**",
+  "v": "Norma de requisitos do **sistema de gestão da qualidade**. Certifica a **organização**, não o produto.",
+  "t": "4"
+ },
+ {
+  "f": "**Seis Sigma** e **DMAIC**",
+  "v": "Reduz variação e defeitos (3,4 por milhão). DMAIC: definir, medir, analisar, melhorar, controlar.",
+  "t": "4"
+ },
+ {
+  "f": "Projeto × operação",
+  "v": "Projeto: **temporário**, resultado **único**. Operação: contínua e repetitiva.",
+  "t": "5"
+ },
+ {
+  "f": "Os 5 grupos de processos (PMBOK 6)",
+  "v": "Iniciação, planejamento, execução, **monitoramento e controle**, encerramento. Não são fases do ciclo de vida.",
+  "t": "5"
+ },
+ {
+  "f": "Restrição tripla",
+  "v": "**Escopo, prazo e custo**, que afetam a qualidade. Mudar um afeta os outros.",
+  "t": "5"
+ },
+ {
+  "f": "EAP × Gantt × caminho crítico",
+  "v": "EAP: decompõe o **escopo** em pacotes de trabalho. Gantt: atividades em **barras no tempo**. Caminho crítico: sequência **mais longa**, folga zero.",
+  "t": "5"
+ },
+ {
+  "f": "Scrum: os papéis",
+  "v": "**Product Owner**: valor e prioridades (Product Backlog). **Scrum Master**: facilita e remove impedimentos, não é gerente. **Desenvolvedores**: constroem o incremento.",
+  "t": "5"
+ }
+]

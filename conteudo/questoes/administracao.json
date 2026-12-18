@@ -1,101 +1,522 @@
 [
  {
-  "q": "No ciclo PDCA, a letra C corresponde a:",
+  "q": "Em uma estrutura organizacional em que a hierarquia é rígida e cada servidor recebe ordens de um único chefe, a autoridade desce em linha reta do topo à base. Trata-se da estrutura:",
   "opts": [
-   "Controlar",
-   "Corrigir",
-   "Verificar (Check)",
-   "Comunicar"
+   "funcional",
+   "linear",
+   "matricial",
+   "em rede"
+  ],
+  "a": 1,
+  "exp": "Na estrutura linear há um só chefe para cada subordinado e a autoridade segue a cadeia escalar. Na funcional o subordinado pode ter vários chefes especialistas, e na matricial há dupla subordinação.",
+  "t": "1",
+  "dif": 1
+ },
+ {
+  "q": "Uma universidade organizou seus setores em Compras, Gestão de Pessoas e Finanças, agrupando as atividades pela função que cada setor exerce. O critério de departamentalização adotado foi o:",
+  "opts": [
+   "funcional",
+   "geográfico",
+   "por clientela",
+   "por processo"
+  ],
+  "a": 0,
+  "exp": "Agrupar por atividade ou função (compras, RH, finanças) é departamentalização funcional, muito comum no serviço público. A geográfica agrupa por local; a por clientela, por tipo de cliente.",
+  "t": "1",
+  "dif": 1
+ },
+ {
+  "q": "A universidade criou uma unidade administrativa completa em cada um dos seus campi, cada uma responsável pelos serviços da sua localidade. Esse agrupamento é a departamentalização:",
+  "opts": [
+   "por produto ou serviço",
+   "por clientela",
+   "por tempo (turno)",
+   "geográfica (territorial)"
+  ],
+  "a": 3,
+  "exp": "Quando o critério é a localização, a departamentalização é geográfica ou territorial. Macete: geográfica = por onde; clientela = para quem; produto = por o quê.",
+  "t": "1",
+  "dif": 2
+ },
+ {
+  "q": "A assessoria jurídica de um órgão orienta os chefes dos setores operacionais sobre questões técnicas, mas não tem poder de comando sobre eles. Essa configuração é típica da estrutura:",
+  "opts": [
+   "linear pura",
+   "por projetos",
+   "linha-staff",
+   "em rede"
   ],
   "a": 2,
-  "exp": "Plan, Do, Check, Act: planejar, executar, verificar e agir corretivamente."
+  "exp": "No linha-staff, a linha decide e executa, enquanto o staff apenas assessora, sem comandar. A armadilha é achar que o especialista do staff dá ordens à linha.",
+  "t": "1",
+  "dif": 2
  },
  {
-  "q": "A estrutura organizacional com dupla subordinação (chefe da função e chefe do projeto) é a:",
+  "q": "Um servidor responde, ao mesmo tempo, ao chefe da sua área funcional e ao gerente do projeto em que está alocado. Essa dupla subordinação caracteriza a estrutura:",
   "opts": [
-   "Linear",
-   "Matricial",
-   "Linha-staff",
-   "Em rede"
+   "linear",
+   "matricial",
+   "funcional",
+   "por projetos"
   ],
   "a": 1,
-  "exp": "Na matricial, o funcionário responde à área funcional e ao projeto ao mesmo tempo."
+  "exp": "A estrutura matricial combina função e projeto, com dupla subordinação (e risco de conflito de autoridade). Na estrutura por projetos, a equipe é temporária e se desfaz ao fim do projeto, sem essa combinação com a área funcional.",
+  "t": "1",
+  "dif": 2
  },
  {
-  "q": "O planejamento tático é feito:",
+  "q": "Quando a amplitude de controle (de comando) dos gestores é larga, ou seja, cada chefe supervisiona muitos subordinados diretamente, a estrutura tende a ser:",
   "opts": [
-   "Pela cúpula, a longo prazo",
-   "Pela gerência, a médio prazo",
-   "Pela execução, a curto prazo",
-   "Por consultores externos"
+   "achatada, com poucos níveis hierárquicos",
+   "alta, com muitos níveis hierárquicos",
+   "matricial, com dupla subordinação",
+   "informal, sem organograma"
   ],
-  "a": 1,
-  "exp": "Estratégico: cúpula, longo prazo. Tático: gerência, médio prazo. Operacional: execução, curto prazo."
+  "a": 0,
+  "exp": "Amplitude larga reduz a necessidade de níveis intermediários e gera estrutura achatada. É a amplitude estreita que produz estrutura alta.",
+  "t": "1",
+  "dif": 2
  },
  {
-  "q": "A ferramenta 5W2H serve principalmente para:",
+  "q": "Sobre estrutura e organização, assinale a alternativa INCORRETA.",
   "opts": [
-   "Mapear causas de um problema",
-   "Montar um plano de ação",
-   "Priorizar problemas pelo 80/20",
-   "Organizar o ambiente de trabalho"
+   "A organização informal nasce das relações pessoais e não aparece no organograma oficial.",
+   "No linha-staff, o staff assessora a linha, sem exercer comando sobre ela.",
+   "Na estrutura funcional, o subordinado pode receber ordens de vários chefes especialistas.",
+   "Ao delegar uma tarefa, o chefe transfere a responsabilidade final ao subordinado e deixa de responder por ela."
   ],
-  "a": 1,
-  "exp": "5W2H detalha o que, por que, onde, quando, quem, como e quanto custa: é um plano de ação."
+  "a": 3,
+  "exp": "A delegação repassa a autoridade para executar, mas a responsabilidade final continua com quem delegou. As demais afirmações estão corretas.",
+  "t": "1",
+  "dif": 3
  },
  {
-  "q": "A departamentalização por clientela agrupa as atividades:",
+  "q": "Uma organização atua em ambiente muito instável, com mudanças frequentes e necessidade de respostas rápidas. Entre os modelos abaixo, o mais adequado a esse cenário é a organização:",
   "opts": [
-   "Pela área de atividade",
-   "Pelo tipo de cliente atendido",
-   "Pelo local",
-   "Pelas etapas do processo"
-  ],
-  "a": 1,
-  "exp": "Por clientela: um departamento para cada tipo de cliente (ex.: aluno, servidor)."
- },
- {
-  "q": "Na ferramenta 5S, \"Seiso\" significa:",
-  "opts": [
-   "Descarte",
-   "Organização",
-   "Limpeza",
-   "Disciplina"
+   "mecanicista, com regras detalhadas e decisões centralizadas",
+   "burocrática, com hierarquia rígida e normas escritas",
+   "orgânica, flexível, com comunicação horizontal e decisões descentralizadas",
+   "funcional, com especialistas que mandam cada um na sua área"
   ],
   "a": 2,
-  "exp": "Seiri (descarte), Seiton (organização), Seiso (limpeza), Seiketsu (padronização), Shitsuke (disciplina)."
+  "exp": "A organização orgânica serve a ambientes instáveis; a mecanicista (burocrática) serve a ambientes estáveis. A pegadinha é trocar os dois modelos.",
+  "t": "1",
+  "dif": 3
  },
  {
-  "q": "O diagrama que organiza as causas de um problema em \"espinha de peixe\" é o de:",
+  "q": "Das quatro funções do processo administrativo (PODC), aquela que define os objetivos e o caminho para alcançá-los, sendo a primeira a ser executada, é:",
   "opts": [
-   "Pareto",
-   "Gantt",
-   "Ishikawa",
-   "PERT"
-  ],
-  "a": 2,
-  "exp": "Ishikawa (causa e efeito) organiza causas em categorias, como método e máquina."
- },
- {
-  "q": "Em gestão de projetos, o gráfico de Gantt serve para:",
-  "opts": [
-   "Mostrar causas de problemas",
-   "Visualizar o cronograma",
-   "Calcular o estoque",
-   "Mapear riscos"
+   "a organização",
+   "o planejamento",
+   "a direção",
+   "o controle"
   ],
   "a": 1,
-  "exp": "Gantt é um cronograma visual de atividades ao longo do tempo."
+  "exp": "O planejamento vem primeiro: sem objetivos definidos não há o que organizar, dirigir nem controlar. A ordem do PODC é planejar, organizar, dirigir e controlar.",
+  "t": "2",
+  "dif": 1
  },
  {
-  "q": "A teoria da burocracia, com impessoalidade, hierarquia e formalismo, é de:",
+  "q": "A expressão \"estudo de tempos e movimentos\", ligada à busca de \"uma melhor maneira\" de executar cada tarefa, está associada à teoria da administração científica, de:",
   "opts": [
    "Taylor",
    "Fayol",
    "Weber",
-   "Mayo"
+   "Simon"
+  ],
+  "a": 0,
+  "exp": "Taylor, com foco na tarefa, estudou tempos e movimentos e padronizou o trabalho. Fayol tem foco na estrutura; Weber, na burocracia; Simon, nas decisões.",
+  "t": "2",
+  "dif": 1
+ },
+ {
+  "q": "Um gerente elabora, para a sua área, um plano que desdobra as diretrizes da alta administração em objetivos de médio prazo. Esse plano pertence ao nível de planejamento:",
+  "opts": [
+   "estratégico",
+   "operacional",
+   "institucional",
+   "tático"
+  ],
+  "a": 3,
+  "exp": "O planejamento tático é feito pelas gerências, para uma área e em médio prazo. O estratégico é da cúpula e abrange a organização toda; o operacional é de curto prazo e focado em tarefas.",
+  "t": "2",
+  "dif": 2
+ },
+ {
+  "q": "Na teoria da burocracia, Max Weber defende que a organização se baseie na autoridade:",
+  "opts": [
+   "tradicional, fundada nos costumes e na herança",
+   "carismática, fundada nas qualidades pessoais do líder",
+   "racional-legal, fundada em regras escritas e cargos impessoais",
+   "informal, fundada nas amizades do grupo"
   ],
   "a": 2,
-  "exp": "Weber descreveu a burocracia. Taylor: administração científica. Fayol: administração clássica."
+  "exp": "A burocracia usa a dominação racional-legal. As formas tradicional e carismática também foram descritas por Weber, mas não são a base do modelo burocrático.",
+  "t": "2",
+  "dif": 2
+ },
+ {
+  "q": "\"Cada pessoa deve receber ordens de apenas um chefe.\" Esse enunciado corresponde, entre os princípios de Fayol, à:",
+  "opts": [
+   "divisão do trabalho",
+   "unidade de comando",
+   "centralização",
+   "disciplina"
+  ],
+  "a": 1,
+  "exp": "Unidade de comando: um só chefe para cada subordinado. As estruturas funcional e matricial são criticadas justamente por quebrá-la.",
+  "t": "2",
+  "dif": 1
+ },
+ {
+  "q": "Um órgão público cumpriu todas as metas fixadas para o ano, mas, para isso, consumiu muito mais recursos do que o necessário. Pode-se afirmar que o órgão foi:",
+  "opts": [
+   "eficaz, mas pouco eficiente",
+   "eficiente, mas ineficaz",
+   "eficiente e eficaz",
+   "nem eficiente nem eficaz"
+  ],
+  "a": 0,
+  "exp": "Eficácia é alcançar os objetivos (fins); eficiência é usar bem os recursos (meios). Aqui as metas foram cumpridas, mas houve desperdício. Efetividade seria a mudança duradoura na realidade.",
+  "t": "2",
+  "dif": 2
+ },
+ {
+  "q": "Na análise SWOT (FOFA), a decisão do governo de reduzir o orçamento das universidades federais, que o órgão não controla, deve ser classificada como:",
+  "opts": [
+   "fraqueza, fator do ambiente interno",
+   "oportunidade, fator do ambiente externo",
+   "força, fator do ambiente interno",
+   "ameaça, fator do ambiente externo"
+  ],
+  "a": 3,
+  "exp": "Forças e fraquezas são internas; oportunidades e ameaças são externas. Um corte de verba que prejudica a organização e vem de fora é ameaça.",
+  "t": "2",
+  "dif": 2
+ },
+ {
+  "q": "Analise as afirmações sobre o planejamento. I. A missão é a razão de ser da organização. II. A visão descreve onde a organização quer chegar no futuro. III. A meta é um objetivo sem prazo definido e sem quantificação. Está(ão) correta(s):",
+  "opts": [
+   "apenas I e III",
+   "apenas II e III",
+   "apenas I e II",
+   "I, II e III"
+  ],
+  "a": 2,
+  "exp": "Missão é a razão de ser e visão é o futuro desejado. A meta, ao contrário do que diz a afirmação III, é o objetivo quantificado e com prazo.",
+  "t": "2",
+  "dif": 3
+ },
+ {
+  "q": "Segundo a teoria das decisões, de Herbert Simon, como o administrador tem racionalidade limitada, ele tende a buscar uma solução:",
+  "opts": [
+   "ótima, com todas as informações disponíveis",
+   "satisfatória, e não necessariamente a ótima",
+   "padronizada, ditada pelos manuais",
+   "imposta, definida pelo nível hierárquico mais alto"
+  ],
+  "a": 1,
+  "exp": "A racionalidade limitada impede o conhecimento de todas as alternativas; por isso o decisor se contenta com o satisfatório. A pegadinha é falar em solução ótima.",
+  "t": "2",
+  "dif": 2
+ },
+ {
+  "q": "Sobre as teorias da administração, assinale a alternativa INCORRETA.",
+  "opts": [
+   "Weber propôs, como modelo de burocracia, a administração fundada na liderança carismática e nas relações informais.",
+   "Taylor estudou tempos e movimentos para aumentar a produtividade na execução das tarefas.",
+   "Mayo, a partir da experiência de Hawthorne, destacou a importância dos grupos informais.",
+   "Simon formulou a ideia de racionalidade limitada no processo de decisão."
+  ],
+  "a": 0,
+  "exp": "A burocracia de Weber assenta-se em regras escritas, formalismo e impessoalidade (autoridade racional-legal), não em relações informais. As demais associações estão corretas.",
+  "t": "2",
+  "dif": 3
+ },
+ {
+  "q": "Na modelagem de processos, o retrato da situação atual do processo, com os seus problemas e gargalos, é chamado de:",
+  "opts": [
+   "TO BE",
+   "SIPOC",
+   "benchmarking",
+   "AS IS"
+  ],
+  "a": 3,
+  "exp": "AS IS é \"como é hoje\"; TO BE é \"como será\", o desenho melhorado. A rotina é mapear o AS IS, desenhar o TO BE, implantar e monitorar.",
+  "t": "3",
+  "dif": 1
+ },
+ {
+  "q": "No quadro SIPOC, que dá a visão geral de um processo, a letra O representa:",
+  "opts": [
+   "as operações",
+   "os objetivos",
+   "as saídas (outputs)",
+   "os órgãos responsáveis"
+  ],
+  "a": 2,
+  "exp": "SIPOC: Suppliers (fornecedores), Inputs (entradas), Process (processo), Outputs (saídas) e Customers (clientes).",
+  "t": "3",
+  "dif": 2
+ },
+ {
+  "q": "Na estrutura de uma universidade, é exemplo de processo de apoio, e não finalístico:",
+  "opts": [
+   "o ensino de graduação",
+   "a compra de material de escritório",
+   "a pesquisa científica",
+   "a extensão universitária"
+  ],
+  "a": 1,
+  "exp": "Os processos finalísticos entregam valor ao cidadão (ensino, pesquisa e extensão). Compras e RH sustentam os demais, por isso são de apoio.",
+  "t": "3",
+  "dif": 2
+ },
+ {
+  "q": "Uma empresa passa a comparar o seu desempenho com o das organizações que adotam as melhores práticas do setor, para aprender e melhorar. Essa técnica é o:",
+  "opts": [
+   "benchmarking",
+   "brainstorming",
+   "gráfico de Gantt",
+   "diagrama de dispersão"
+  ],
+  "a": 0,
+  "exp": "Benchmarking é comparar-se com as melhores práticas, internas ou externas à organização. Brainstorming é tempestade de ideias.",
+  "t": "3",
+  "dif": 1
+ },
+ {
+  "q": "Em um fluxograma de processo, o losango é usado, em regra, para representar:",
+  "opts": [
+   "o início ou o fim do processo",
+   "uma atividade a ser executada",
+   "um documento arquivado",
+   "uma decisão, com saídas do tipo sim e não"
+  ],
+  "a": 3,
+  "exp": "Oval é início e fim; retângulo é atividade; losango é decisão. Em BPMN, a decisão é chamada de gateway.",
+  "t": "3",
+  "dif": 2
+ },
+ {
+  "q": "A gestão por processos diferencia-se da gestão puramente funcional porque:",
+  "opts": [
+   "otimiza o desempenho de cada área separadamente, sem preocupação com as demais",
+   "concentra as decisões em um único departamento especializado",
+   "observa o fluxo de ponta a ponta, atravessando as áreas, com foco no resultado entregue ao cliente",
+   "dispensa indicadores, por se basear apenas na experiência dos chefes"
+  ],
+  "a": 2,
+  "exp": "Na gestão funcional cada área otimiza a sua parte (os silos). Na gestão por processos, o olhar é o do fluxo completo, do fornecedor ao cliente, e há dono do processo e indicadores.",
+  "t": "3",
+  "dif": 3
+ },
+ {
+  "q": "Na ferramenta da qualidade conhecida como diagrama de Pareto, afirma-se que cerca de 80% dos efeitos decorrem de 20% das causas. A principal utilidade dessa ferramenta é:",
+  "opts": [
+   "identificar as causas por categorias, como as do 6M",
+   "priorizar os problemas a serem tratados",
+   "coletar dados em formulários de contagem",
+   "elaborar o plano de ação com responsável e prazo"
+  ],
+  "a": 1,
+  "exp": "Pareto serve para priorizar (80/20). Ishikawa busca causas; folha de verificação coleta dados; 5W2H organiza o plano de ação.",
+  "t": "4",
+  "dif": 2
+ },
+ {
+  "q": "Entre os gurus da qualidade, é associado à ideia de \"zero defeito\" e de \"fazer certo da primeira vez\":",
+  "opts": [
+   "Crosby",
+   "Juran",
+   "Feigenbaum",
+   "Ishikawa"
+  ],
+  "a": 0,
+  "exp": "Crosby defende o zero defeito e a qualidade como conformidade com os requisitos. Juran fala em adequação ao uso; Feigenbaum, em controle da qualidade total.",
+  "t": "4",
+  "dif": 1
+ },
+ {
+  "q": "Para detalhar um plano de ação, a equipe respondeu: o que será feito, por que, onde, quando, quem fará, como e quanto custará. A ferramenta utilizada foi o:",
+  "opts": [
+   "diagrama de Ishikawa",
+   "histograma",
+   "gráfico de controle",
+   "5W2H"
+  ],
+  "a": 3,
+  "exp": "O 5W2H (what, why, where, when, who, how, how much) organiza o plano de ação. É comum a banca trocá-lo por ferramentas de análise de causas.",
+  "t": "4",
+  "dif": 2
+ },
+ {
+  "q": "No programa 5S, o senso de Seiton, que significa \"um lugar para cada coisa e cada coisa em seu lugar\", é o senso de:",
+  "opts": [
+   "utilização",
+   "limpeza",
+   "organização (ordenação)",
+   "disciplina"
+  ],
+  "a": 2,
+  "exp": "Seiri é utilização (separar o útil do inútil); Seiton é organização; Seiso é limpeza; Seiketsu é padronização; Shitsuke é disciplina.",
+  "t": "4",
+  "dif": 2
+ },
+ {
+  "q": "Uma equipe quer descobrir as causas dos atrasos na emissão de certidões e as agrupa em método, mão de obra, máquina, material, meio ambiente e medida. A ferramenta mais adequada é o diagrama de:",
+  "opts": [
+   "Pareto",
+   "Ishikawa (espinha de peixe)",
+   "dispersão",
+   "controle"
+  ],
+  "a": 1,
+  "exp": "O diagrama de causa e efeito, de Ishikawa, organiza as causas em categorias, os 6M. O de dispersão verifica a relação entre duas variáveis.",
+  "t": "4",
+  "dif": 2
+ },
+ {
+  "q": "Em uma melhoria feita com o ciclo PDCA, a verificação mostrou que a meta foi atingida. O passo seguinte, na fase Act, é:",
+  "opts": [
+   "padronizar o procedimento e reiniciar o ciclo",
+   "descartar o plano e redefinir a meta desde o início",
+   "aplicar o plano novamente, dispensando a verificação",
+   "coletar novamente os dados para comparar com a meta"
+  ],
+  "a": 0,
+  "exp": "A fase A (agir) corrige os desvios ou, se deu certo, padroniza e recomeça o ciclo. Comparar com a meta é a fase C (verificar), que já foi feita.",
+  "t": "4",
+  "dif": 3
+ },
+ {
+  "q": "Sobre os gurus da qualidade, analise. I. Crosby definiu a qualidade como adequação ao uso. II. Juran propôs a trilogia de planejamento, controle e melhoria da qualidade. III. Ishikawa difundiu os círculos de controle da qualidade. Está(ão) correta(s):",
+  "opts": [
+   "apenas I e II",
+   "apenas I e III",
+   "I, II e III",
+   "apenas II e III"
+  ],
+  "a": 3,
+  "exp": "A adequação ao uso é de Juran; Crosby fala em conformidade com os requisitos e zero defeito. As afirmações II e III estão corretas.",
+  "t": "4",
+  "dif": 3
+ },
+ {
+  "q": "A norma ISO 9001 estabelece requisitos para um:",
+  "opts": [
+   "processo de auditoria contábil, com certificação do balanço",
+   "sistema de gestão ambiental, com certificação do produto",
+   "sistema de gestão da qualidade, com certificação da organização",
+   "sistema de gestão de projetos, com certificação do gerente"
+  ],
+  "a": 2,
+  "exp": "A ISO 9001 trata do sistema de gestão da qualidade e certifica a organização, não o produto. A pegadinha é achar que o selo atesta cada produto.",
+  "t": "4",
+  "dif": 2
+ },
+ {
+  "q": "O que distingue um projeto de uma operação de rotina é o fato de o projeto ser:",
+  "opts": [
+   "contínuo e repetitivo",
+   "temporário e gerar um resultado único",
+   "permanente e gerar o mesmo resultado",
+   "contínuo e gerar resultado único"
+  ],
+  "a": 1,
+  "exp": "Projeto tem início e fim e entrega produto, serviço ou resultado único. Operação é contínua e repetitiva, como o atendimento diário.",
+  "t": "5",
+  "dif": 1
+ },
+ {
+  "q": "As três restrições clássicas de um projeto (restrição tripla), que afetam a qualidade, são:",
+  "opts": [
+   "escopo, prazo e custo",
+   "escopo, risco e comunicação",
+   "prazo, custo e aquisições",
+   "recursos, riscos e partes interessadas"
+  ],
+  "a": 0,
+  "exp": "Escopo, prazo e custo estão inter-relacionados: mudar um afeta os outros e a qualidade. Hoje também se consideram recursos e riscos, mas a tríplice clássica é essa.",
+  "t": "5",
+  "dif": 2
+ },
+ {
+  "q": "No PMBOK (6ª edição), a elaboração do termo de abertura do projeto e a identificação das partes interessadas fazem parte do grupo de processos de:",
+  "opts": [
+   "planejamento",
+   "execução",
+   "encerramento",
+   "iniciação"
+  ],
+  "a": 3,
+  "exp": "A iniciação autoriza o projeto e produz o termo de abertura. O encerramento formaliza a aceitação e registra as lições aprendidas.",
+  "t": "5",
+  "dif": 2
+ },
+ {
+  "q": "A estrutura analítica do projeto (EAP) tem a finalidade de:",
+  "opts": [
+   "mostrar as atividades em barras ao longo do tempo",
+   "indicar a sequência mais longa de atividades",
+   "decompor o escopo em partes menores, até os pacotes de trabalho",
+   "registrar as lições aprendidas ao final"
+  ],
+  "a": 2,
+  "exp": "A EAP mostra o que será entregue, sem datas nem responsáveis. As barras no tempo são do gráfico de Gantt; a sequência mais longa é o caminho crítico.",
+  "t": "5",
+  "dif": 2
+ },
+ {
+  "q": "O caminho crítico de um projeto corresponde à:",
+  "opts": [
+   "sequência mais curta de atividades, com maior folga",
+   "sequência mais longa de atividades, que define a duração mínima do projeto",
+   "lista de riscos de maior impacto negativo",
+   "relação das atividades de maior custo"
+  ],
+  "a": 1,
+  "exp": "As atividades do caminho crítico têm folga zero: o atraso de qualquer uma delas atrasa o projeto inteiro. A pegadinha é achar que o caminho crítico é o mais curto.",
+  "t": "5",
+  "dif": 2
+ },
+ {
+  "q": "No Scrum, o integrante responsável por facilitar o processo e remover impedimentos do time, sem atuar como gerente da equipe, é o:",
+  "opts": [
+   "Scrum Master",
+   "Product Owner",
+   "Gerente de projetos",
+   "Patrocinador"
+  ],
+  "a": 0,
+  "exp": "O Scrum Master facilita; quem prioriza o Product Backlog e cuida do valor é o Product Owner. A pegadinha é tratar o Scrum Master como chefe.",
+  "t": "5",
+  "dif": 2
+ },
+ {
+  "q": "Uma equipe trabalha em ciclos curtos, entrega partes funcionais do produto de forma incremental, mantém o cliente participando continuamente e acolhe as mudanças de requisitos. Essa abordagem é:",
+  "opts": [
+   "preditiva (cascata)",
+   "burocrática",
+   "por quantidade",
+   "ágil"
+  ],
+  "a": 3,
+  "exp": "Nas metodologias ágeis, o planejamento é adaptativo, a entrega é incremental e a mudança é bem-vinda. Na preditiva, planeja-se em detalhe no início e a mudança é controlada.",
+  "t": "5",
+  "dif": 2
+ },
+ {
+  "q": "Sobre os grupos de processos do PMBOK (6ª edição), assinale a alternativa INCORRETA.",
+  "opts": [
+   "O monitoramento e controle ocorre durante todo o projeto.",
+   "O encerramento formaliza a aceitação e registra as lições aprendidas.",
+   "Os grupos são fases do ciclo de vida, que ocorrem uma única vez, em sequência rígida.",
+   "O planejamento define escopo, cronograma, custos e riscos."
+  ],
+  "a": 2,
+  "exp": "Os grupos de processos não são fases: repetem-se e se sobrepõem dentro de cada fase do ciclo de vida. As demais afirmações estão corretas.",
+  "t": "5",
+  "dif": 3
  }
 ]

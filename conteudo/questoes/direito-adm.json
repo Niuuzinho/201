@@ -1,134 +1,769 @@
 [
  {
-  "q": "A UFBA, quanto à natureza jurídica, é:",
+  "q": "Segundo o art. 37, caput, da Constituição, NÃO é princípio expresso da Administração Pública:",
   "opts": [
-   "Empresa pública",
-   "Órgão da administração direta",
-   "Autarquia federal",
-   "Sociedade de economia mista"
+   "Razoabilidade",
+   "Impessoalidade",
+   "Publicidade",
+   "Eficiência"
   ],
-  "a": 2,
-  "exp": "Universidades federais como a UFBA são autarquias: pessoas jurídicas de direito público criadas por lei."
+  "a": 0,
+  "exp": "Os expressos formam o LIMPE (legalidade, impessoalidade, moralidade, publicidade e eficiência). A razoabilidade é princípio implícito. A armadilha é lembrar que a eficiência, embora recente (EC 19/1998), é expressa.",
+  "t": "1",
+  "dif": 1
  },
  {
-  "q": "O agente age dentro da sua competência, mas para atingir um fim diferente do previsto em lei. Isso é:",
+  "q": "Um órgão federal percebe que praticou um ato ilegal e o anula por conta própria, sem recorrer ao Judiciário. Essa prerrogativa decorre do princípio da:",
   "opts": [
-   "Excesso de poder",
-   "Desvio de finalidade",
-   "Poder discricionário",
+   "Impessoalidade",
+   "Publicidade",
+   "Continuidade do serviço público",
    "Autotutela"
   ],
-  "a": 1,
-  "exp": "Desvio de finalidade: competência certa, fim errado. Excesso: agir além da competência."
+  "a": 3,
+  "exp": "Pela autotutela (Súmulas 346 e 473 do STF), a Administração anula os atos ilegais e revoga os inconvenientes sem precisar do juiz. O controle judicial continua possível, mas não é pré-requisito.",
+  "t": "1",
+  "dif": 2
  },
  {
-  "q": "Qual modalidade de licitação NÃO existe mais na Lei 14.133?",
+  "q": "Sobre o regime jurídico-administrativo, analise as assertivas:\nI. A supremacia do interesse público fundamenta prerrogativas da Administração, como as cláusulas exorbitantes.\nII. A indisponibilidade do interesse público impede o agente de abrir mão das prerrogativas e de agir sem amparo na lei.\nIII. Pela legalidade, a Administração pode fazer tudo o que a lei não proíbe.",
   "opts": [
-   "Pregão",
-   "Diálogo competitivo",
-   "Tomada de preços",
-   "Leilão"
+   "Apenas I e III estão corretas.",
+   "Apenas II e III estão corretas.",
+   "Apenas I e II estão corretas.",
+   "I, II e III estão corretas."
   ],
   "a": 2,
-  "exp": "Tomada de preços e convite foram extintos. É vedado criar novas modalidades."
+  "exp": "A assertiva III descreve a regra do particular. O administrador só faz o que a lei autoriza ou determina. Supremacia dá prerrogativas e indisponibilidade impõe limites.",
+  "t": "1",
+  "dif": 2
  },
  {
-  "q": "No pregão, o critério de julgamento é:",
+  "q": "Uma prefeitura divulga campanha de vacinação com o nome e a foto do prefeito. Essa publicidade viola, em especial, o princípio da:",
   "opts": [
-   "Melhor técnica",
-   "Menor preço ou maior desconto",
-   "Maior lance",
-   "Técnica e preço"
+   "Publicidade",
+   "Impessoalidade",
+   "Eficiência",
+   "Razoabilidade"
   ],
   "a": 1,
-  "exp": "O pregão serve para bens e serviços comuns e julga por menor preço ou maior desconto."
+  "exp": "A publicidade oficial deve ter caráter educativo e informativo, sem nome, símbolo ou imagem de autoridade (art. 37, §1º). Quem tropeça aqui confunde 'publicidade oficial' com o princípio da publicidade.",
+  "t": "1",
+  "dif": 2
  },
  {
-  "q": "A responsabilidade civil do Estado por danos causados por seus agentes é, em regra:",
+  "q": "Um ministério cria delegacias regionais para distribuir tarefas entre órgãos da própria União. Esse fenômeno é chamado de:",
   "opts": [
-   "Subjetiva",
-   "Objetiva",
-   "Inexistente",
-   "Só criminal"
+   "Descentralização por outorga",
+   "Desconcentração",
+   "Descentralização por delegação",
+   "Supervisão ministerial"
   ],
   "a": 1,
-  "exp": "É objetiva (risco administrativo). O Estado depois cobra do agente se houve dolo ou culpa."
+  "exp": "Na desconcentração as competências se distribuem entre órgãos da mesma pessoa jurídica, com hierarquia. Descentralizar é transferir a execução a outra pessoa jurídica.",
+  "t": "2",
+  "dif": 1
  },
  {
-  "q": "A prerrogativa que permite à Administração agir sem ir ao Judiciário é a:",
+  "q": "A respeito da sociedade de economia mista, é correto afirmar que ela:",
   "opts": [
-   "Coercibilidade",
-   "Autoexecutoriedade",
-   "Discricionariedade",
-   "Hierarquia"
+   "É entidade de direito privado, sempre organizada como sociedade anônima",
+   "É entidade de direito público, criada diretamente por lei específica",
+   "É entidade de capital 100% público, com qualquer forma societária",
+   "É órgão da administração direta, sem personalidade jurídica"
   ],
-  "a": 1,
-  "exp": "Autoexecutoriedade: executar a decisão diretamente, sem autorização judicial prévia."
+  "a": 0,
+  "exp": "A sociedade de economia mista tem capital público e privado, controle público e forma de S.A., e sua criação é autorizada por lei. A empresa pública, essa sim, tem capital 100% público e qualquer forma societária.",
+  "t": "2",
+  "dif": 2
  },
  {
-  "q": "A venda de bens públicos por licitação é feita na modalidade:",
+  "q": "Assinale a alternativa INCORRETA sobre a Administração indireta federal.",
   "opts": [
-   "Pregão",
-   "Concorrência",
-   "Leilão",
-   "Concurso"
+   "A autarquia é criada por lei específica.",
+   "A empresa pública tem capital integralmente público.",
+   "A fundação pública pode ter personalidade de direito público ou privado.",
+   "Entre o ministério e a autarquia vinculada há relação de hierarquia."
+  ],
+  "a": 3,
+  "exp": "Entre ministério e entidade da Administração indireta há supervisão (controle finalístico), não hierarquia. A hierarquia só existe dentro de cada pessoa jurídica.",
+  "t": "2",
+  "dif": 2
+ },
+ {
+  "q": "Órgão público é unidade de atuação integrante da estrutura da Administração que:",
+  "opts": [
+   "Tem personalidade jurídica e patrimônio próprios",
+   "Responde com patrimônio próprio pelos danos que causar",
+   "Não tem personalidade jurídica própria",
+   "Nasce com o registro dos atos constitutivos"
   ],
   "a": 2,
-  "exp": "O leilão serve para alienar bens, com critério de maior lance."
+  "exp": "O órgão é só um centro de competências: quem tem personalidade e responde é a pessoa jurídica a que ele pertence. Quem tem personalidade é a entidade.",
+  "t": "2",
+  "dif": 1
  },
  {
-  "q": "Na Lei 14.133, como regra, a habilitação ocorre:",
+  "q": "A União cria, por lei, uma autarquia e lhe transfere a titularidade e a execução de certo serviço. Trata-se de descentralização por:",
   "opts": [
-   "Antes do julgamento",
-   "Depois do julgamento",
-   "Só depois da homologação",
-   "Junto com a divulgação do edital"
+   "Delegação",
+   "Desconcentração",
+   "Outorga",
+   "Avocação"
   ],
-  "a": 1,
-  "exp": "A fase de julgamento vem antes da habilitação (que pode ser invertida por decisão motivada)."
+  "a": 2,
+  "exp": "Outorga é feita por lei e transfere titularidade e execução. Delegação é feita por contrato ou ato e transfere só a execução, como na concessão.",
+  "t": "2",
+  "dif": 2
  },
  {
-  "q": "Qual entidade é pessoa jurídica de direito privado, constituída sempre como S.A.?",
+  "q": "Entidade de direito privado, com capital 100% público, cuja criação foi autorizada por lei específica, integra a Administração indireta como:",
   "opts": [
    "Autarquia",
    "Empresa pública",
    "Sociedade de economia mista",
-   "Fundação pública"
+   "Fundação pública de direito público"
   ],
-  "a": 2,
-  "exp": "A sociedade de economia mista tem forma de S.A. e maioria do capital votante público."
+  "a": 1,
+  "exp": "Empresa pública: direito privado, capital 100% público, criação autorizada por lei. A autarquia é de direito público e criada por lei; a sociedade de economia mista tem capital misto.",
+  "t": "2",
+  "dif": 2
  },
  {
-  "q": "A contratação de artista consagrado, sem licitação, é caso de:",
+  "q": "Qual entidade da Administração indireta tem bens públicos, paga suas dívidas judiciais por precatório e tem, em regra, servidores estatutários?",
   "opts": [
-   "Dispensa",
-   "Inexigibilidade",
+   "Autarquia",
+   "Empresa pública exploradora de atividade econômica",
+   "Sociedade de economia mista exploradora de atividade econômica",
+   "Subsidiária de sociedade de economia mista"
+  ],
+  "a": 0,
+  "exp": "Esse é o regime das autarquias (e das fundações de direito público). As estatais econômicas têm regime de direito privado, com empregados celetistas e sem precatório.",
+  "t": "2",
+  "dif": 3
+ },
+ {
+  "q": "O vínculo do empregado público de uma empresa estatal é regido, em regra, pela:",
+  "opts": [
+   "Lei 8.112/1990",
+   "Lei 14.133/2021",
+   "Lei 9.784/1999",
+   "CLT"
+  ],
+  "a": 3,
+  "exp": "Empregado público ocupa emprego, é contratado por concurso e segue a CLT. Já o estatutário ocupa cargo e se submete a lei própria, como a Lei 8.112/1990 na União.",
+  "t": "3",
+  "dif": 1
+ },
+ {
+  "q": "A validade do concurso público é de:",
+  "opts": [
+   "Até 2 anos, prorrogável indefinidamente",
+   "Até 3 anos, prorrogável uma vez, por igual período",
+   "Até 5 anos, sem prorrogação",
+   "Até 2 anos, prorrogável uma vez, por igual período"
+  ],
+  "a": 3,
+  "exp": "Art. 37, III, da CF: até 2 anos, prorrogável uma única vez por igual prazo. A banca troca o número de anos ou de prorrogações.",
+  "t": "3",
+  "dif": 1
+ },
+ {
+  "q": "Uma pessoa sem vínculo anterior com o serviço público pode ser nomeada, sem concurso, para exercer:",
+  "opts": [
+   "Função de confiança de chefia",
+   "Cargo efetivo de assessoria",
+   "Cargo em comissão de chefia",
+   "Emprego público de direção"
+  ],
+  "a": 2,
+  "exp": "Função de confiança é só para servidor efetivo. Cargo em comissão é de livre nomeação e exoneração, para direção, chefia e assessoramento. Cargo efetivo e emprego exigem concurso.",
+  "t": "3",
+  "dif": 2
+ },
+ {
+  "q": "Sobre a estabilidade do servidor, analise as assertivas:\nI. Exige 3 anos de efetivo exercício e avaliação especial de desempenho.\nII. O ocupante apenas de cargo em comissão adquire estabilidade após 3 anos.\nIII. O servidor estável pode perder o cargo por sentença judicial transitada em julgado.",
+  "opts": [
+   "Apenas I e II estão corretas.",
+   "Apenas I e III estão corretas.",
+   "Apenas II e III estão corretas.",
+   "I, II e III estão corretas."
+  ],
+  "a": 1,
+  "exp": "A estabilidade é do ocupante de cargo efetivo nomeado por concurso. Cargo em comissão e temporário não geram estabilidade. A perda do cargo pode ocorrer por sentença transitada em julgado.",
+  "t": "3",
+  "dif": 2
+ },
+ {
+  "q": "Um servidor foi absolvido no processo penal porque o juiz reconheceu que o fato imputado não existiu. Nesse caso, a responsabilidade administrativa pelo mesmo fato:",
+  "opts": [
+   "Fica afastada, pois a sentença negou a existência do fato",
+   "Permanece, porque as instâncias são sempre independentes",
+   "Permanece, mas com pena mais branda",
+   "Fica suspensa até decisão do tribunal de contas"
+  ],
+  "a": 0,
+  "exp": "As responsabilidades são em regra independentes. A exceção é a absolvição penal que nega o fato ou a autoria, que repercute na esfera administrativa (Lei 8.112/1990, art. 126). Absolvição por falta de provas não afasta.",
+  "t": "3",
+  "dif": 3
+ },
+ {
+  "q": "Multa de trânsito e interdição de estabelecimento por falta de higiene são exemplos de exercício do poder:",
+  "opts": [
+   "De polícia",
+   "Hierárquico",
+   "Disciplinar",
+   "Regulamentar"
+  ],
+  "a": 0,
+  "exp": "O poder de polícia limita liberdade e propriedade em favor da coletividade. O disciplinar pune servidores e quem tem vínculo especial com a Administração.",
+  "t": "4",
+  "dif": 1
+ },
+ {
+  "q": "Assinale a alternativa INCORRETA sobre os elementos do ato administrativo.",
+  "opts": [
+   "A competência é elemento sempre vinculado.",
+   "O motivo pode ser discricionário.",
+   "O objeto pode ser discricionário.",
+   "A finalidade é elemento sempre discricionário."
+  ],
+  "a": 3,
+  "exp": "Competência, finalidade e forma são sempre vinculadas. Só motivo e objeto podem ter margem de escolha, que forma o mérito administrativo.",
+  "t": "4",
+  "dif": 2
+ },
+ {
+  "q": "A Administração percebe que um ato legal se tornou inconveniente e decide desfazê-lo. A medida adequada é a:",
+  "opts": [
+   "Anulação",
+   "Convalidação",
+   "Revogação",
+   "Cassação"
+  ],
+  "a": 2,
+  "exp": "Revogação é por conveniência e oportunidade (mérito), só pela Administração, com efeitos daqui para frente. Anulação é por ilegalidade.",
+  "t": "4",
+  "dif": 1
+ },
+ {
+  "q": "Um chefe de seção, que não tem competência para aplicar demissão, demite um servidor. Esse ato configura:",
+  "opts": [
+   "Desvio de finalidade",
+   "Excesso de poder",
+   "Revogação por conveniência",
+   "Exercício regular do poder disciplinar"
+  ],
+  "a": 1,
+  "exp": "Excesso de poder é agir além da competência. No desvio de finalidade o agente tem competência, mas persegue fim diferente do legal.",
+  "t": "4",
+  "dif": 2
+ },
+ {
+  "q": "A licença para construir, cumpridos os requisitos legais, é ato:",
+  "opts": [
+   "Discricionário e precário",
+   "Vinculado e definitivo",
+   "Discricionário e definitivo",
+   "Vinculado e precário"
+  ],
+  "a": 1,
+  "exp": "Licença é vinculada: cumpridos os requisitos, o particular tem direito. Autorização é discricionária e precária (ex.: porte de arma).",
+  "t": "4",
+  "dif": 2
+ },
+ {
+  "q": "Um decreto presidencial que cria obrigação para os particulares, não prevista em lei:",
+  "opts": [
+   "Extrapola o poder regulamentar e pode ser sustado pelo Congresso",
+   "É válido, pois o decreto pode inovar livremente na ordem jurídica",
+   "É válido, desde que publicado no Diário Oficial",
+   "Só pode ser revisto pelo Tribunal de Contas da União"
+  ],
+  "a": 0,
+  "exp": "O regulamento serve à fiel execução da lei e não cria direitos nem obrigações novos. O Congresso pode sustar o ato que exorbitar (art. 49, V, CF).",
+  "t": "4",
+  "dif": 2
+ },
+ {
+  "q": "De acordo com a Lei 9.784/1999, NÃO pode ser objeto de delegação:",
+  "opts": [
+   "A assinatura de ofícios de encaminhamento",
+   "A prática de atos de mero expediente",
+   "A emissão de certidões de rotina",
+   "A decisão de recursos administrativos"
+  ],
+  "a": 3,
+  "exp": "A lei veda delegar a edição de atos normativos, a decisão de recursos administrativos e as matérias de competência exclusiva. Atos de rotina podem ser delegados.",
+  "t": "4",
+  "dif": 2
+ },
+ {
+  "q": "O direito da Administração de anular atos de que decorram efeitos favoráveis aos destinatários decai em:",
+  "opts": [
+   "Dois anos, salvo comprovada má-fé",
+   "Dez anos, salvo comprovada má-fé",
+   "Cinco anos, salvo comprovada má-fé",
+   "Cinco anos, inclusive em caso de má-fé"
+  ],
+  "a": 2,
+  "exp": "Art. 54 da Lei 9.784/1999: 5 anos, salvo má-fé. A armadilha é achar que o prazo vale também para quem agiu de má-fé.",
+  "t": "4",
+  "dif": 2
+ },
+ {
+  "q": "Segundo o art. 175 da Constituição, a delegação de serviço público por concessão ou permissão depende sempre de:",
+  "opts": [
+   "Decreto autônomo",
+   "Autorização do Congresso Nacional",
+   "Licitação",
+   "Aprovação prévia do Tribunal de Contas"
+  ],
+  "a": 2,
+  "exp": "O Estado é o titular do serviço e delega a execução por concessão ou permissão, sempre mediante licitação. A autorização é ato unilateral e dispensa licitação.",
+  "t": "5",
+  "dif": 1
+ },
+ {
+  "q": "Ato unilateral, discricionário e precário, pelo qual a Administração permite ao particular exercer atividade de seu interesse, sem licitação:",
+  "opts": [
+   "Concessão",
+   "Autorização",
+   "Permissão",
+   "Encampação"
+  ],
+  "a": 1,
+  "exp": "Concessão e permissão são contratos precedidos de licitação. A autorização é ato, precário, que atende principalmente ao interesse do particular.",
+  "t": "5",
+  "dif": 2
+ },
+ {
+  "q": "Exemplo de serviço público geral (uti universi), indivisível e custeado por impostos:",
+  "opts": [
+   "Iluminação pública",
+   "Fornecimento domiciliar de água",
+   "Transporte coletivo urbano",
+   "Fornecimento residencial de energia elétrica"
+  ],
+  "a": 0,
+  "exp": "Serviços gerais beneficiam toda a coletividade, sem usuário determinado. Água, energia e transporte são individuais (uti singuli), remunerados por taxa ou tarifa.",
+  "t": "5",
+  "dif": 2
+ },
+ {
+  "q": "O poder concedente retoma o serviço antes do fim do contrato por interesse público, mediante lei autorizativa e indenização prévia. Trata-se de:",
+  "opts": [
+   "Caducidade",
+   "Rescisão",
+   "Reversão",
+   "Encampação"
+  ],
+  "a": 3,
+  "exp": "Encampação é a retomada por interesse público, com indenização prévia. Caducidade é sanção por inexecução da concessionária; reversão é a devolução dos bens ao fim do prazo.",
+  "t": "5",
+  "dif": 2
+ },
+ {
+  "q": "Segundo a Lei 8.987/1995, NÃO se caracteriza como descontinuidade do serviço a interrupção:",
+  "opts": [
+   "Motivada por conveniência comercial da concessionária, sem aviso",
+   "Decidida por mera preferência do poder concedente, sem motivo",
+   "Feita de forma arbitrária, a qualquer tempo",
+   "Motivada por inadimplemento do usuário, após prévio aviso"
+  ],
+  "a": 3,
+  "exp": "A lei admite a interrupção em emergência ou após prévio aviso, por razões técnicas ou de segurança, ou por inadimplemento do usuário, considerado o interesse da coletividade.",
+  "t": "5",
+  "dif": 2
+ },
+ {
+  "q": "Na Lei 8.987/1995, a permissão de serviço público é formalizada por:",
+  "opts": [
+   "Ato unilateral e discricionário",
+   "Ato administrativo dispensado de licitação",
+   "Contrato de adesão",
+   "Convênio sem prazo determinado"
+  ],
+  "a": 2,
+  "exp": "A permissão é contrato de adesão, precário e revogável unilateralmente, precedido de licitação. O ato unilateral e discricionário é a autorização.",
+  "t": "5",
+  "dif": 3
+ },
+ {
+  "q": "Para ser indenizada por dano causado por agente público, a vítima precisa provar, em regra:",
+  "opts": [
+   "A culpa ou o dolo do agente público",
+   "A conduta, o dano e o nexo causal, sem precisar provar culpa",
+   "Que o servidor agiu com dolo, e não com culpa",
+   "Que a Administração agiu com ilicitude e má-fé"
+  ],
+  "a": 1,
+  "exp": "A responsabilidade do Estado é objetiva (art. 37, §6º, CF). A culpa do agente só interessa à ação regressiva.",
+  "t": "6",
+  "dif": 1
+ },
+ {
+  "q": "Um pedestre atravessa fora da faixa e é atingido por uma viatura. A perícia conclui que ele e o motorista concorreram para o acidente. Nesse caso:",
+  "opts": [
+   "A indenização pode ser reduzida, pois a culpa concorrente não exclui a responsabilidade",
+   "O Estado fica isento, pois qualquer culpa da vítima exclui a responsabilidade",
+   "O Estado paga integralmente, pois a conduta da vítima é irrelevante",
+   "Só o motorista responde, sem responsabilidade do Estado"
+  ],
+  "a": 0,
+  "exp": "Só a culpa exclusiva da vítima exclui o dever de indenizar. A culpa concorrente apenas reduz o valor.",
+  "t": "6",
+  "dif": 2
+ },
+ {
+  "q": "A ação regressiva do Estado contra o servidor que causou o dano exige que ele tenha agido com:",
+  "opts": [
+   "Dolo ou culpa",
+   "Somente dolo",
+   "Qualquer conduta, ainda que sem culpa",
+   "Autorização prévia do Tribunal de Contas"
+  ],
+  "a": 0,
+  "exp": "O art. 37, §6º, assegura o direito de regresso contra o responsável nos casos de dolo ou culpa. O Estado só cobra do agente depois de indenizar a vítima.",
+  "t": "6",
+  "dif": 1
+ },
+ {
+  "q": "Um detento é morto por outro em cela sob custódia do Estado, que tinha o dever concreto de zelar por sua vida. Segundo o STF, o Estado responde:",
+  "opts": [
+   "Subjetivamente, como em qualquer omissão",
+   "Apenas se o servidor for condenado criminalmente",
+   "Não responde, pois o dano foi causado por terceiro",
+   "Objetivamente, por se tratar de omissão específica"
+  ],
+  "a": 3,
+  "exp": "Na omissão genérica a responsabilidade é subjetiva. Na omissão específica, quando havia dever concreto de evitar o dano, o STF aplica a responsabilidade objetiva.",
+  "t": "6",
+  "dif": 3
+ },
+ {
+  "q": "O Tribunal de Contas da União é:",
+  "opts": [
+   "Órgão do Poder Judiciário, com decisões de coisa julgada",
+   "Órgão subordinado hierarquicamente ao Poder Executivo",
+   "Órgão auxiliar do Congresso Nacional, que não integra o Judiciário",
+   "Órgão de controle interno do Poder Executivo"
+  ],
+  "a": 2,
+  "exp": "O TCU auxilia o Congresso no controle externo (arts. 70 a 75, CF). Só o Judiciário decide com força de coisa julgada, pela jurisdição una.",
+  "t": "6",
+  "dif": 2
+ },
+ {
+  "q": "Na Lei 9.784/1999, o prazo para interpor recurso administrativo, salvo disposição legal específica, é de:",
+  "opts": [
+   "5 dias, contados da ciência da decisão",
+   "10 dias, contados da ciência da decisão",
+   "15 dias, contados da ciência da decisão",
+   "30 dias, contados da ciência da decisão"
+  ],
+  "a": 1,
+  "exp": "Art. 59: o recurso é interposto em 10 dias. Não confunda com os 30 dias que a autoridade tem para decidir. A SV 21 proíbe exigir depósito prévio.",
+  "t": "6",
+  "dif": 2
+ },
+ {
+  "q": "A teoria que NÃO admite excludentes de responsabilidade, aplicada, por exemplo, ao dano nuclear, é a do risco:",
+  "opts": [
+   "Administrativo",
+   "Integral",
+   "Criado",
+   "Social"
+  ],
+  "a": 1,
+  "exp": "No risco administrativo, regra geral, a culpa exclusiva da vítima, a força maior e o fato de terceiro afastam a responsabilidade. No risco integral, aplicado excepcionalmente, nada exclui o dever de indenizar.",
+  "t": "6",
+  "dif": 3
+ },
+ {
+  "q": "Deixaram de existir como modalidades de licitação com a Lei 14.133/2021:",
+  "opts": [
+   "Tomada de preços e convite",
+   "Pregão e concorrência",
+   "Concurso e leilão",
+   "Concorrência e diálogo competitivo"
+  ],
+  "a": 0,
+  "exp": "As modalidades atuais são pregão, concorrência, concurso, leilão e diálogo competitivo. Tomada de preços e convite eram da Lei 8.666. Criar outras modalidades é vedado.",
+  "t": "7",
+  "dif": 1
+ },
+ {
+  "q": "Uma universidade federal precisa comprar papel sulfite, bem com padrões de desempenho e qualidade definidos objetivamente no edital. A modalidade indicada pela Lei 14.133/2021 é:",
+  "opts": [
+   "Concorrência",
+   "Concurso",
+   "Diálogo competitivo",
+   "Pregão"
+  ],
+  "a": 3,
+  "exp": "O pregão é obrigatório para bens e serviços comuns, julgado por menor preço ou maior desconto. A concorrência fica para bens e serviços especiais e para obras.",
+  "t": "7",
+  "dif": 1
+ },
+ {
+  "q": "Na alienação de bens móveis inservíveis da Administração, a modalidade e o critério de julgamento são, respectivamente:",
+  "opts": [
+   "Pregão, pelo menor preço",
+   "Concorrência, por técnica e preço",
+   "Leilão, pelo maior lance",
+   "Concurso, pela melhor técnica"
+  ],
+  "a": 2,
+  "exp": "Leilão é a modalidade da alienação (de móveis inservíveis ou apreendidos e de imóveis), julgada pelo maior lance. Todos os outros critérios são de compra ou contratação.",
+  "t": "7",
+  "dif": 1
+ },
+ {
+  "q": "Na modalidade em que a Administração conversa com licitantes previamente selecionados para desenvolver a solução, porque o objeto é inovador ou complexo, tem-se:",
+  "opts": [
+   "O concurso",
+   "O pregão",
+   "O diálogo competitivo",
+   "A concorrência"
+  ],
+  "a": 2,
+  "exp": "No diálogo competitivo há uma fase de diálogo para construir a solução e depois uma fase competitiva, com propostas finais. A condução cabe a comissão com no mínimo 3 servidores.",
+  "t": "7",
+  "dif": 2
+ },
+ {
+  "q": "Na Lei 14.133/2021, a modalidade adequada para contratar uma obra de engenharia é a:",
+  "opts": [
    "Pregão",
+   "Concorrência",
+   "Concurso",
    "Leilão"
   ],
   "a": 1,
-  "exp": "Inexigibilidade: a competição é inviável (artista consagrado, fornecedor exclusivo, notória especialização)."
+  "exp": "Obras e serviços de engenharia vão à concorrência. O pregão só alcança serviços comuns de engenharia, não obras.",
+  "t": "7",
+  "dif": 2
  },
  {
-  "q": "Os atributos do poder de polícia são:",
+  "q": "Na regra geral da Lei 14.133/2021, a sequência das fases após a divulgação do edital é:",
   "opts": [
-   "Hierarquia, disciplina e regulamento",
-   "Discricionariedade, autoexecutoriedade e coercibilidade",
-   "Legalidade, moralidade e publicidade",
-   "Motivo, objeto e finalidade"
+   "Propostas e lances, julgamento, habilitação, recurso, homologação",
+   "Propostas e lances, habilitação, julgamento, recurso, homologação",
+   "Propostas e lances, julgamento, recurso, habilitação, homologação",
+   "Propostas e lances, julgamento, habilitação, homologação, recurso"
   ],
-  "a": 1,
-  "exp": "Discricionariedade (em regra), autoexecutoriedade e coercibilidade."
+  "a": 0,
+  "exp": "A nova lei inverteu a ordem da 8.666: julgamento antes da habilitação, em regra. O recurso vem antes da homologação.",
+  "t": "7",
+  "dif": 2
  },
  {
-  "q": "São sanções previstas na Lei 14.133, EXCETO:",
+  "q": "O prazo para recurso contra o julgamento das propostas na Lei 14.133/2021 é de:",
   "opts": [
-   "Advertência",
-   "Multa",
-   "Impedimento de licitar",
-   "Prisão administrativa"
+   "5 dias úteis",
+   "10 dias corridos",
+   "15 dias úteis",
+   "3 dias úteis"
   ],
   "a": 3,
-  "exp": "As sanções são advertência, multa, impedimento de licitar e declaração de inidoneidade."
+  "exp": "O recurso na licitação é de 3 dias úteis; na 8.666 eram 5 dias úteis. Os 15 dias úteis são para recorrer de advertência, multa e impedimento.",
+  "t": "7",
+  "dif": 2
+ },
+ {
+  "q": "Quanto ao impedimento de licitar e contratar, a Lei 14.133/2021 prevê prazo e alcance, respectivamente, de:",
+  "opts": [
+   "Até 3 anos, em todos os entes da Federação",
+   "De 3 a 6 anos, apenas no ente que aplicou a sanção",
+   "De 3 a 6 anos, em todos os entes da Federação",
+   "Até 3 anos, apenas no ente que aplicou a sanção"
+  ],
+  "a": 3,
+  "exp": "Impedimento: até 3 anos, só no ente sancionador. Inidoneidade: 3 a 6 anos, em todos os entes. A banca troca as duas combinações.",
+  "t": "7",
+  "dif": 2
+ },
+ {
+  "q": "Assinale a alternativa INCORRETA sobre as sanções da Lei 14.133/2021.",
+  "opts": [
+   "A declaração de inidoneidade tem prazo de 3 a 6 anos.",
+   "O impedimento de licitar e contratar vale por até 3 anos.",
+   "A multa, de 0,5% a 30% do valor do contrato, não pode ser aplicada junto com outra sanção.",
+   "A advertência é aplicada a infrações menos graves."
+  ],
+  "a": 2,
+  "exp": "A multa pode ser cumulada com outra sanção. As demais afirmações trazem o regime correto das sanções.",
+  "t": "7",
+  "dif": 3
+ },
+ {
+  "q": "Uma universidade precisa contratar um equipamento que só um fabricante produz, sem possibilidade de substituto. Nesse caso, a contratação direta é por:",
+  "opts": [
+   "Dispensa, pois a competição é possível, mas a lei a libera",
+   "Inexigibilidade, pois a competição é inviável",
+   "Licitação dispensada, como ocorre na alienação",
+   "Pregão obrigatório, com menor preço"
+  ],
+  "a": 1,
+  "exp": "Fornecedor exclusivo é hipótese típica de inexigibilidade (competir é inviável). Dispensa ocorre quando competir é possível, mas a lei libera, como no valor baixo ou na emergência.",
+  "t": "7",
+  "dif": 1
+ },
+ {
+  "q": "Quanto aos róis de contratação direta na Lei 14.133/2021:",
+  "opts": [
+   "O de dispensa é taxativo, e o de inexigibilidade, exemplificativo",
+   "O de dispensa é exemplificativo, e o de inexigibilidade, taxativo",
+   "Ambos são taxativos",
+   "Ambos são exemplificativos"
+  ],
+  "a": 0,
+  "exp": "A inexigibilidade usa a expressão 'em especial', então o rol é exemplificativo. O da dispensa é taxativo: só vale o que a lei lista.",
+  "t": "7",
+  "dif": 2
+ },
+ {
+  "q": "Na Lei 14.133/2021, o servidor designado para conduzir a licitação, inclusive o pregão, é o:",
+  "opts": [
+   "Agente de contratação",
+   "Presidente da comissão de licitação",
+   "Fiscal do contrato",
+   "Ordenador de despesas"
+  ],
+  "a": 0,
+  "exp": "O agente de contratação conduz a licitação até a homologação, e o pregoeiro é o agente que conduz o pregão. O fiscal acompanha a execução do contrato.",
+  "t": "7",
+  "dif": 1
+ },
+ {
+  "q": "O princípio que veda designar o mesmo agente para funções que, somadas, aumentam o risco de erro ou fraude é o da:",
+  "opts": [
+   "Vinculação ao edital",
+   "Julgamento objetivo",
+   "Economicidade",
+   "Segregação de funções"
+  ],
+  "a": 3,
+  "exp": "Segregação de funções é princípio da lei (art. 5º) e regra do art. 7º. A vinculação ao edital obriga a Administração e os licitantes às regras do edital.",
+  "t": "7",
+  "dif": 2
+ },
+ {
+  "q": "Em contrato de obra nova, o contratado é obrigado a aceitar acréscimos unilaterais de até:",
+  "opts": [
+   "10% do valor inicial atualizado",
+   "30% do valor inicial atualizado",
+   "25% do valor inicial atualizado",
+   "50% do valor inicial atualizado"
+  ],
+  "a": 2,
+  "exp": "O limite geral de acréscimos e supressões é 25% (art. 125). Só em reforma de edifício ou de equipamento os acréscimos chegam a 50%.",
+  "t": "7",
+  "dif": 2
+ },
+ {
+  "q": "Em contrato de reforma de edifício, os limites de alteração unilateral para acréscimos e supressões são, respectivamente:",
+  "opts": [
+   "25% e 50%",
+   "50% e 25%",
+   "25% e 25%",
+   "50% e 50%"
+  ],
+  "a": 1,
+  "exp": "Macete: 25 para tudo, 50 só para acréscimo em reforma. A supressão continua limitada a 25%.",
+  "t": "7",
+  "dif": 3
+ },
+ {
+  "q": "A garantia contratual, quando exigida no edital, tem como limite geral:",
+  "opts": [
+   "10% do valor inicial do contrato, sem hipótese de elevação",
+   "5% do valor inicial do contrato, podendo chegar a 10% em objetos complexos, com justificativa",
+   "5% do valor inicial do contrato, sem hipótese de elevação",
+   "20% do valor inicial do contrato, em qualquer caso"
+  ],
+  "a": 1,
+  "exp": "O limite geral é 5% do valor inicial. Em contratações de grande complexidade e risco, pode chegar a 10%, mediante justificativa (art. 98).",
+  "t": "7",
+  "dif": 2
+ },
+ {
+  "q": "Sobre o sistema de registro de preços, analise as assertivas:\nI. A ata tem vigência de 1 ano, prorrogável por igual período se o preço continuar vantajoso.\nII. A ata obriga a Administração a comprar todo o quantitativo registrado.\nIII. O sistema registra preços em ata para contratações futuras.",
+  "opts": [
+   "Apenas I e III estão corretas.",
+   "Apenas I e II estão corretas.",
+   "Apenas II e III estão corretas.",
+   "I, II e III estão corretas."
+  ],
+  "a": 0,
+  "exp": "A ata de registro de preços não obriga a Administração a contratar (art. 83). Ela apenas cria um cadastro de preços para uso futuro.",
+  "t": "7",
+  "dif": 2
+ },
+ {
+  "q": "Na segunda linha de defesa do controle das contratações públicas (art. 169 da Lei 14.133/2021) estão:",
+  "opts": [
+   "Os servidores e os agentes de contratação",
+   "O tribunal de contas e o órgão central de controle interno",
+   "Os licitantes e a sociedade civil",
+   "A assessoria jurídica e o controle interno do órgão"
+  ],
+  "a": 3,
+  "exp": "1ª linha: servidores, agentes de contratação e autoridades de governança. 2ª: assessoria jurídica e controle interno do órgão. 3ª: órgão central de controle interno e tribunal de contas.",
+  "t": "7",
+  "dif": 3
+ },
+ {
+  "q": "A divulgação do contrato no PNCP é, segundo a Lei 14.133/2021:",
+  "opts": [
+   "Mera faculdade da Administração",
+   "Exigida só após a conclusão da execução",
+   "Condição de eficácia do contrato",
+   "Dispensada nas contratações diretas"
+  ],
+  "a": 2,
+  "exp": "A divulgação no PNCP é condição de eficácia, com prazo contado da assinatura (20 dias úteis após licitação e 10 dias úteis na contratação direta).",
+  "t": "7",
+  "dif": 2
+ },
+ {
+  "q": "O critério de julgamento 'maior retorno econômico' é próprio dos:",
+  "opts": [
+   "Leilões de bens móveis, em que vence o maior lance",
+   "Concursos de projeto, em que vence a melhor técnica",
+   "Contratos de eficiência, em que o pagamento vem da economia gerada",
+   "Pregões de bens comuns, em que vence o menor preço"
+  ],
+  "a": 2,
+  "exp": "No contrato de eficiência o contratado é remunerado com parte da economia que gera à Administração. Maior lance é do leilão; melhor técnica, de serviços intelectuais e concursos.",
+  "t": "7",
+  "dif": 3
+ },
+ {
+  "q": "Na contratação direta indevida, com dolo, fraude ou erro grosseiro, respondem pelo dano ao erário:",
+  "opts": [
+   "Apenas o contratado",
+   "Solidariamente, o agente público e o contratado",
+   "Apenas o agente que homologou o processo",
+   "Somente a pessoa jurídica da Administração"
+  ],
+  "a": 1,
+  "exp": "Art. 73: o agente público e o contratado respondem solidariamente. A banca costuma apontar só um deles.",
+  "t": "7",
+  "dif": 3
+ },
+ {
+  "q": "Em regra, as empresas públicas e as sociedades de economia mista contratam segundo:",
+  "opts": [
+   "A Lei 13.303/2016, e não a Lei 14.133/2021",
+   "A Lei 14.133/2021, como as autarquias",
+   "A Lei 8.666/1993, ainda em vigor para elas",
+   "A Lei 10.520/2002, que rege o pregão"
+  ],
+  "a": 0,
+  "exp": "A 14.133 se aplica à administração direta, autarquias e fundações. As estatais seguem a Lei das Estatais (13.303/2016). A 8.666 e a 10.520 foram revogadas.",
+  "t": "7",
+  "dif": 2
  }
 ]
