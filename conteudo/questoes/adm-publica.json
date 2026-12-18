@@ -1,156 +1,964 @@
 [
  {
-  "q": "A validade de um concurso público, segundo a CF/88, é de:",
+  "q": "Segundo o art. 37 da Constituição Federal, o prazo de validade do concurso público é de:",
   "opts": [
-   "Até 1 ano, improrrogável",
-   "Até 2 anos, prorrogável uma vez por igual período",
-   "Até 4 anos",
-   "Até 2 anos, prorrogável duas vezes"
+   "até dois anos, prorrogável quantas vezes a Administração julgar necessário",
+   "até dois anos, prorrogável uma vez por igual período",
+   "até três anos, prorrogável uma vez por igual período",
+   "até um ano, prorrogável uma vez por igual período"
   ],
   "a": 1,
-  "exp": "CF, art. 37, III: até 2 anos, prorrogável uma vez por igual período."
+  "exp": "O inciso III fixa até 2 anos, prorrogável uma única vez, por igual período. A pegadinha clássica é trocar 'uma vez' por prorrogações ilimitadas.",
+  "t": "1",
+  "dif": 1
  },
  {
-  "q": "O servidor nomeado por concurso adquire estabilidade após:",
+  "q": "De acordo com a Constituição Federal, as funções de confiança são exercidas exclusivamente por:",
   "opts": [
-   "2 anos de exercício",
-   "3 anos de efetivo exercício e avaliação especial de desempenho",
-   "5 anos de exercício",
-   "A posse"
+   "servidores ocupantes de cargo efetivo",
+   "pessoas de fora da Administração, nos percentuais fixados em lei",
+   "servidores ocupantes de cargo em comissão",
+   "servidores temporários contratados para excepcional interesse público"
   ],
-  "a": 1,
-  "exp": "CF, art. 41: 3 anos de efetivo exercício, com avaliação especial de desempenho."
+  "a": 0,
+  "exp": "Função de confiança só pode ser ocupada por servidor efetivo, e só serve para direção, chefia e assessoramento. Quem admite pessoas de fora, nos limites da lei, é o cargo em comissão; a banca costuma trocar os dois.",
+  "t": "1",
+  "dif": 1
  },
  {
-  "q": "Pela Lei 8.112, o prazo para a posse é de:",
+  "q": "Um servidor ocupa o cargo de professor em universidade federal e foi aprovado em concurso para outro cargo de professor em escola estadual, havendo compatibilidade de horários. Nesse caso, a acumulação remunerada é:",
   "opts": [
-   "15 dias da posse",
-   "30 dias da publicação do ato de nomeação",
-   "60 dias da homologação",
-   "10 dias da nomeação"
+   "proibida, pois a Constituição veda toda acumulação remunerada de cargos",
+   "permitida somente se os dois cargos forem da mesma esfera federativa",
+   "permitida somente se o servidor renunciar à estabilidade em um dos cargos",
+   "permitida, por se enquadrar em exceção prevista na Constituição"
   ],
-  "a": 1,
-  "exp": "Posse em até 30 dias da publicação da nomeação; exercício em até 15 dias da posse."
+  "a": 3,
+  "exp": "A regra é a proibição, mas dois cargos de professor formam uma das três exceções, desde que haja compatibilidade de horários e respeito ao teto. A Constituição não exige que os cargos sejam da mesma esfera.",
+  "t": "1",
+  "dif": 2
  },
  {
-  "q": "Pela LAI, o órgão deve responder ao pedido de informação em até:",
+  "q": "Um motorista de autarquia federal, em serviço e dirigindo veículo oficial, colide com o carro de um particular e causa dano. Pela Constituição, a autarquia responde:",
   "opts": [
-   "10 dias",
-   "20 dias, prorrogáveis por mais 10",
-   "30 dias, prorrogáveis por mais 30",
-   "5 dias úteis"
-  ],
-  "a": 1,
-  "exp": "Resposta imediata ou em até 20 dias, prorrogáveis por mais 10, com justificativa."
- },
- {
-  "q": "Depois da reforma de 2021, a improbidade administrativa exige:",
-  "opts": [
-   "Culpa ou dolo",
-   "Apenas culpa grave",
-   "Dolo",
-   "Prejuízo acima de 100 salários"
+   "somente se a vítima provar dolo ou culpa do motorista, sem direito de regresso",
+   "subjetivamente, pois a responsabilidade objetiva se aplica apenas a concessionárias",
+   "objetivamente pelo dano, com direito de regresso contra o motorista se houver dolo ou culpa",
+   "apenas se o motorista for condenado antes em processo criminal"
   ],
   "a": 2,
-  "exp": "A Lei 14.230/2021 passou a exigir dolo em todas as modalidades de improbidade."
+  "exp": "O art. 37, §6º impõe responsabilidade objetiva: basta conduta, dano e nexo causal. O Estado depois cobra do agente (regresso), mas só nos casos de dolo ou culpa.",
+  "t": "1",
+  "dif": 2
  },
  {
-  "q": "Pela Lei 9.784, NÃO pode ser objeto de delegação:",
+  "q": "Assinale a alternativa INCORRETA sobre a estabilidade do servidor público (art. 41 da CF).",
   "opts": [
-   "Assinatura de ofícios",
-   "Decisão de recursos administrativos",
-   "Instrução de processos",
-   "Atendimento ao público"
+   "Adquire-se após dois anos de efetivo exercício, com avaliação especial de desempenho.",
+   "Exige avaliação especial de desempenho feita por comissão instituída para essa finalidade.",
+   "O servidor estável pode perder o cargo mediante processo administrativo com ampla defesa.",
+   "Alcança o servidor nomeado para cargo efetivo em virtude de concurso público."
   ],
-  "a": 1,
-  "exp": "Não se delegam: atos normativos, decisão de recursos e matérias de competência exclusiva."
+  "a": 0,
+  "exp": "Desde a EC 19/1998 a estabilidade exige 3 anos de efetivo exercício, e não 2. As demais afirmações estão corretas: concurso, avaliação especial e perda do cargo só por sentença transitada em julgado, processo administrativo com ampla defesa ou avaliação periódica.",
+  "t": "1",
+  "dif": 2
  },
  {
-  "q": "O ato que concede ao servidor a mudança de cargo por limitação física compatível chama-se:",
+  "q": "Uma autoridade nomeia o próprio sobrinho para cargo em comissão no órgão que dirige. Segundo a Súmula Vinculante 13 do STF, a nomeação é:",
   "opts": [
-   "Reversão",
-   "Readaptação",
-   "Recondução",
-   "Aproveitamento"
+   "vedada, pois a súmula alcança parentes até o 3º grau da autoridade nomeante",
+   "permitida, pois a vedação alcança apenas parentes até o 2º grau",
+   "permitida, pois cargo em comissão é de livre nomeação e exoneração",
+   "vedada somente se o cargo for de provimento efetivo"
   ],
-  "a": 1,
-  "exp": "Readaptação: investidura em cargo compatível com limitação física ou mental."
+  "a": 0,
+  "exp": "Sobrinho é parente colateral de 3º grau, e a Súmula Vinculante 13 proíbe nepotismo até esse grau, inclusive em cargo em comissão. O fato de ser de livre nomeação não afasta a proibição.",
+  "t": "1",
+  "dif": 3
  },
  {
-  "q": "Quanto ao prazo, as penas de suspensão prescrevem em:",
+  "q": "O teto remuneratório do funcionalismo federal corresponde ao subsídio mensal:",
   "opts": [
-   "180 dias",
-   "2 anos",
-   "5 anos",
-   "8 anos"
+   "do Presidente da República",
+   "dos Ministros de Estado",
+   "dos Deputados Federais",
+   "dos Ministros do Supremo Tribunal Federal"
   ],
-  "a": 1,
-  "exp": "Lei 8.112: 5 anos (demissão), 2 anos (suspensão) e 180 dias (advertência)."
+  "a": 3,
+  "exp": "O art. 37, XI da CF fixa como teto, na União, o subsídio dos Ministros do STF. Não é o do Presidente da República nem o dos ministros do Executivo.",
+  "t": "1",
+  "dif": 1
  },
  {
-  "q": "Na LGPD, o agente que decide sobre o tratamento dos dados pessoais é o:",
+  "q": "Sobre cargo em comissão e função de confiança, analise as afirmativas:\nI. O cargo em comissão pode ser ocupado por pessoa sem vínculo com a Administração, nos casos e percentuais previstos em lei.\nII. A função de confiança destina-se apenas a atribuições de direção, chefia e assessoramento.\nIII. A função de confiança pode ser exercida por qualquer pessoa aprovada em concurso, mesmo sem ocupar cargo efetivo.\nEstá correto o que se afirma em:",
   "opts": [
-   "Operador",
-   "Titular",
-   "Controlador",
-   "Encarregado"
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "a": 0,
+  "exp": "I e II estão certas. A III erra ao permitir função de confiança a quem não tem cargo efetivo: ela é privativa de servidor efetivo.",
+  "t": "1",
+  "dif": 3
+ },
+ {
+  "q": "Assinale a alternativa INCORRETA sobre a Administração Pública federal.",
+  "opts": [
+   "Empresa pública tem capital integralmente público.",
+   "Autarquia é criada por lei específica.",
+   "Órgão público possui personalidade jurídica própria.",
+   "Entidades da administração indireta são vinculadas a um ministério, sem subordinação hierárquica."
   ],
   "a": 2,
-  "exp": "O controlador toma as decisões; o operador trata em nome dele; o encarregado faz a comunicação."
+  "exp": "Órgão é apenas um centro de competências e não tem personalidade jurídica; quem tem é a pessoa a que ele pertence ou a entidade da administração indireta. As demais frases estão corretas.",
+  "t": "2",
+  "dif": 2
  },
  {
-  "q": "A única penalidade que a Comissão de Ética pode aplicar é a:",
+  "q": "A respeito da sociedade de economia mista, é correto afirmar que:",
   "opts": [
-   "Suspensão",
-   "Advertência",
-   "Censura",
-   "Demissão"
+   "é pessoa jurídica de direito privado, constituída como sociedade anônima, com maioria das ações com direito a voto pertencente ao poder público",
+   "é pessoa jurídica de direito público, constituída por lei como autarquia, com capital integralmente estatal",
+   "é pessoa jurídica de direito privado, constituída sob qualquer forma societária, com capital integralmente público",
+   "é pessoa jurídica de direito privado, sem fins lucrativos, instituída por autorização de lei como fundação"
+  ],
+  "a": 0,
+  "exp": "A sociedade de economia mista é sempre S.A., com maioria votante do poder público e possibilidade de capital privado. Capital 100% público e qualquer forma societária descrevem a empresa pública.",
+  "t": "2",
+  "dif": 3
+ },
+ {
+  "q": "A União, por lei, transfere a execução de determinado serviço a uma entidade com personalidade jurídica própria, sem subordinação hierárquica ao ministério. Esse fenômeno é denominado:",
+  "opts": [
+   "desconcentração, com hierarquia e poder de avocação",
+   "delegação de competência, revogável a qualquer tempo",
+   "avocação, em caráter excepcional e temporário",
+   "descentralização, com vinculação e controle finalístico"
+  ],
+  "a": 3,
+  "exp": "Descentralizar é transferir a execução a outra pessoa jurídica, entre as quais há vinculação, e não hierarquia. Desconcentrar é distribuir competências dentro da mesma pessoa jurídica.",
+  "t": "2",
+  "dif": 3
+ },
+ {
+  "q": "Segundo a Lei 8.112/1990, a investidura em cargo público ocorre com:",
+  "opts": [
+   "a nomeação",
+   "o exercício",
+   "a posse",
+   "a aprovação em concurso"
   ],
   "a": 2,
-  "exp": "Pelo Decreto 1.171, a comissão de ética aplica apenas a censura."
+  "exp": "A posse, com a assinatura do termo, é a investidura. A nomeação provê o cargo e o exercício é o início efetivo do trabalho; a banca costuma trocar os três.",
+  "t": "3",
+  "dif": 1
  },
  {
-  "q": "Pela LAI, uma informação classificada como secreta tem sigilo de:",
+  "q": "Um cidadão convocado pela Justiça Eleitoral para atuar como mesário em uma eleição é classificado como:",
   "opts": [
-   "5 anos",
-   "15 anos",
-   "25 anos",
-   "100 anos"
+   "servidor estatutário temporário, regido pela Lei 8.112",
+   "particular em colaboração com o Estado, também considerado agente público",
+   "empregado público, regido pela CLT",
+   "agente político, por exercer função eleitoral"
   ],
   "a": 1,
-  "exp": "Reservada 5 anos, secreta 15 anos, ultrassecreta 25 anos."
+  "exp": "Mesário e jurado são particulares em colaboração: exercem função pública sem vínculo funcional com o Estado, mas são agentes públicos em sentido amplo.",
+  "t": "3",
+  "dif": 2
  },
  {
-  "q": "A Agenda Ambiental na Administração Pública (A3P) é um programa do:",
+  "q": "Um empregado público de empresa pública federal, admitido por concurso, é regido:",
   "opts": [
-   "Ministério da Educação",
-   "Ministério do Meio Ambiente",
-   "TCU",
-   "CONARQ"
+   "pela CLT e não adquire a estabilidade prevista no art. 41 da Constituição",
+   "pela Lei 8.112 e adquire estabilidade após três anos de exercício",
+   "pela Lei 8.745/1993, como contratado temporário",
+   "pelo regime estatutário, mas sem direito a férias"
   ],
-  "a": 1,
-  "exp": "A A3P é do Ministério do Meio Ambiente e orienta práticas sustentáveis nos órgãos públicos."
+  "a": 0,
+  "exp": "Quem ocupa emprego público tem vínculo celetista e não tem a estabilidade do art. 41, que é do servidor de cargo efetivo. A Lei 8.112 vale para quem ocupa cargo.",
+  "t": "3",
+  "dif": 2
  },
  {
-  "q": "Qual destas funções só pode ser ocupada por servidor efetivo?",
+  "q": "Pela Lei 8.112/1990, a posse em cargo público deve ocorrer no prazo de:",
   "opts": [
-   "Cargo em comissão",
-   "Função de confiança",
-   "Contrato temporário",
-   "Mandato eletivo"
+   "15 dias contados da publicação do ato de provimento",
+   "30 dias contados da entrada em exercício",
+   "60 dias contados da publicação do ato de provimento",
+   "30 dias contados da publicação do ato de provimento"
   ],
-  "a": 1,
-  "exp": "Função de confiança: só servidor efetivo. Cargo em comissão: livre nomeação."
+  "a": 3,
+  "exp": "A posse é em até 30 dias da publicação do ato de provimento; o exercício vem depois, em até 15 dias da posse. Quem não toma posse no prazo tem o ato de provimento sem efeito.",
+  "t": "4",
+  "dif": 1
  },
  {
-  "q": "No processo administrativo federal, o prazo para recorrer é de:",
+  "q": "Um candidato tomou posse em cargo efetivo, mas não entrou em exercício no prazo legal. Nesse caso, ele será:",
   "opts": [
-   "5 dias",
-   "10 dias",
-   "20 dias",
-   "30 dias"
+   "demitido por abandono de cargo",
+   "advertido por escrito e mantido no cargo",
+   "exonerado de ofício",
+   "mantido no cargo, com a posse convalidada pela chefia"
+  ],
+  "a": 2,
+  "exp": "Quem toma posse e não entra em exercício em 15 dias é exonerado de ofício. O ato 'sem efeito' é a consequência de quem sequer toma posse no prazo.",
+  "t": "4",
+  "dif": 2
+ },
+ {
+  "q": "Sobre remoção e redistribuição na Lei 8.112/1990, é correto afirmar que:",
+  "opts": [
+   "a remoção desloca o cargo para outro Poder, e a redistribuição desloca o servidor dentro do mesmo quadro",
+   "a redistribuição desloca o cargo para outro órgão ou entidade do mesmo Poder, e a remoção desloca o servidor no âmbito do mesmo quadro",
+   "ambas deslocam o cargo e exigem apreciação prévia do órgão central do SIPEC",
+   "ambas deslocam o servidor e dependem sempre de pedido do interessado"
   ],
   "a": 1,
-  "exp": "Lei 9.784: recurso em 10 dias; a autoridade pode reconsiderar em 5 dias."
+  "exp": "Remoção: o servidor se desloca, no mesmo quadro, com ou sem mudança de sede. Redistribuição: o cargo é que vai para outro órgão ou entidade do mesmo Poder, com prévia apreciação do SIPEC.",
+  "t": "4",
+  "dif": 2
+ },
+ {
+  "q": "Um servidor estável foi demitido, mas a demissão foi invalidada por sentença judicial. O retorno dele ao cargo, com ressarcimento das vantagens, denomina-se:",
+  "opts": [
+   "reintegração",
+   "reversão",
+   "recondução",
+   "aproveitamento"
+  ],
+  "a": 0,
+  "exp": "Reintegração é o retorno do estável demitido quando a demissão é invalidada. Reversão é do aposentado; aproveitamento, de quem estava em disponibilidade; recondução, o retorno ao cargo anterior.",
+  "t": "4",
+  "dif": 2
+ },
+ {
+  "q": "As férias do servidor regido pela Lei 8.112/1990 são de 30 dias por ano e podem ser parceladas em até:",
+  "opts": [
+   "duas etapas, a critério exclusivo do servidor",
+   "quatro etapas, por determinação da chefia imediata",
+   "três etapas, a critério exclusivo do servidor",
+   "três etapas, se o servidor pedir e houver interesse da Administração"
+  ],
+  "a": 3,
+  "exp": "O parcelamento é em até 3 etapas, a pedido do servidor e se houver interesse da Administração. A pegadinha é dizer que depende só da vontade do servidor.",
+  "t": "4",
+  "dif": 3
+ },
+ {
+  "q": "Um servidor completou cinco anos de efetivo exercício. Pela Lei 8.112/1990, ele poderá requerer licença para capacitação por até:",
+  "opts": [
+   "três meses, sem remuneração",
+   "seis meses, com remuneração",
+   "três meses, com remuneração",
+   "três anos, sem remuneração"
+  ],
+  "a": 2,
+  "exp": "A licença para capacitação é concedida após cada 5 anos de exercício, por até 3 meses e com remuneração. Os três anos sem remuneração são a licença para interesses particulares.",
+  "t": "4",
+  "dif": 2
+ },
+ {
+  "q": "Segundo a Lei 8.112/1990, configura abandono de cargo a ausência intencional do servidor ao serviço por mais de:",
+  "opts": [
+   "60 dias consecutivos",
+   "30 dias consecutivos",
+   "30 dias interpolados, durante doze meses",
+   "15 dias consecutivos"
+  ],
+  "a": 1,
+  "exp": "Abandono é a ausência intencional por mais de 30 dias consecutivos. Não confundir com inassiduidade habitual, que é 60 dias interpoladamente em 12 meses.",
+  "t": "4",
+  "dif": 2
+ },
+ {
+  "q": "Um servidor faltou sem justificativa 20 dias em março, 25 em junho e 15 em setembro do mesmo ano, sempre com retorno ao serviço. Nessa situação, ele cometeu:",
+  "opts": [
+   "inassiduidade habitual, punível com demissão",
+   "abandono de cargo, pois faltou mais de 30 dias no ano",
+   "mera falta disciplinar, punível no máximo com advertência",
+   "infração inexistente, pois a lei exige 60 dias consecutivos"
+  ],
+  "a": 0,
+  "exp": "As faltas somam 60 dias interpolados em 12 meses, o que caracteriza inassiduidade habitual (art. 139), sujeita à demissão. Abandono exige mais de 30 dias consecutivos e intenção.",
+  "t": "4",
+  "dif": 3
+ },
+ {
+  "q": "A Lei 8.112/1990 proíbe o servidor de participar da gerência ou administração de sociedade privada, mas permite que ele participe da sociedade como:",
+  "opts": [
+   "gerente, desde que fora do horário de expediente",
+   "administrador, desde que sem receber remuneração",
+   "sócio-gerente, desde que haja compatibilidade de horários",
+   "acionista, cotista ou comanditário"
+  ],
+  "a": 3,
+  "exp": "O que se veda é gerir ou administrar a empresa ou exercer comércio. Ser acionista, cotista ou comanditário é permitido. Horário e ausência de remuneração não mudam a regra.",
+  "t": "4",
+  "dif": 2
+ },
+ {
+  "q": "Pelo art. 142 da Lei 8.112/1990, prescrevem em 5 anos, em 2 anos e em 180 dias, respectivamente, as penalidades de:",
+  "opts": [
+   "advertência, suspensão e demissão",
+   "suspensão, advertência e demissão",
+   "demissão, suspensão e advertência",
+   "demissão, advertência e suspensão"
+  ],
+  "a": 2,
+  "exp": "Demissão (e cassação e destituição de comissão) prescreve em 5 anos; suspensão em 2 anos; advertência em 180 dias. Macete: 5-2-180.",
+  "t": "4",
+  "dif": 2
+ },
+ {
+  "q": "Sobre sindicância e processo administrativo disciplinar (PAD) na Lei 8.112/1990, analise:\nI. A sindicância pode resultar em advertência ou suspensão de até 30 dias.\nII. Para aplicar suspensão por mais de 30 dias, o PAD é obrigatório.\nIII. A demissão de servidor estável pode ser aplicada diretamente ao final de sindicância.\nEstá correto o que se afirma em:",
+  "opts": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "a": 0,
+  "exp": "A sindicância só leva a arquivamento, advertência, suspensão de até 30 dias ou abertura de PAD. Suspensão maior, demissão, cassação e destituição exigem PAD, o que torna a III falsa.",
+  "t": "4",
+  "dif": 3
+ },
+ {
+  "q": "O processo administrativo disciplinar é conduzido por comissão composta por:",
+  "opts": [
+   "três servidores estáveis, designados pela autoridade competente",
+   "dois servidores estáveis, designados pelo chefe imediato",
+   "três servidores, estáveis ou não, designados pela autoridade competente",
+   "cinco servidores estáveis, designados pelo órgão central do SIPEC"
+  ],
+  "a": 0,
+  "exp": "A comissão do PAD tem 3 servidores estáveis. O prazo de conclusão é 60 dias, prorrogáveis por igual prazo. Os 2 servidores da pegadinha são do rito sumário.",
+  "t": "4",
+  "dif": 1
+ },
+ {
+  "q": "Concluído o PAD, a autoridade julgadora deve proferir sua decisão no prazo de:",
+  "opts": [
+   "10 dias, contados do recebimento do processo",
+   "30 dias, contados da publicação do ato que constituiu a comissão",
+   "60 dias, contados do recebimento do processo",
+   "20 dias, contados do recebimento do processo"
+  ],
+  "a": 3,
+  "exp": "A comissão tem 60 dias (prorrogáveis por mais 60) para concluir; a autoridade julgadora tem 20 dias, contados do recebimento do processo. Macete: 60-20.",
+  "t": "4",
+  "dif": 2
+ },
+ {
+  "q": "Assinale a alternativa INCORRETA sobre as responsabilidades do servidor na Lei 8.112/1990.",
+  "opts": [
+   "As instâncias civil, penal e administrativa são, em regra, independentes.",
+   "A absolvição criminal por falta de provas afasta a responsabilidade administrativa.",
+   "A responsabilidade administrativa é afastada se a absolvição criminal negar a existência do fato.",
+   "O servidor responde civilmente pelo prejuízo causado por dolo ou culpa."
+  ],
+  "a": 1,
+  "exp": "Só a absolvição que negue a existência do fato ou a autoria afasta a punição administrativa. Absolvição por falta de provas não impede o processo disciplinar.",
+  "t": "4",
+  "dif": 3
+ },
+ {
+  "q": "A única penalidade que a Comissão de Ética pode aplicar ao servidor, conforme o Decreto 1.171/1994, é a:",
+  "opts": [
+   "advertência",
+   "censura",
+   "suspensão",
+   "destituição de função"
+  ],
+  "a": 1,
+  "exp": "A comissão de ética só aplica censura. Qualquer pena mais grave depende de processo disciplinar na forma da Lei 8.112. Advertência é pena disciplinar, não de ética.",
+  "t": "5",
+  "dif": 1
+ },
+ {
+  "q": "O Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal foi instituído pelo:",
+  "opts": [
+   "Decreto 1.171/1994",
+   "Decreto 6.029/2007",
+   "Lei 12.813/2013",
+   "Lei 8.429/1992"
+  ],
+  "a": 0,
+  "exp": "O Código é o Decreto 1.171/1994. O Decreto 6.029/2007 instituiu o Sistema de Gestão da Ética; a Lei 12.813 trata de conflito de interesses e a Lei 8.429, de improbidade.",
+  "t": "5",
+  "dif": 1
+ },
+ {
+  "q": "Segundo o Código de Ética do servidor público civil federal, deixar pessoas em filas ou esperando solução que compete ao setor em que trabalha causa:",
+  "opts": [
+   "mera irregularidade sem repercussão para o usuário",
+   "dano patrimonial presumido à Administração",
+   "falta leve, apenas quando houver reincidência",
+   "dano moral ao usuário"
+  ],
+  "a": 3,
+  "exp": "O Código afirma que deixar pessoas esperando solução que cabe ao setor causa dano moral ao usuário. É um ponto clássico de prova.",
+  "t": "5",
+  "dif": 2
+ },
+ {
+  "q": "No Sistema de Gestão da Ética do Poder Executivo Federal (Decreto 6.029/2007), ocupa o topo, vinculada à Presidência da República, a:",
+  "opts": [
+   "Controladoria-Geral da União",
+   "Comissão Mista de Reavaliação de Informações",
+   "Comissão de Ética Pública",
+   "Autoridade Nacional de Proteção de Dados"
+  ],
+  "a": 2,
+  "exp": "O Sistema é formado pela Comissão de Ética Pública (CEP), pelas comissões de ética dos órgãos e demais comissões equivalentes. CGU, CMRI e ANPD pertencem a outros sistemas.",
+  "t": "5",
+  "dif": 3
+ },
+ {
+  "q": "Desde a Lei 14.230/2021, a configuração de ato de improbidade administrativa exige:",
+  "opts": [
+   "culpa ou dolo, indistintamente",
+   "dolo do agente",
+   "apenas culpa grave",
+   "mera voluntariedade na conduta"
+  ],
+  "a": 1,
+  "exp": "A reforma acabou com a improbidade culposa: só há ato ímprobo com dolo, e a mera voluntariedade do agente não basta.",
+  "t": "6",
+  "dif": 1
+ },
+ {
+  "q": "O prazo de prescrição para a ação de improbidade administrativa, segundo a Lei 8.429/1992 reformada, é de:",
+  "opts": [
+   "8 anos, contados da ocorrência do fato",
+   "5 anos, contados da ocorrência do fato",
+   "10 anos, contados da ciência do fato",
+   "4 anos, contados da ocorrência do fato"
+  ],
+  "a": 0,
+  "exp": "A prescrição é de 8 anos. Os 4 anos são da prescrição intercorrente, que recomeça pela metade após cada causa de interrupção. Os 5 anos eram do regime antigo.",
+  "t": "6",
+  "dif": 1
+ },
+ {
+  "q": "Um servidor recebeu propina para favorecer uma empresa em contrato com a universidade. O ato se enquadra, na Lei de Improbidade, como:",
+  "opts": [
+   "lesão ao erário (art. 10)",
+   "violação de princípios da Administração (art. 11)",
+   "conduta que não configura improbidade, pois só é crime",
+   "enriquecimento ilícito (art. 9º)"
+  ],
+  "a": 3,
+  "exp": "Receber vantagem patrimonial indevida em razão do cargo é o núcleo do art. 9º, e uma conduta pode ser crime e improbidade ao mesmo tempo, em instâncias independentes.",
+  "t": "6",
+  "dif": 2
+ },
+ {
+  "q": "Entre as sanções previstas na Lei de Improbidade para os atos do art. 11 (violação de princípios), consta:",
+  "opts": [
+   "suspensão dos direitos políticos por até 4 anos",
+   "perda dos bens ou valores acrescidos ilicitamente ao patrimônio",
+   "multa civil de até 24 vezes o valor da remuneração do agente",
+   "perda da função pública do agente"
+  ],
+  "a": 2,
+  "exp": "Após a reforma, o art. 11 não prevê suspensão de direitos políticos nem perda da função: as sanções são a multa civil de até 24 vezes a remuneração e a proibição de contratar por até 4 anos.",
+  "t": "6",
+  "dif": 3
+ },
+ {
+  "q": "O acordo de não persecução cível (ANPC) na improbidade administrativa exige, entre outros requisitos:",
+  "opts": [
+   "prévia condenação transitada em julgado do agente",
+   "integral ressarcimento do dano e reversão da vantagem indevida obtida",
+   "dispensa de homologação judicial do acordo",
+   "dispensa de oitiva do ente lesado"
+  ],
+  "a": 1,
+  "exp": "O acordo é feito pelo Ministério Público, com ressarcimento integral do dano e reversão da vantagem indevida, oitiva do ente lesado e homologação judicial.",
+  "t": "6",
+  "dif": 3
+ },
+ {
+  "q": "Assinale a alternativa INCORRETA sobre a improbidade administrativa após a Lei 14.230/2021.",
+  "opts": [
+   "Somente o Ministério Público pode propor a ação de improbidade, segundo o STF.",
+   "A ação de improbidade tem natureza sancionatória e caráter pessoal.",
+   "O ressarcimento de dano causado por improbidade dolosa é imprescritível, segundo o STF.",
+   "As sanções só são executadas após o trânsito em julgado da condenação."
+  ],
+  "a": 0,
+  "exp": "O STF (ADI 7042 e 7043) reconheceu que a pessoa jurídica lesada também pode propor a ação, e não só o Ministério Público. As demais afirmações estão corretas.",
+  "t": "6",
+  "dif": 3
+ },
+ {
+  "q": "Na Lei 9.784/1999, o prazo para interpor recurso administrativo, em regra, é de:",
+  "opts": [
+   "5 dias, contados da ciência da decisão",
+   "15 dias, contados da divulgação oficial da decisão",
+   "30 dias, contados da ciência da decisão",
+   "10 dias, contados da ciência ou da divulgação oficial da decisão"
+  ],
+  "a": 3,
+  "exp": "O recurso tem prazo de 10 dias. A reconsideração pela autoridade que decidiu é de 5 dias. Os 30 dias aparecem na Lei 8.112, não na 9.784.",
+  "t": "7",
+  "dif": 1
+ },
+ {
+  "q": "Encerrada a instrução, a Administração tem o dever de decidir no prazo de:",
+  "opts": [
+   "até 60 dias, sem possibilidade de prorrogação",
+   "até 15 dias, prorrogável por mais 5 dias",
+   "até 30 dias, prorrogável por igual período, com motivação expressa",
+   "até 10 dias, prorrogável por igual período"
+  ],
+  "a": 2,
+  "exp": "A decisão sai em até 30 dias após a instrução, podendo haver prorrogação por igual período, desde que expressamente motivada.",
+  "t": "7",
+  "dif": 2
+ },
+ {
+  "q": "Segundo a Lei 9.784/1999, entre as atribuições abaixo, a que NÃO pode ser delegada é:",
+  "opts": [
+   "o recebimento de documentos e requerimentos protocolados",
+   "a decisão de recursos administrativos",
+   "a intimação do interessado para ciência de decisão",
+   "a prestação de informações sobre o andamento do processo"
+  ],
+  "a": 1,
+  "exp": "Não se delegam a edição de atos normativos, a decisão de recursos administrativos e as matérias de competência exclusiva (CE-NO-RE). Atos de rotina e ciência ao interessado podem ser delegados.",
+  "t": "7",
+  "dif": 2
+ },
+ {
+  "q": "Um servidor que conduz um processo administrativo é amigo íntimo do interessado. De acordo com a Lei 9.784/1999, essa situação caracteriza:",
+  "opts": [
+   "suspeição, que pode ser arguida pelo interessado",
+   "impedimento, que o servidor deve comunicar à autoridade e dele se abster",
+   "impedimento, que somente o interessado pode arguir",
+   "situação sem efeito sobre a atuação, desde que o ato seja motivado"
+  ],
+  "a": 0,
+  "exp": "Amizade íntima e inimizade notória são hipóteses de suspeição, que o interessado pode arguir. O impedimento é situação objetiva, como interesse na causa ou atuação anterior como perito.",
+  "t": "7",
+  "dif": 3
+ },
+ {
+  "q": "O direito da Administração de anular atos administrativos de que decorram efeitos favoráveis aos destinatários decai em:",
+  "opts": [
+   "10 anos, contados da data em que foram praticados, salvo comprovada má-fé",
+   "5 anos, contados da data em que foram praticados, mesmo havendo má-fé",
+   "não ocorre decadência, pois a ilegalidade nunca convalida",
+   "5 anos, contados da data em que foram praticados, salvo comprovada má-fé"
+  ],
+  "a": 3,
+  "exp": "A decadência é de 5 anos para anular atos favoráveis, contada do ato, salvo má-fé comprovada. Em efeitos patrimoniais contínuos, conta-se do primeiro pagamento.",
+  "t": "7",
+  "dif": 3
+ },
+ {
+  "q": "Sobre o recurso administrativo na Lei 9.784/1999, analise:\nI. Em regra, não tem efeito suspensivo.\nII. Tramita em no máximo três instâncias administrativas, salvo disposição legal diversa.\nIII. Exige caução como condição de admissibilidade, em todos os casos.\nEstá correto o que se afirma em:",
+  "opts": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "a": 0,
+  "exp": "O recurso em regra não tem efeito suspensivo e tramita em até 3 instâncias. Não se exige caução, salvo se a lei exigir; por isso a III é falsa.",
+  "t": "7",
+  "dif": 3
+ },
+ {
+  "q": "Na Lei de Acesso à Informação, se não for possível a resposta imediata, o órgão tem 20 dias para responder, prorrogáveis por:",
+  "opts": [
+   "mais 20 dias, sem necessidade de justificativa",
+   "mais 10 dias, com justificativa expressa e ciência do requerente",
+   "mais 30 dias, com justificativa expressa",
+   "mais 5 dias, com ciência do requerente"
+  ],
+  "a": 1,
+  "exp": "O prazo é 20 + 10 dias, e a prorrogação exige justificativa expressa e ciência do requerente. Quem escreve 30 dias esquece que 30 é o total, e não a prorrogação.",
+  "t": "8",
+  "dif": 1
+ },
+ {
+  "q": "Os prazos máximos de restrição de acesso às informações classificadas como ultrassecreta, secreta e reservada são, respectivamente:",
+  "opts": [
+   "25, 15 e 5 anos",
+   "15, 10 e 5 anos",
+   "30, 20 e 10 anos",
+   "25, 10 e 5 anos"
+  ],
+  "a": 0,
+  "exp": "Ultrassecreta 25 anos, secreta 15 e reservada 5. Só a ultrassecreta pode ser prorrogada, uma única vez.",
+  "t": "8",
+  "dif": 1
+ },
+ {
+  "q": "Um cidadão solicita ao Serviço de Informação ao Cidadão da UFBA cópia de um contrato celebrado pela universidade, e o servidor exige que ele explique para que quer a informação. A exigência é:",
+  "opts": [
+   "devida, pois o interesse do requerente justifica o acesso",
+   "devida, pois toda informação pública exige justificativa escrita",
+   "indevida, pois o pedido pode ser feito sem identificação do requerente",
+   "indevida, pois são vedadas exigências sobre os motivos do pedido"
+  ],
+  "a": 3,
+  "exp": "A LAI veda exigências sobre os motivos do pedido, mas exige identificação do requerente e especificação da informação. O erro da última alternativa é achar que o pedido pode ser anônimo.",
+  "t": "8",
+  "dif": 2
+ },
+ {
+  "q": "Segundo a LAI, a informação pessoal relativa à intimidade, vida privada, honra e imagem tem acesso restrito, independentemente de classificação, pelo prazo máximo de:",
+  "opts": [
+   "25 anos, contados da data de sua produção",
+   "50 anos, contados da data de sua produção",
+   "100 anos, contados da data de sua produção",
+   "15 anos, prorrogáveis uma única vez"
+  ],
+  "a": 2,
+  "exp": "A informação pessoal fica restrita por 100 anos, sem precisar de classificação. Ela não é um grau de sigilo (ultrassecreta, secreta, reservada).",
+  "t": "8",
+  "dif": 2
+ },
+ {
+  "q": "O titular de uma autarquia federal, no âmbito da LAI, pode classificar informação como:",
+  "opts": [
+   "ultrassecreta, secreta ou reservada",
+   "secreta ou reservada, mas não como ultrassecreta",
+   "somente reservada",
+   "somente ultrassecreta"
+  ],
+  "a": 1,
+  "exp": "Quanto mais alto o grau de sigilo, menos autoridades podem aplicá-lo. Titulares de autarquias classificam em secreta e reservada; ultrassecreta é de autoridades como Presidente, Vice, ministros e comandantes militares.",
+  "t": "8",
+  "dif": 3
+ },
+ {
+  "q": "Assinale a alternativa INCORRETA sobre a Lei de Acesso à Informação.",
+  "opts": [
+   "Entidades privadas sem fins lucrativos que recebem recursos públicos não se submetem à lei, mesmo quanto a esses recursos.",
+   "O recurso contra a negativa de acesso deve ser interposto em 10 dias da ciência.",
+   "A busca e o fornecimento da informação são gratuitos, cobrando-se apenas o custo de reprodução.",
+   "Ao fim do prazo de classificação, a informação se torna pública."
+  ],
+  "a": 0,
+  "exp": "A LAI alcança as entidades privadas sem fins lucrativos que recebem recursos públicos, no que couber e quanto a esses recursos. As demais frases estão corretas.",
+  "t": "8",
+  "dif": 2
+ },
+ {
+  "q": "Na LGPD, a pessoa natural ou jurídica, pública ou privada, a quem competem as decisões referentes ao tratamento de dados pessoais é o:",
+  "opts": [
+   "operador",
+   "encarregado",
+   "titular",
+   "controlador"
+  ],
+  "a": 3,
+  "exp": "O controlador decide; o operador trata os dados em nome dele, seguindo suas instruções; o encarregado faz a comunicação com titulares e ANPD; o titular é o dono dos dados.",
+  "t": "9",
+  "dif": 1
+ },
+ {
+  "q": "Na LGPD, o encarregado (DPO) é a pessoa indicada para:",
+  "opts": [
+   "decidir sobre as finalidades e os meios do tratamento de dados",
+   "realizar o tratamento de dados pessoais em nome do controlador",
+   "atuar como canal de comunicação entre o controlador, os titulares e a ANPD",
+   "aplicar sanções administrativas pelo descumprimento da lei"
+  ],
+  "a": 2,
+  "exp": "O encarregado é o canal de comunicação. Quem decide é o controlador, quem executa é o operador e quem sanciona é a ANPD. Os agentes de tratamento são apenas controlador e operador.",
+  "t": "9",
+  "dif": 2
+ },
+ {
+  "q": "Uma universidade pública utiliza o CPF e o endereço dos servidores para processar a folha de pagamento. A hipótese legal que autoriza esse tratamento é:",
+  "opts": [
+   "o consentimento do titular, que é sempre indispensável",
+   "o cumprimento de obrigação legal ou regulatória do controlador",
+   "o legítimo interesse da universidade, em qualquer caso",
+   "a proteção do crédito, prevista para entes públicos"
+  ],
+  "a": 1,
+  "exp": "O consentimento é só uma das dez bases legais. Para a folha de pagamento, o tratamento decorre de obrigação legal, dispensando o consentimento.",
+  "t": "9",
+  "dif": 2
+ },
+ {
+  "q": "Entre os dados abaixo, é considerado dado pessoal sensível pela LGPD:",
+  "opts": [
+   "a filiação a sindicato",
+   "o nome completo",
+   "o número do CPF",
+   "o endereço de e-mail"
+  ],
+  "a": 0,
+  "exp": "Dado sensível inclui origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato, dado de saúde, vida sexual, dado genético ou biométrico. Nome, CPF e e-mail são dados pessoais comuns.",
+  "t": "9",
+  "dif": 1
+ },
+ {
+  "q": "Quanto às sanções administrativas da LGPD aplicáveis ao poder público, é correto afirmar que:",
+  "opts": [
+   "aplica-se a multa simples de até 2% do faturamento do órgão",
+   "não se aplica nenhuma sanção administrativa da ANPD",
+   "aplica-se apenas a multa diária, limitada a R$ 50 milhões",
+   "não se aplicam as multas simples e diária, mas podem ser aplicadas as demais sanções"
+  ],
+  "a": 3,
+  "exp": "O art. 52, §3º afasta as multas, mas permite advertência, publicização da infração, bloqueio, eliminação e suspensão, sem prejuízo da Lei 8.112, da improbidade e da LAI.",
+  "t": "9",
+  "dif": 3
+ },
+ {
+  "q": "Assinale a alternativa INCORRETA sobre a LGPD.",
+  "opts": [
+   "O consentimento é exigido para qualquer tratamento de dados pessoais.",
+   "A ANPD é autarquia de natureza especial.",
+   "O consentimento pode ser revogado a qualquer momento, por procedimento gratuito e facilitado.",
+   "O operador responde solidariamente quando descumpre a lei ou as instruções lícitas do controlador."
+  ],
+  "a": 0,
+  "exp": "A LGPD prevê dez bases legais, e o consentimento é apenas uma delas. As demais alternativas estão corretas.",
+  "t": "9",
+  "dif": 2
+ },
+ {
+  "q": "Não é modalidade de licitação prevista na Lei 14.133/2021:",
+  "opts": [
+   "pregão",
+   "tomada de preços",
+   "concorrência",
+   "diálogo competitivo"
+  ],
+  "a": 1,
+  "exp": "A Lei 14.133 prevê pregão, concorrência, concurso, leilão e diálogo competitivo. Convite e tomada de preços deixaram de existir com a revogação da Lei 8.666/1993.",
+  "t": "10",
+  "dif": 1
+ },
+ {
+  "q": "Em contrato regido pela Lei 14.133/2021, o contratado é obrigado a aceitar acréscimos unilaterais de até 25% do valor inicial atualizado e, em caso de reforma de edifício ou de equipamento, de até:",
+  "opts": [
+   "50%",
+   "30%",
+   "35%",
+   "100%"
+  ],
+  "a": 0,
+  "exp": "O limite geral é 25%; na reforma de edifício ou de equipamento, os acréscimos podem chegar a 50%.",
+  "t": "10",
+  "dif": 2
+ },
+ {
+  "q": "Pela Lei 14.133/2021, a garantia contratual pode ser exigida, em regra, em valor de até:",
+  "opts": [
+   "10% do valor inicial do contrato, sem necessidade de justificativa",
+   "3% do valor inicial do contrato",
+   "15% do valor inicial do contrato",
+   "5% do valor inicial do contrato"
+  ],
+  "a": 3,
+  "exp": "O limite é de 5%, podendo chegar a 10% quando justificado pela complexidade técnica e pelos riscos. O contratado escolhe a modalidade entre as previstas.",
+  "t": "10",
+  "dif": 2
+ },
+ {
+  "q": "Segundo o Decreto 9.830/2019, que regulamenta dispositivos da LINDB, o agente público só responde pessoalmente por suas decisões ou opiniões técnicas em caso de:",
+  "opts": [
+   "culpa leve, levíssima ou grave",
+   "qualquer erro, ainda que escusável",
+   "dolo ou erro grosseiro",
+   "apenas dolo, nunca erro grosseiro"
+  ],
+  "a": 2,
+  "exp": "A responsabilidade pessoal exige dolo ou erro grosseiro, que é o erro manifesto, evidente e inescusável. Culpa leve não gera responsabilização pessoal pela decisão.",
+  "t": "11",
+  "dif": 2
+ },
+ {
+  "q": "A responsabilidade da pessoa jurídica pelos atos lesivos previstos na Lei Anticorrupção (Lei 12.846/2013) é:",
+  "opts": [
+   "subjetiva, exigindo prova de culpa da empresa",
+   "objetiva, nas esferas administrativa e civil",
+   "objetiva, mas exclui a responsabilidade das pessoas físicas",
+   "exclusivamente penal, mediante condenação dos sócios"
+  ],
+  "a": 1,
+  "exp": "A empresa responde objetivamente, sem prova de culpa, e isso não exclui a responsabilidade das pessoas físicas na medida da sua culpabilidade. O processo é o PAR.",
+  "t": "11",
+  "dif": 3
+ },
+ {
+  "q": "A Lei 14.129/2021 estabelece princípios, regras e instrumentos para:",
+  "opts": [
+   "o Governo Digital e o aumento da eficiência pública",
+   "a proteção dos dados pessoais dos cidadãos",
+   "o acesso a informações públicas por qualquer pessoa",
+   "as licitações e os contratos administrativos"
+  ],
+  "a": 0,
+  "exp": "A Lei 14.129 trata de Governo Digital. A proteção de dados é a LGPD (13.709), o acesso à informação é a LAI (12.527) e as licitações são a Lei 14.133.",
+  "t": "12",
+  "dif": 1
+ },
+ {
+  "q": "Um cidadão solicita um benefício à UFBA, e o órgão exige certidão que o próprio governo já possui em base de dados oficial. À luz do Governo Digital, a exigência é:",
+  "opts": [
+   "regular, pois cada órgão pode definir livremente seus requisitos",
+   "regular, desde que a certidão seja apresentada em cópia autenticada",
+   "indevida somente se o pedido tiver sido feito presencialmente",
+   "indevida, pois o Estado não deve exigir documento que já conste de base de dados oficial"
+  ],
+  "a": 3,
+  "exp": "Desburocratizar é não pedir de novo o que o Estado já tem. A autenticação de cópia também é dispensada pela Lei 13.726/2018.",
+  "t": "12",
+  "dif": 2
+ },
+ {
+  "q": "Segundo a Lei 8.159/1991, o documento que não é de uso corrente no órgão produtor, mas aguarda eliminação ou recolhimento para guarda permanente por interesse administrativo, está na idade:",
+  "opts": [
+   "corrente",
+   "permanente",
+   "intermediária",
+   "histórica"
+  ],
+  "a": 2,
+  "exp": "A fase intermediária é a de espera pelo prazo de guarda, definido pela tabela de temporalidade, até a eliminação ou o recolhimento.",
+  "t": "13",
+  "dif": 1
+ },
+ {
+  "q": "Sobre a Lei 8.159/1991, analise:\nI. A eliminação de documentos públicos só ocorre com autorização da instituição arquivística pública.\nII. Os documentos de valor permanente são inalienáveis e imprescritíveis.\nIII. O CONARQ executa a guarda dos documentos permanentes do Poder Executivo federal.\nEstá correto o que se afirma em:",
+  "opts": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e III."
+  ],
+  "a": 0,
+  "exp": "O CONARQ define a política nacional de arquivos; quem recolhe e preserva os documentos do Executivo federal é o Arquivo Nacional. As duas primeiras frases estão corretas.",
+  "t": "13",
+  "dif": 2
+ },
+ {
+  "q": "Um órgão público adquire computadores e cartuchos de toner. Pelo critério usual de classificação de materiais, os computadores e os cartuchos são, respectivamente:",
+  "opts": [
+   "material permanente e material de consumo",
+   "material de consumo e material permanente",
+   "ambos material permanente, com plaqueta",
+   "ambos material de consumo, controlado em almoxarifado"
+  ],
+  "a": 0,
+  "exp": "Permanente dura mais de 2 anos e é tombado com plaqueta no patrimônio; consumo acaba com o uso e fica no almoxarifado.",
+  "t": "14",
+  "dif": 2
+ },
+ {
+  "q": "Um imóvel público desocupado, sem destinação pública, é classificado pelo Código Civil como bem:",
+  "opts": [
+   "de uso especial, inalienável enquanto afetado",
+   "de uso comum do povo, inalienável por natureza",
+   "dominical, que pode ser adquirido por usucapião",
+   "dominical, que pode ser alienado nas condições previstas em lei"
+  ],
+  "a": 3,
+  "exp": "Bens dominicais não têm destinação pública e podem ser alienados com as exigências da lei. Nenhum bem público pode ser usucapido.",
+  "t": "14",
+  "dif": 2
+ },
+ {
+  "q": "A Agenda Ambiental na Administração Pública (A3P) é um programa:",
+  "opts": [
+   "do Ministério do Meio Ambiente, de adesão obrigatória para todos os órgãos",
+   "do Ministério do Planejamento, de adesão voluntária",
+   "do Ministério do Meio Ambiente, de adesão voluntária",
+   "do Ministério da Educação, de adesão obrigatória para as universidades"
+  ],
+  "a": 2,
+  "exp": "A A3P é do MMA e a adesão é voluntária, por termo de adesão. As bancas trocam o órgão e o caráter da adesão.",
+  "t": "15",
+  "dif": 2
+ },
+ {
+  "q": "A Lei 13.460/2017 é conhecida como:",
+  "opts": [
+   "Código de Ética do Servidor Público",
+   "Código de Defesa do Usuário do Serviço Público",
+   "Lei de Acesso à Informação",
+   "Estatuto dos Servidores Públicos Federais"
+  ],
+  "a": 1,
+  "exp": "A Lei 13.460/2017 fixa direitos e deveres do usuário, a Carta de Serviços, as ouvidorias e os conselhos de usuários.",
+  "t": "16",
+  "dif": 1
+ },
+ {
+  "q": "Pela Lei 13.460/2017, a resposta conclusiva da ouvidoria à manifestação do usuário deve ser dada em 30 dias, prorrogáveis:",
+  "opts": [
+   "uma única vez, por igual período, mediante justificativa",
+   "sucessivas vezes, enquanto durar a apuração",
+   "uma única vez, por 10 dias, sem necessidade de justificativa",
+   "por até 60 dias, sem possibilidade de nova prorrogação"
+  ],
+  "a": 0,
+  "exp": "O prazo é 30 dias, prorrogáveis uma única vez por igual período, com justificativa: no máximo 30 + 30.",
+  "t": "16",
+  "dif": 1
+ },
+ {
+  "q": "Um servidor, ao atender um cidadão, exige reconhecimento de firma em uma declaração, sem haver dúvida sobre a autenticidade do documento. Segundo a Lei 13.460/2017, a exigência é:",
+  "opts": [
+   "devida, pois toda declaração particular exige reconhecimento de firma",
+   "devida, desde que o cidadão seja maior de 18 anos",
+   "indevida somente para pessoas idosas ou com deficiência",
+   "indevida, pois só se pode exigir reconhecimento de firma havendo dúvida de autenticidade"
+  ],
+  "a": 3,
+  "exp": "O agente deve autenticar a cópia à vista do original e é proibido exigir reconhecimento de firma, salvo dúvida de autenticidade.",
+  "t": "16",
+  "dif": 2
+ },
+ {
+  "q": "Um ataque deixa o sistema acadêmico da universidade fora do ar durante um dia, impedindo o acesso dos usuários. Esse incidente compromete principalmente a:",
+  "opts": [
+   "confidencialidade",
+   "integridade",
+   "disponibilidade",
+   "irretratabilidade"
+  ],
+  "a": 2,
+  "exp": "Disponibilidade é o acesso à informação quando necessário. Confidencialidade é o acesso só a quem tem direito, e integridade é a não alteração indevida.",
+  "t": "17",
+  "dif": 2
+ },
+ {
+  "q": "Segundo o Manual de Redação da Presidência da República (3ª edição), aviso, ofício e memorando:",
+  "opts": [
+   "têm formatos distintos, cada um com diagramação própria",
+   "seguem o mesmo padrão de diagramação (padrão ofício), mudando o emissor e o destinatário",
+   "são usados apenas na comunicação entre unidades do mesmo órgão",
+   "são usados apenas na comunicação com particulares"
+  ],
+  "a": 1,
+  "exp": "No Manual atual, os três usam o padrão ofício. O ofício é, em regra, comunicação externa, e o memorando, entre unidades do mesmo órgão.",
+  "t": "18",
+  "dif": 2
+ },
+ {
+  "q": "Segundo a Lei 9.192/1995, os reitores das universidades federais são:",
+  "opts": [
+   "nomeados pelo Presidente da República, a partir de lista tríplice organizada pelo colegiado máximo da instituição",
+   "eleitos diretamente pela comunidade, cabendo ao Presidente apenas homologar",
+   "nomeados pelo Ministro da Educação, a partir de lista tríplice de professores",
+   "escolhidos pelo colegiado máximo, sem participação do Presidente da República"
+  ],
+  "a": 0,
+  "exp": "A nomeação é do Presidente, com lista tríplice do colegiado máximo; ele pode escolher qualquer dos três. A consulta à comunidade é prática, não regra legal.",
+  "t": "19",
+  "dif": 2
  }
 ]

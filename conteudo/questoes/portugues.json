@@ -160,11 +160,11 @@
   "opts": [
    "anti-social, autoescola, vice-reitor",
    "antissocial, autoescola, recém-nascido",
-   "ultrassom, reeleição, sem terra",
+   "ultra-som, reeleição, sem-terra",
    "contra-regra, ex-diretor, coautor"
   ],
   "a": 1,
-  "exp": "Prefixo terminado em vogal + s ou r: junta e dobra (antissocial, contrarregra); vogal diferente: junta (autoescola); recém-, vice-, ex- e sem- sempre com hífen. Os erros nas demais são \"anti-social\", \"sem terra\" (sem-terra) e \"contra-regra\".",
+  "exp": "Prefixo terminado em vogal + s ou r: junta e dobra (antissocial, contrarregra); vogal diferente: junta (autoescola); recém-, vice-, ex- e sem- levam hífen (recém-nascido, vice-reitor, sem-terra). Os erros nas demais: \"anti-social\", \"ultra-som\" (o certo é ultrassom) e \"contra-regra\" (o certo é contrarregra).",
   "t": "4",
   "dif": 3
  },
@@ -445,12 +445,12 @@
   "q": "Assinale a frase que apresenta erro de regência.",
   "opts": [
    "Esqueci-me do prazo de entrega.",
-   "O atraso implica multa ao contratado.",
+   "O atraso implica multa para o contratado.",
    "Os alunos obedeceram às normas.",
    "Prefiro estudar de manhã do que à noite."
   ],
   "a": 3,
-  "exp": "\"Preferir\" exige \"a\" e não admite \"do que\" nem \"mais\": \"prefiro estudar de manhã a estudar à noite\". As demais estão corretas: esquecer-se de, implicar (acarretar) sem preposição, obedecer a.",
+  "exp": "\"Preferir\" exige \"a\" e não admite \"do que\" nem \"mais\": \"prefiro estudar de manhã a estudar à noite\". As demais estão corretas: esquecer-se de, implicar (acarretar) sem preposição e obedecer a.",
   "t": "7",
   "dif": 3
  },
