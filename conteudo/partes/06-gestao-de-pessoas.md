@@ -218,11 +218,11 @@ Liderança é a capacidade de influenciar pessoas a trabalhar com entusiasmo pel
 
 Grid gerencial (Blake e Mouton): dois eixos, preocupação com a produção e preocupação com as pessoas, em notas de 1 a 9 (escrevendo produção, pessoas):
 
-- **1,1 — gerência empobrecida (omissa):** pouco de ambos.
-- **9,1 — autoridade-obediência (tarefa):** só produção.
-- **1,9 — *country club*:** só pessoas, clima agradável mas pouco resultado.
-- **5,5 — homem-organização (meio-termo):** equilíbrio morno.
-- **9,9 — equipe:** máximo de ambos, o estilo considerado ideal.
+- 1,1 — gerência empobrecida (omissa): pouco de ambos.
+- 9,1 — autoridade-obediência (tarefa): só produção.
+- 1,9 — *country club*: só pessoas, clima agradável mas pouco resultado.
+- 5,5 — homem-organização (meio-termo): equilíbrio morno.
+- 9,9 — equipe: máximo de ambos, o estilo considerado ideal.
 
 Liderança situacional (Hersey e Blanchard): o estilo depende da maturidade do liderado (competência e disposição).
 

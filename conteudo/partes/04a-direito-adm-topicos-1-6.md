@@ -91,11 +91,11 @@ Dois pilares, que não estão escritos no art. 37, mas sustentam todo o resto.
 | Entidade | Natureza | Como nasce | Capital | Exemplos |
 | --- | --- | --- | --- | --- |
 | Autarquia | Direito público | Criada por lei específica | Público | INSS, Banco Central, Anvisa |
-| Fundação pública | Direito público ou privado | Lei cria (direito público) ou autoriza (direito privado) | Público | IBGE, Funai |
+| Fundação pública | Direito público ou privado | Lei específica **autoriza** (art. 37, XIX); a de direito público é tratada como autarquia | Público | IBGE, Funai |
 | Empresa pública | Direito privado, qualquer forma societária | Autorizada por lei específica | 100% público | Caixa Econômica Federal, Correios |
 | Sociedade de economia mista | Direito privado, sempre S.A. | Autorizada por lei específica | Público e privado, com controle (maioria votante) público | Banco do Brasil, Petrobras |
 
-- Base: art. 37, XIX, CF. A autarquia é criada por lei. Nas demais, a lei **autoriza** a criação e a personalidade nasce com o registro dos atos constitutivos. Para a fundação, lei complementar define as áreas de atuação.
+- Base: art. 37, XIX, CF. A autarquia é criada por lei. Nas demais, a lei **autoriza** a criação e a personalidade nasce com o registro dos atos constitutivos (na fundação de direito público, a doutrina entende que nasce com a lei, como na autarquia). Para a fundação, lei complementar define as áreas de atuação.
 - Criar subsidiárias e participar de empresa privada exige autorização legislativa (art. 37, XX). As estatais seguem a Lei 13.303/2016.
 - Autarquias e fundações de direito público: pessoal em regra estatutário; bens públicos (impenhoráveis e imprescritíveis; só alienáveis na forma da lei); dívidas pagas por precatório (art. 100, CF); imunidade tributária sobre patrimônio, renda e serviços ligados às suas finalidades; prazo em dobro no processo (CPC, art. 183).
 - Empresas públicas e sociedades de economia mista: empregados públicos (CLT), admitidos por concurso; regime de direito privado com derrogações de direito público (licitação, concurso, controle). Não estão sujeitas à falência (Lei 11.101/2005, art. 2º, I).
@@ -113,7 +113,7 @@ Dois pilares, que não estão escritos no art. 37, mas sustentam todo o resto.
 
 > **Pegadinha:** "A sociedade de economia mista pode ser criada por simples decreto" está errada: exige **autorização em lei**. Outra troca comum: empresa pública com capital privado. Se há capital privado, é sociedade de economia mista (sempre S.A.).
 
-> **Macete:** só a **autarquia** é "criada" por lei. Fundação, empresa pública e sociedade de economia mista têm a criação "autorizada" por lei (art. 37, XIX).
+> **Macete:** pelo texto do art. 37, XIX, só a **autarquia** é "criada" por lei. Empresa pública, sociedade de economia mista e fundação têm a criação (ou instituição) "autorizada" por lei.
 
 > **Exemplo:** o Ministério da Educação (órgão) supervisiona uma universidade federal (entidade). Se o ministro quiser trocar um professor de sala, não pode: isso é da hierarquia interna da universidade. O ministério só verifica se ela cumpre a finalidade educacional.
 
@@ -125,7 +125,7 @@ Dois pilares, que não estão escritos no art. 37, mas sustentam todo o resto.
 >
 > - Direta: Presidência e ministérios (órgãos, sem personalidade própria).
 > - Indireta: autarquia, fundação pública, empresa pública, sociedade de economia mista.
-> - Autarquia é criada; as outras três, autorizadas por lei.
+> - Autarquia é criada por lei; as outras três, autorizadas por lei (art. 37, XIX).
 > - Entre ministério e entidade: supervisão, não hierarquia.
 > - Desconcentração = mesma pessoa; descentralização = outra pessoa.
 
@@ -272,7 +272,7 @@ Dois pilares, que não estão escritos no art. 37, mas sustentam todo o resto.
 
 - **Conceito:** atividade material de utilidade ou comodidade para a coletividade, sob regime de direito público, prestada pelo Estado ou por delegatário (art. 175, CF).
 - **Titularidade × execução:** o Estado é o titular; pode delegar a execução.
-- **Gerais (*uti universi*):** indivisíveis, usufruídos por toda a coletividade (segurança pública, limpeza de vias; a iluminação pública costuma ser citada como exemplo). Pela doutrina, são mantidos, em regra, com a arrecadação geral de impostos (a iluminação pública tem a contribuição própria, a COSIP).
+- **Gerais (*uti universi*):** indivisíveis, usufruídos por toda a coletividade (segurança pública, iluminação pública, limpeza de vias). Pela doutrina, são mantidos, em regra, com a arrecadação geral de impostos. A iluminação pública não pode ser remunerada por taxa (SV 41); o município cobra a contribuição própria, a COSIP (art. 149-A, CF).
 - **Individuais (*uti singuli*):** divisíveis, com usuário determinado (água, energia, transporte). Remunerados por taxa (tributo; em regra serviço compulsório prestado pelo Estado) ou tarifa (preço público; em regra serviço facultativo ou delegado).
 
 #### Serviço adequado (Lei 8.987/1995, art. 6º, §1º)

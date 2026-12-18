@@ -1,6 +1,6 @@
 ### 6. Morfossintaxe
 
-> **Em 30 segundos:** Morfologia é a **classe** da palavra (substantivo, verbo, advérbio...); sintaxe é a **função** dela na frase (sujeito, objeto, adjunto...). A mesma palavra muda de classe e de função conforme o contexto, e é isso que a banca cobra. Domine: tipos de sujeito, transitividade do verbo, orações coordenadas × subordinadas, vozes verbais e o valor de "que" e "se".
+> **Em 30 segundos:** Morfologia é a classe da palavra (substantivo, verbo, advérbio...); sintaxe é a função dela na frase (sujeito, objeto, adjunto...). A mesma palavra muda de classe e de função conforme o contexto, e é isso que a banca cobra. Domine: tipos de sujeito, transitividade do verbo, orações coordenadas × subordinadas, vozes verbais e o valor de "que" e "se".
 
 Morfologia estuda as classes de palavras; sintaxe estuda a função delas na frase. Juntas formam a "morfossintaxe".
 
@@ -22,11 +22,11 @@ Morfologia estuda as classes de palavras; sintaxe estuda a função delas na fra
 | "Se" pronome apassivador | Verbo transitivo direto + sujeito paciente (o verbo concorda com ele) | Vendem-se casas |
 | "Se" índice de indeterminação | Verbo sem objeto direto (intransitivo ou com preposição) | Precisa-se de funcionários |
 | "Se" reflexivo | Troca por "a si mesmo" | Ele se feriu |
-| "Se" conjunção | Condição ou dúvida | Se chover, adio; não sei se vem |
+| "Se" conjunção | Condicional ("Se chover, adio") ou integrante ("Não sei se vem") | Se chover, adio; não sei se vem |
 
 #### Formação de palavras
 
-- **Derivação:** prefixal (infeliz), sufixal (felizmente), **parassintética** (prefixo e sufixo ao mesmo tempo; sem um deles a palavra não existe: entardecer, anoitecer), regressiva (o choro de "chorar", a pesca de "pescar": o substantivo vem do verbo, com perda de sufixo) e imprópria (muda de classe sem mudar a forma: o jantar, um não).
+- Derivação: prefixal (infeliz), sufixal (felizmente), **parassintética** (prefixo e sufixo ao mesmo tempo; sem um deles a palavra não existe: entardecer, anoitecer), regressiva (o choro de "chorar", a pesca de "pescar": o substantivo vem do verbo, com perda de sufixo) e imprópria (muda de classe sem mudar a forma: o jantar, um não).
 - Composição: justaposição (guarda-chuva, girassol: as palavras mantêm a forma) e aglutinação (planalto, fidalgo: uma ou mais palavras perdem fonemas).
 - Outros processos: abreviação (foto, pneu), siglas (UFBA), hibridismo (mistura de línguas: automóvel = grego + latim) e onomatopeia (tique-taque).
 
@@ -36,7 +36,8 @@ Morfologia estuda as classes de palavras; sintaxe estuda a função delas na fra
 - Termos essenciais: sujeito e predicado. Integrantes: objeto direto (sem preposição), objeto indireto (com preposição), complemento nominal, agente da passiva. Acessórios: adjunto adnominal, adjunto adverbial, aposto. O vocativo fica à parte (chama o interlocutor).
 - Tipos de sujeito: simples, composto, oculto (desinencial: "Chegamos cedo"), indeterminado ("Bateram à porta"; "Precisa-se de funcionários") e oração sem sujeito. Esta última usa verbos impessoais: haver (existir) ou haver/fazer indicando tempo, ser indicando hora ou data, e fenômenos da natureza.
 - Tipos de predicado: verbal (núcleo é um verbo de ação), nominal (verbo de ligação + predicativo do sujeito: "Ela está cansada") e verbo-nominal (tem os dois núcleos: "Ele chegou cansado").
-- Complemento nominal × adjunto adnominal: o complemento nominal completa o sentido de um nome abstrato e é **passivo** ("a leitura do livro": o livro é lido; "amor à pátria"). O adjunto adnominal com "de" costuma indicar posse ou agente ("a casa do vizinho", "o canto do pássaro").
+- Complemento nominal × adjunto adnominal: o complemento nominal completa o sentido de um nome abstrato e é passivo ("a leitura do livro": o livro é lido; "amor à pátria"). O adjunto adnominal com "de" costuma indicar posse ou agente ("a casa do vizinho", "o canto do pássaro").
+- Transitividade: verbo transitivo direto pede objeto sem preposição ("comprou o livro"); transitivo indireto pede objeto com preposição ("gosta de música"); intransitivo não pede complemento ("O prazo terminou"); de ligação, veja abaixo.
 - Verbos de ligação (ser, estar, parecer, ficar, permanecer, continuar, andar) ligam o sujeito a uma característica. O mesmo verbo pode ser de ligação ou não: "Ela ficou cansada" (ligação) × "Ela ficou em casa" (intransitivo).
 
 > **Exemplo:** "Os alunos comemoraram a aprovação ontem." Sujeito: os alunos. Verbo transitivo direto: comemoraram. Objeto direto: a aprovação. Adjunto adverbial de tempo: ontem.
@@ -76,13 +77,13 @@ Morfologia estuda as classes de palavras; sintaxe estuda a função delas na fra
 - Passiva sintética: verbo transitivo direto + "se" ("Escreveram-se as cartas").
 - Reflexiva: o sujeito pratica e sofre a ação ("Ele se feriu").
 
-> **Pegadinha:** só verbo que tem objeto direto passa para a voz passiva. "Obedeço ao chefe" tem objeto indireto; por isso "O chefe é obedecido por mim" não é a passiva dessa frase.
+> **Pegadinha:** em regra, só o verbo transitivo direto passa para a voz passiva. "Preciso de ajuda" e "Gosto de música" têm objeto indireto e não admitem passiva. (Obedecer, responder e perdoar são exceções admitidas pelas gramáticas: "As normas foram obedecidas".)
 
 #### Pronomes relativos
 
-Que, quem, o qual, cujo, onde, quanto. "**Cujo**" indica posse, concorda com o termo que vem **depois** dele e não admite artigo logo em seguida ("o autor cujo livro li"; errado: "cujo o livro"). "Onde" só para lugar físico ("a sala onde trabalho"); para tempo ou situação, use "em que" ou "quando" ("a época em que vivíamos"). "Quanto" retoma "tudo, todos, tanto" ("Fiz tudo quanto pude").
+Que, quem, o qual, cujo, onde, quanto. "Cujo" indica posse, concorda com o termo que vem depois dele e não admite artigo logo em seguida ("o autor cujo livro li"; errado: "cujo o livro"). "Onde" só para lugar físico ("a sala onde trabalho"); para tempo ou situação, use "em que" ou "quando" ("a época em que vivíamos"). "Quanto" retoma "tudo, todos, tanto" ("Fiz tudo quanto pude").
 
-> **Macete:** para usar "cujo", reescreva como posse: "Li o livro **do** autor" → "o autor **cujo** livro li". Se vier preposição antes do relativo, ela fica na frente: "A casa em que moro", "o assunto a que me referi".
+> **Macete:** para usar "cujo", reescreva como posse: "Li o livro do autor" → "o autor cujo livro li". Se vier preposição antes do relativo, ela fica na frente: "A casa em que moro", "o assunto a que me referi".
 
 > **Cai em prova:** o enunciado costuma trazer duas orações e pedir para uni-las com o relativo correto, ou pedir o valor do "que" sublinhado, ou classificar a oração subordinada. A pegadinha é o "que" conjunção (não troca por "o qual") confundido com relativo.
 
@@ -96,11 +97,11 @@ Que, quem, o qual, cujo, onde, quanto. "**Cujo**" indica posse, concorda com o t
 
 ### 7. Pontuação, concordância, regência, crase e colocação pronominal
 
-> **Em 30 segundos:** é um dos tópicos mais cobrados de Português. Tenha na ponta da língua: (1) vírgula não separa sujeito de verbo nem verbo de complemento; (2) haver (existir) e fazer (tempo) são impessoais e ficam no singular; (3) crase = preposição "a" + artigo "a" (teste: troque por masculino e veja se vira "ao"); (4) palavra atrativa puxa o pronome para antes do verbo; (5) "assistir", "aspirar" e "visar" mudam de regência conforme o sentido, e "preferir" pede "a" (nunca "do que").
+> **Em 30 segundos:** é um dos tópicos mais cobrados de Português. Tenha na ponta da língua: (1) vírgula não separa sujeito de verbo nem verbo de complemento; (2) haver (existir) e fazer (tempo) são impessoais e ficam no singular; (3) crase = preposição "a" + artigo "a" (teste: troque por masculino e veja se vira "ao"); (4) palavra atrativa puxa o pronome para antes do verbo; (5) "assistir", "aspirar" e "visar" mudam de regência conforme o sentido, e "preferir" pede "a" (na norma tradicional, não "do que").
 
 #### Pontuação
 
-**Vírgula.** Use para:
+Vírgula. Use para:
 
 - separar itens de enumeração ("Compre papel, caneta e grampo");
 - isolar aposto ("Ana, a chefe, chegou"), vocativo ("Maria, venha aqui") e expressões explicativas ("isto é", "ou seja");
@@ -109,12 +110,12 @@ Que, quem, o qual, cujo, onde, quanto. "**Cujo**" indica posse, concorda com o t
 - isolar conectivos no meio da frase ("O prazo, porém, terminou"), usar antes de "mas", "porém", "contudo" e indicar omissão de verbo ("Eu comi pão; ela, bolo");
 - separar local e data ("Salvador, 5 de março de 2026").
 
-**Nunca** separe sujeito do verbo ("Os alunos, estudaram" está errado), verbo do objeto, nome do complemento nominal, termo do predicativo, nem a oração subordinada substantiva da principal ("Todos sabem, que ele saiu" está errado).
+Nunca separe sujeito do verbo ("Os alunos, estudaram" está errado), verbo do objeto, nome do complemento nominal, termo do predicativo, nem a oração subordinada substantiva da principal ("Todos sabem, que ele saiu" está errado).
 
-> **Atenção:** a vírgula que **isola** um termo vem **em par**: "O diretor, por exemplo, assinou". Uma vírgula só no meio ("O diretor, por exemplo assinou") é erro. Só se separa sujeito de verbo quando há um termo intercalado entre duas vírgulas.
+> **Atenção:** a vírgula que isola um termo vem em par: "O diretor, por exemplo, assinou". Uma vírgula só no meio ("O diretor, por exemplo assinou") é erro. Só se separa sujeito de verbo quando há um termo intercalado entre duas vírgulas.
 
 - Ponto e vírgula: separa itens longos de enumeração e orações coordenadas extensas ou que já têm vírgulas internas.
-- Dois-pontos: anunciam enumeração, explicação, citação ou fala. Não se usam logo depois de verbo que exige o complemento ("Os documentos são: ofício e ata" é inadequado).
+- Dois-pontos: anunciam enumeração, explicação, citação ou fala. Não se usam logo depois de verbo que exige complemento, nem depois de "que" ou de preposição ("Os documentos são: ofício e ata", "Disse que: o prazo acabou" são inadequados).
 - Travessão: isola trechos, destaca ou marca diálogo. Aspas: citação, termo estrangeiro, ironia. Parênteses: informação acessória.
 - Reticências: interrupção, suspense, dúvida ou omissão em citação.
 
@@ -143,7 +144,7 @@ O verbo concorda com o sujeito em número e pessoa. Casos que a banca adora:
 - Verbo ser: com "tudo, isto, isso, aquilo" como sujeito, pode concordar com o predicativo plural ("Tudo são flores"). Com pronome pessoal e outro termo, concorda com o pronome ("Eu sou o culpado"). Com horas, concorda com o número ("São duas horas"; "É meio-dia"). Com dia do mês, use "Hoje é dia 10".
 - Núcleo no singular + plural depois: o verbo concorda com o núcleo ("O conjunto das provas foi analisado").
 
-> **Pegadinha:** "Fazem dois anos" e "Houveram muitas reclamações" estão errados. O verbo é impessoal e fica no singular: "Faz dois anos", "Houve muitas reclamações". Já **existir** concorda: "Existem muitas reclamações".
+> **Pegadinha:** "Fazem dois anos" e "Houveram muitas reclamações" estão errados. O verbo é impessoal e fica no singular: "Faz dois anos", "Houve muitas reclamações". Já existir concorda: "Existem muitas reclamações".
 
 > **Macete:** para o "-se", veja se o verbo pede objeto direto. Se pede, o "se" é apassivador e o verbo concorda com o que vem depois ("Vendem-se casas"). Se não pede (ou pede preposição), é indeterminação e o verbo fica no singular ("Precisa-se de funcionários").
 
@@ -166,7 +167,7 @@ O verbo concorda com o sujeito em número e pessoa. Casos que a banca adora:
 | Aspirar | desejar: a ("aspira a um cargo"); respirar: sem preposição ("aspirar o ar") |
 | Visar | objetivar: a ("visa ao lucro"); mirar ou pôr visto: sem preposição ("visar o cheque") |
 | Obedecer / desobedecer | a ("obedecer às normas") |
-| Chegar / ir | a ("chegar ao trabalho"); a prova pede "a", não "em" |
+| Chegar / ir | a ("chegar ao trabalho"); a norma tradicional pede "a", não "em" |
 | Preferir | preferir X a Y ("prefiro café a chá"); sem "do que" nem "mais" |
 | Implicar | acarretar: sem preposição ("O atraso implica multa"); "implicar com alguém": antipatizar |
 | Informar / avisar | informar alguém de/sobre algo, ou informar algo a alguém |
@@ -187,7 +188,7 @@ O verbo concorda com o sujeito em número e pessoa. Casos que a banca adora:
 
 #### Crase
 
-Crase é a fusão da preposição **a** com o artigo **a** (ou com o "a" inicial de aquele, aquela, aquilo, a qual, a que).
+Crase é a fusão da preposição a com o artigo a (ou com o "a" inicial de aquele, aquela, aquilo, a qual, a que).
 
 - Truque: troque a palavra feminina por uma masculina. Se virar "ao", há crase ("Fui à escola" → "Fui ao colégio"). Se a troca der só "a", não há ("Falou a todos").
 - Não ocorre antes de: palavra masculina; verbo; pronome pessoal ("Falei a ela"); pronome de tratamento sem artigo, como "Vossa Senhoria"; expressões com palavras repetidas ("cara a cara"); artigo indefinido ("a uma", "a um"); nomes de cidade sem artigo ("Vou a Salvador", mas "Vou à Bahia"); palavra no plural precedida só de "a" ("a pessoas"); "casa" no sentido de lar próprio e "terra" no sentido de chão firme ("Voltei a casa"; "Chegamos a terra"). Se vierem especificadas, a crase aparece ("Fui à casa de Maria").
@@ -205,7 +206,7 @@ Crase é a fusão da preposição **a** com o artigo **a** (ou com o "a" inicial
 #### Colocação pronominal
 
 - Próclise (antes do verbo) com palavra atrativa: negação ("Não me disse"), pronome relativo, interrogativo ou indefinido ("Quem te avisou?"; "Tudo se resolveu"), advérbio sem vírgula ("Hoje me explicaram"), conjunção subordinativa ("Disse que me avisaria"), "em" + gerúndio ("Em se tratando") e orações exclamativas e optativas ("Deus te abençoe!").
-- **Ênclise** (depois do verbo): no início da oração ("Disse-me"), com infinitivo impessoal ou imperativo afirmativo ("Avise-me"; "Quero avisá-lo"), com gerúndio sem "em" ("Saiu deixando-me só") e **nunca** depois de particípio: "tinha dito-me" é erro; o certo é "tinha-me dito" (ou "não me tinha dito").
+- Ênclise (depois do verbo): no início da oração ("Disse-me"), com infinitivo impessoal ou imperativo afirmativo ("Avise-me"; "Quero avisá-lo"), com gerúndio sem "em" ("Saiu deixando-me só") e nunca depois de particípio: "tinha dito-me" é erro; o certo é "tinha-me dito" (ou "não me tinha dito").
 - Mesóclise (no meio): futuro do presente ou do pretérito, sem atrativo ("Dir-te-ei", "Dar-lhe-ia"). Havendo atrativo, volta a próclise: "Não te direi".
 - Formas de "o, a, os, as": após verbos terminados em r, s, z, essa letra cai e vem "lo/la" ("amar + o" → "amá-lo"; "fiz + o" → "fi-lo"); após terminação nasal, vem "no/na" ("deram-no").
 - Locução verbal: o pronome vai depois do auxiliar ou depois do verbo principal (infinitivo ou gerúndio); com atrativo, antes do auxiliar ("Não me pode ajudar" ou "Não pode ajudar-me").
@@ -238,7 +239,7 @@ Crase é a fusão da preposição **a** com o artigo **a** (ou com o "a" inicial
 | comprimento / cumprimento | tamanho / saudação ou ato de cumprir |
 | eminente / iminente | notável / prestes a acontecer |
 | ratificar / retificar | confirmar / corrigir |
-| descriminar / discriminar | tirar a culpa / separar, tratar diferente |
+| descriminar / discriminar | tirar o caráter de crime / distinguir ou tratar com preconceito |
 | infringir / infligir | desrespeitar (lei) / aplicar (pena) |
 | emergir / imergir | sair de dentro / entrar |
 | deferir / diferir | conceder / adiar ou ser diferente |
@@ -246,11 +247,12 @@ Crase é a fusão da preposição **a** com o artigo **a** (ou com o "a" inicial
 | cessão / seção / sessão | ato de ceder / divisão ou departamento / reunião ou período (têm o mesmo som) |
 | acender / ascender | pôr fogo / subir |
 | tráfego / tráfico | trânsito / comércio ilegal |
+| despensa / dispensa | armário de comida / ato de liberar |
 | soar / suar | emitir som / transpirar |
 | absolver / absorver | perdoar, inocentar / sugar, assimilar |
 | flagrante / fragrante | evidente, no ato / perfumado |
 
-> **Pegadinha:** "mal" × "mau" e "mais" × "mas" aparecem no mesmo bloco. "Mal" é o oposto de "bem" ("Passou mal"); "mau" é o oposto de "bom" ("um mau aluno"). "Mas" liga ideias contrárias; "mais" indica quantidade.
+> **Pegadinha:** "mal" (oposto de "bem": "Passou mal") × "mau" (oposto de "bom": "um mau aluno") aparece junto com os parônimos; veja também o tópico 4.
 
 - Ambiguidade: duplo sentido, geralmente defeito ("Vi o rapaz correndo": quem corria?). Pode ser proposital (humor, poesia).
 - **Implícitos:** o **pressuposto** vem de uma palavra ou construção e não pode ser negado sem contradição ("Ele parou de fumar" pressupõe que fumava); o **subentendido** é uma sugestão que o leitor deduz e o falante pode negar ("Está frio aqui" sugere "feche a janela").
@@ -269,8 +271,8 @@ Crase é a fusão da preposição **a** com o artigo **a** (ou com o "a" inicial
 | Antítese | opostos aproximados | Amor e ódio |
 | Paradoxo | contradição aparente | Amor é fogo que arde sem se ver |
 | Personificação (prosopopeia) | dá vida ao inanimado | O vento sussurrou |
-| Gradação | sequência crescente ou decrescente | Chegou, viu, venceu |
-| Sinestesia | mistura de sentidos | Voz suave e doce |
+| Gradação | sequência crescente ou decrescente | Era brisa, depois vento, depois furacão |
+| Sinestesia | mistura de sentidos | Voz aveludada; cheiro doce |
 | Pleonasmo | repetição enfática | Subir para cima (vicioso quando não acrescenta nada) |
 | Perífrase | substitui o nome por uma característica | A Cidade Maravilhosa (Rio) |
 
@@ -297,9 +299,9 @@ Confira, nesta ordem:
 
 #### Transformações frequentes
 
-- Voz ativa ↔ passiva: "O diretor assinou o ofício" ↔ "O ofício foi assinado pelo diretor". O sentido se mantém (o foco muda).
+- Voz ativa ↔ passiva: "O diretor assinou o ofício" ↔ "O ofício foi assinado pelo diretor". O sentido se mantém (o foco muda); o tempo verbal e o número concordam com o novo sujeito ("assinaram os ofícios" → "os ofícios foram assinados").
 - Oração ↔ expressão nominal: "Quando chegou, avisou" ↔ "Na chegada, avisou".
-- Discurso direto ↔ indireto: muda pessoa, tempo verbal e pronomes ("Ele disse: 'Vou sair'" → "Ele disse que ia sair") Os advérbios de tempo também mudam: amanhã → no dia seguinte; hoje → naquele dia; ontem → na véspera.
+- Discurso direto ↔ indireto: muda pessoa, tempo verbal e pronomes ("Ele disse: 'Vou sair'" → "Ele disse que ia sair"; "Entregarei amanhã" → "disse que entregaria no dia seguinte"). Os advérbios de tempo também mudam: amanhã → no dia seguinte; hoje → naquele dia; ontem → na véspera.
 - Deslocar termos é possível, mas a vírgula acompanha o termo deslocado. Cuidado: mudar a posição do adjetivo pode mudar o sentido ("homem pobre" ≠ "pobre homem"; "uma grande mulher" ≠ "uma mulher grande").
 - Troca de "mas" por "embora": "Estudou, mas não passou" = "Embora tenha estudado, não passou" (mesma oposição). Já "Estudou, portanto passou" é conclusão; trocar por "embora" muda tudo.
 - Conectivos de mesma ideia: "porque / já que / visto que / uma vez que" (causa); "embora / ainda que / mesmo que" (concessão); "se / caso / desde que" (condição); "a fim de que / para que" (finalidade).
@@ -350,25 +352,25 @@ Confira, nesta ordem:
 
 ### 11. Redação Oficial (Manual da Presidência, 3ª ed.)
 
-> **Em 30 segundos:** redação oficial é a comunicação escrita do poder público e segue o **Manual de Redação da Presidência da República** (3ª edição, 2018). Atributos: clareza, concisão, impessoalidade, formalidade, padronização. Memorize: o **padrão ofício** (ofício, aviso e memorando), as outras espécies (mensagem, exposição de motivos, telegrama, e-mail), os pronomes de tratamento com verbo na 3ª pessoa e o fecho (confira a atualização no Manual).
+> **Em 30 segundos:** redação oficial é a comunicação escrita do poder público e segue o Manual de Redação da Presidência da República (3ª edição, 2018). Atributos: clareza, concisão, impessoalidade, formalidade, padronização. Memorize: o padrão ofício (ofício, aviso e memorando), as outras espécies (mensagem, exposição de motivos, telegrama, e-mail), os pronomes de tratamento com verbo na 3ª pessoa e o fecho (confira a atualização no Manual).
 
-A redação oficial é **impessoal**: quem fala é o órgão, não a pessoa.
+A redação oficial é impessoal: quem fala é o órgão, não a pessoa.
 
 #### Atributos (o que um texto oficial precisa ter)
 
-Clareza e precisão, objetividade, concisão, coesão e coerência, **impessoalidade**, **formalidade** e **padronização**, com uso da norma culta. A impessoalidade impede marcas pessoais: o texto fala em nome do órgão, não do servidor. Evite gírias, regionalismos, jargões e estrangeirismos desnecessários. Use a ordem direta da frase, parágrafos curtos e termos técnicos só quando necessário.
+Clareza e precisão, objetividade, concisão, coesão e coerência, impessoalidade, formalidade e padronização, com uso da norma culta. A impessoalidade impede marcas pessoais: o texto fala em nome do órgão, não do servidor. Evite gírias, regionalismos, jargões e estrangeirismos desnecessários. Use a ordem direta da frase, parágrafos curtos e termos técnicos só quando necessário.
 
 > **Pegadinha:** "formalidade" não é "rebuscamento". O Manual prefere texto simples e direto; palavras difíceis e frases longas atrapalham a clareza.
 
 #### Padrão ofício
 
-O **padrão ofício** é a diagramação comum a **ofício, aviso e memorando**: a estrutura é a mesma e eles diferem em quem emite e a quem se dirige (confira os detalhes no Manual).
+O padrão ofício é a diagramação comum a ofício, aviso e memorando: a estrutura é a mesma e eles diferem em quem emite e a quem se dirige (confira os detalhes no Manual).
 
 | Documento | Para que serve |
 | --- | --- |
 | Ofício | Comunicação de órgão público com outros órgãos ou com particulares (externa) |
 | Memorando | Comunicação entre unidades de um mesmo órgão |
-| Aviso | Comunicação emitida por ministro de Estado a outras autoridades (mesma lógica do ofício) |
+| Aviso | Comunicação expedida por ministros de Estado, com a mesma estrutura do ofício (a diferença fina de remetente e destinatário: confira no Manual) |
 | Mensagem | Comunicação entre chefes dos Poderes; o exemplo típico é a do Presidente da República ao Congresso Nacional |
 | Exposição de motivos | Ministro ao Presidente da República, para propor ato normativo, informar algo relevante ou submeter assunto à decisão dele |
 | Telegrama | Comunicação urgente e sintética |
@@ -376,9 +378,9 @@ O **padrão ofício** é a diagramação comum a **ofício, aviso e memorando**:
 - Estrutura do ofício: identificação (tipo, número, ano e sigla do órgão, como "Ofício nº 123/2026/SIGLA"), local e data, destinatário (nome e cargo), assunto (resumo em uma linha), vocativo, texto, fecho e assinatura (nome e cargo).
 - Texto: a introdução apresenta o motivo ("Em resposta ao Ofício nº..."); o desenvolvimento detalha; a conclusão fecha. Parágrafos numerados quando o texto for longo (confira no Manual).
 - Local e data: "Salvador, 5 de março de 2026". O dia 1 escreve-se "1º".
-- **Fecho:** a regra clássica é "**Respeitosamente**" para autoridade superior e "**Atenciosamente**" para autoridade de mesma hierarquia ou inferior. A 3ª edição e o Decreto 9.758/2019 simplificaram o tratamento, e há fontes que indicam "Atenciosamente" como fecho para todos os casos (confira no Manual). Na prova, siga o que o enunciado descrever.
-- **Forma de tratamento no texto:** verbo e possessivo na **3ª pessoa** ("Vossa Excelência sabe que seu pedido..."). O adjetivo concorda com o sexo da pessoa ("Vossa Excelência está atento" para homem, "atenta" para mulher). Fala-se **de** alguém com "Sua Excelência"; fala-se **a** alguém com "Vossa Excelência".
-- "Doutor" **não** é pronome de tratamento: é título acadêmico. "Digníssimo" é dispensável nos endereçamentos.
+- Fecho: a regra clássica (2ª edição) é "Respeitosamente" para autoridade superior e "Atenciosamente" para autoridade de mesma hierarquia ou inferior. Há fontes que apontam "Atenciosamente" como fecho único na edição mais recente (confira no Manual). Na prova, siga o que o enunciado descrever.
+- Forma de tratamento no texto: verbo e possessivo na 3ª pessoa ("Vossa Excelência sabe que seu pedido..."; nunca "vosso"). O adjetivo concorda com o sexo da pessoa ("Vossa Excelência está atento" para homem, "atenta" para mulher). Fala-se de alguém com "Sua Excelência"; fala-se a alguém com "Vossa Excelência".
+- "Doutor" não é pronome de tratamento: é título acadêmico. "Digníssimo" é dispensável nos endereçamentos.
 
 | Pronome | Para quem | Vocativo |
 | --- | --- | --- |

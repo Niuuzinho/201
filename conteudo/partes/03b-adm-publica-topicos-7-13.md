@@ -48,7 +48,7 @@ Critérios de atuação (parágrafo único do art. 2º) que mais caem:
 | | Impedimento (art. 18) | Suspeição (art. 20) |
 |---|---|---|
 | Natureza | Situação objetiva (fato verificável) | Situação subjetiva (sentimento) |
-| Hipóteses | Interesse direto ou indireto na matéria; ter participado ou vir a participar como perito, testemunha ou representante (ou o cônjuge, companheiro ou parente até o 3º grau); litigar judicial ou administrativamente com o interessado ou com o cônjuge ou companheiro dele | Amizade íntima ou inimizade notória com o interessado ou com o cônjuge, companheiro, parentes e afins até o 3º grau |
+| Hipóteses | Interesse direto ou indireto na matéria; ter participado ou vir a participar como perito, testemunha ou representante (ou o cônjuge, companheiro, parente ou afim até o 3º grau); litigar judicial ou administrativamente com o interessado ou com o cônjuge ou companheiro dele | Amizade íntima ou inimizade notória com o interessado ou com o cônjuge, companheiro, parentes e afins até o 3º grau |
 | Providência | O servidor deve **comunicar** à autoridade competente e abster-se de atuar (art. 19); omitir a comunicação é **falta grave** | Pode ser **arguida pelo interessado**; o indeferimento da arguição cabe recurso sem efeito suspensivo (art. 21) |
 
 > **Pegadinha:** amizade íntima e inimizade notória são sempre **suspeição**. O impedimento depende de fatos objetivos, como interesse na causa, atuação anterior no processo ou litígio com o interessado.
@@ -133,7 +133,7 @@ A motivação pode ser a **concordância com pareceres anteriores** (motivação
 | Como | Sítio oficial na internet (art. 8º) | Pedido ao SIC (Serviço de Informação ao Cidadão), hoje pela plataforma Fala.BR |
 | Exemplos | Estrutura, competências, endereços e telefones; repasses; despesas; licitações e contratos; dados de programas; perguntas frequentes | Qualquer informação pública não divulgada |
 
-- Municípios com **menos de 10 mil habitantes** ficam dispensados de manter sítio, mas devem divulgar a execução orçamentária e financeira, conforme a Lei de Responsabilidade Fiscal.
+- Municípios com população de **até 10 mil habitantes** ficam dispensados de manter sítio, mas devem divulgar a execução orçamentária e financeira, conforme a Lei de Responsabilidade Fiscal.
 - O sítio deve permitir gravar relatórios em formatos abertos, ter ferramenta de busca e ser acessível a pessoas com deficiência.
 
 #### O pedido (arts. 10 a 14)
@@ -247,7 +247,7 @@ São dez hipóteses:
 Detalhes que caem:
 
 - Consentimento: o **ônus da prova** é do controlador; é **revogável a qualquer momento**, por procedimento gratuito e facilitado (art. 8º).
-- **Dados sensíveis** (art. 11): consentimento específico e destacado, ou as hipóteses sem consentimento do próprio art. 11. **Não** cabem para sensível o legítimo interesse nem a proteção do crédito.
+- **Dados sensíveis** (art. 11): consentimento específico e destacado, ou as hipóteses sem consentimento do próprio art. 11. **Não** cabem para sensível o legítimo interesse, a proteção do crédito nem a execução de contrato.
 - **Crianças e adolescentes** (art. 14): tratamento no seu melhor interesse; para crianças, consentimento específico e em destaque de pelo menos um dos pais ou do responsável legal.
 
 #### Direitos do titular (art. 18)
@@ -278,7 +278,7 @@ Também cabem a revisão de decisões tomadas unicamente por tratamento automati
 | Sanção | Detalhe |
 |---|---|
 | Advertência | Com prazo para medidas corretivas |
-| Multa simples | Até 2% do faturamento da empresa no Brasil no último exercício (sem tributos), limitada a R$ 50 milhões por infração |
+| Multa simples | Até 2% do faturamento da pessoa jurídica de direito privado (ou grupo) no Brasil no último exercício, sem tributos, limitada a R$ 50 milhões por infração |
 | Multa diária | Respeita o mesmo limite total |
 | Publicização da infração | Depois de apurada e confirmada |
 | Bloqueio e eliminação | Dos dados da infração |
@@ -356,7 +356,7 @@ As cláusulas econômico-financeiras e monetárias **não podem ser alteradas se
 
 - A execução é acompanhada e fiscalizada por **um ou mais fiscais**, designados pela Administração, que podem ser assistidos por terceiros contratados (art. 117).
 - Vale a **segregação de funções**: quem fiscaliza não deve ser quem autoriza ou paga.
-- **Recebimento:** provisório, pelo responsável pela fiscalização, e definitivo, por servidor ou comissão designada, depois de verificar o atendimento das exigências (art. 140). Os prazos de cada recebimento estão no texto da lei (confira no texto da lei).
+- **Recebimento:** provisório, pelo responsável pela fiscalização, e definitivo, por servidor ou comissão designada, depois de verificar o atendimento das exigências (art. 140). Prazos e métodos de cada recebimento vêm do regulamento, do edital ou do contrato (art. 140).
 - O contratado responde pelos danos que causar, e a fiscalização **não reduz** essa responsabilidade (art. 120). Encargos trabalhistas, previdenciários, fiscais e comerciais são do contratado (art. 121).
 - **Exceção:** só em serviços contínuos com dedicação exclusiva de mão de obra, a Administração responde solidariamente pelos encargos previdenciários e subsidiariamente pelos trabalhistas, se houver falha comprovada na fiscalização (art. 121, § 2º).
 
@@ -494,7 +494,7 @@ O rol completo está no art. 3º (confira no texto da lei).
 - **Públicos** (art. 7º): conjuntos de documentos produzidos e recebidos por órgãos públicos federais, estaduais, do DF e municipais, em suas funções administrativas, legislativas e judiciárias.
 - Também são públicos os documentos de instituições de caráter público e de entidades privadas encarregadas da gestão de serviços públicos.
 - Se a instituição pública deixa de existir, a documentação vai para a instituição arquivística pública ou para a sucessora.
-- **Privados** (art. 12): os de pessoas físicas ou jurídicas privadas. Podem ser identificados como de **interesse público e social** pelo Presidente da República, por iniciativa do CONARQ (art. 13).
+- **Privados** (art. 11): os de pessoas físicas ou jurídicas privadas. Podem ser identificados como de **interesse público e social** pelo Presidente da República, por iniciativa própria ou por proposta do CONARQ (arts. 12 e 13, confira no texto da lei); os identificados não podem ser alienados com dispersão ou perda da unidade documental, nem enviados ao exterior.
 
 #### As três idades (art. 8º)
 

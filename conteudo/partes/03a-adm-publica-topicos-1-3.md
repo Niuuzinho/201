@@ -4,7 +4,7 @@
 
 ### 1. Administração Pública na CF/88 (arts. 37 a 43)
 
-> **Em 30 segundos:** o art. 37 manda na Administração: princípios **LIMPE**, concurso público, concurso vale 2 anos + 2 anos, função de confiança só para efetivo, teto = subsídio de Ministro do STF, acumulação só nas 3 exceções. Estabilidade: **3 anos** de exercício e avaliação especial. Dano a terceiro: responsabilidade objetiva do Estado, com regresso contra o agente em dolo ou culpa.
+> **Em 30 segundos:** o art. 37 manda na Administração: princípios **LIMPE**, concurso público (validade de até 2 anos, prorrogável uma vez por igual período), função de confiança só para efetivo, teto = subsídio de Ministro do STF, acumulação só nas 3 exceções. Estabilidade: **3 anos** de exercício e avaliação especial. Dano a terceiro: responsabilidade objetiva do Estado, com regresso contra o agente em dolo ou culpa.
 
 #### Princípios (art. 37, caput)
 

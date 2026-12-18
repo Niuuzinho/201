@@ -8,7 +8,7 @@ Gestão de estoques, classificação de materiais e compras estão em **Recursos
 
 | Critério | Consumo | Permanente |
 |---|---|---|
-| Durabilidade | Perde a identidade ou se gasta em **menos de 2 anos** | Dura **mais de 2 anos** (critério usual) |
+| Durabilidade | Perde a identidade ou se gasta em **até 2 anos** | Dura **mais de 2 anos** (critério usual; confira o enunciado) |
 | Exemplos | Papel, caneta, toner, material de limpeza | Mesa, computador, ar-condicionado, veículo |
 | Onde fica | **Almoxarifado** (estoque) | **Patrimônio** (com plaqueta) |
 | Controle | Entrada e saída de estoque | **Tombamento** e inventário |
@@ -29,7 +29,7 @@ São os bens do domínio nacional pertencentes a pessoas jurídicas de direito p
 - **Desafetação:** o bem deixa de ter destinação pública (por lei ou ato administrativo) e vira dominical. Só depois disso pode ser alienado (arts. 100 e 101).
 - **Não sujeitos a usucapião** (art. 102), **impenhoráveis** (a cobrança contra o poder público segue o regime de precatórios) e, em regra, **não podem ser oferecidos em garantia** (hipoteca, penhor).
 - O uso comum pode ser gratuito ou **retribuído** (pago), conforme a lei da entidade (art. 103). Exemplo: pedágio, estacionamento rotativo.
-- **Alienação** (Lei 14.133, art. 76): imóvel da administração direta, autárquica e fundacional exige **autorização legislativa**, avaliação prévia e licitação na modalidade **leilão**. Móvel exige avaliação e licitação. Nos dois casos há **hipóteses de dispensa** (doação, permuta e outras; confira no texto da lei).
+- **Alienação** (Lei 14.133, art. 76): imóvel da administração direta, autárquica e fundacional exige **autorização legislativa**, avaliação prévia e licitação na modalidade **leilão**. Móvel exige avaliação e licitação. Há **hipóteses de dispensa** da licitação (doação, permuta e outras) e exceções para certos imóveis (confira no texto da lei).
 
 > **Pegadinha:** "Bem público de uso especial pode ser vendido a qualquer momento." Errado. Enquanto afetado, é inalienável. Antes é preciso **desafetar**.
 
@@ -100,7 +100,7 @@ Aplica-se à administração pública **direta e indireta** de **todos os entes*
 
 - **Urbanidade, respeito, acessibilidade e cortesia**.
 - **Presunção de boa-fé** do usuário.
-- Atendimento por **ordem de chegada**, ressalvados os casos de **urgência** e as **prioridades previstas em lei** (veja a Atenção abaixo).
+- Atendimento por **ordem de chegada**, ressalvados os casos de **urgência**, os de **possibilidade de agendamento** e as **prioridades previstas em lei** (art. 5º, III; veja a Atenção abaixo).
 - **Igualdade** de tratamento, sem discriminação.
 - Cumprimento de **prazos** e de **horários** divulgados.
 - Autenticação de documento **pelo próprio agente**, à vista do original; **proibido** exigir reconhecimento de firma, **salvo dúvida de autenticidade**.
@@ -125,13 +125,13 @@ Prevista no **art. 7º**. Divulgada no site do órgão e **atualizada periodicam
 
 #### Manifestações e ouvidorias
 
-- O usuário pode apresentar **manifestação** (reclamação, sugestão, elogio, denúncia, solicitação). A identificação do requerente é exigida, mas **não se pode exigir o motivo** da manifestação.
+- O usuário pode apresentar **manifestação** (reclamação, denúncia, sugestão, elogio e demais pronunciamentos). A identificação do requerente é exigida, mas **não se pode exigir o motivo** da manifestação.
 - A **ouvidoria** recebe, analisa e encaminha as manifestações, propõe melhorias e pode promover **mediação e conciliação**.
 - Resposta **conclusiva em 30 dias**, prorrogável **uma única vez**, por igual período, mediante justificativa (art. 16).
 - **Conselhos de usuários:** órgãos **consultivos**, que acompanham e avaliam a prestação do serviço e propõem melhorias.
 - **Avaliação continuada** dos serviços (satisfação, qualidade, cumprimento dos compromissos), com pesquisa de satisfação; a periodicidade mínima é anual (confira no art. 23); resultados são divulgados.
 
-#### Simplificação: Decreto 9.094/2017 e Lei 13.726/2018
+#### Simplificação: Decreto 9.094/2017 (Executivo federal) e Lei 13.726/2018
 
 - **Dispensa** de reconhecimento de firma e de autenticação de cópia (o servidor confere com o original).
 - Vedado exigir **prova de fato já comprovado** em documento já apresentado ou em base de dados do governo.
@@ -210,6 +210,7 @@ Aqui só o essencial. Partes do documento, tipos e pontuação estão no item de
 
 | Documento | Para que serve |
 |---|---|
+| **Aviso** | Emitido por **ministro de Estado** a autoridades (padrão ofício) |
 | **Ofício** | Comunicação oficial, em geral **externa** (padrão ofício) |
 | **Memorando** | Comunicação **entre unidades** do mesmo órgão (padrão ofício) |
 | **Requerimento** | Pedido dirigido a uma autoridade |
@@ -219,7 +220,7 @@ Aqui só o essencial. Partes do documento, tipos e pontuação estão no item de
 #### Fecho e tratamento
 
 - **Fechos** (como no item de Português): "**Respeitosamente**" para autoridades **superiores**; "**Atenciosamente**" para **mesma hierarquia ou inferior**. A 3ª edição do Manual pode ter simplificado os fechos (confira no Manual); em prova, siga o enunciado.
-- **Vossa Excelência**: altas autoridades (ministros, deputados, juízes). **Vossa Senhoria**: demais autoridades e particulares. **Vossa Magnificência**: **reitores** de universidades.
+- **Vossa Excelência**: altas autoridades (ministros, deputados, juízes; o Decreto 9.758/2019 restringiu o uso na administração federal, confira). **Vossa Senhoria**: demais autoridades e particulares. **Vossa Magnificência**: **reitores** de universidades.
 - Concordância na **3ª pessoa**: "**Vossa Excelência** fez **seu** pedido", não "vosso pedido". O pronome serve para **falar com** a pessoa; **Sua** Excelência, para **falar sobre** ela.
 - **Doutor** não é pronome de tratamento: é título acadêmico.
 - O **Decreto 9.758/2019** simplificou o tratamento na administração federal (forma "Senhor/Senhora" mais o cargo). Se o enunciado citar o decreto, ele manda; se citar o Manual, siga o Manual.
@@ -285,7 +286,7 @@ Aqui só o essencial. Partes do documento, tipos e pontuação estão no item de
 
 #### Natureza jurídica (geral)
 
-- **Autarquia federal**: pessoa jurídica de direito público da administração **indireta** da União, com patrimônio e receitas próprios, **vinculada ao MEC** (vinculação e supervisão, não subordinação hierárquica).
+- **Autarquia federal** (confira no Estatuto a redação exata, por exemplo "em regime especial"): pessoa jurídica de direito público da administração **indireta** da União, com patrimônio e receitas próprios, **vinculada ao MEC** (vinculação e supervisão, não subordinação hierárquica).
 - Sede em **Salvador**.
 - **Autonomia** didático-científica, administrativa e de gestão financeira e patrimonial (CF, art. 207; LDB, art. 53), com indissociabilidade entre ensino, pesquisa e extensão e gestão democrática (veja o item 19).
 
@@ -298,7 +299,7 @@ Aqui só o essencial. Partes do documento, tipos e pontuação estão no item de
 #### Estrutura (visão geral; nomes a conferir)
 
 - **Reitoria:** órgão **executivo**, dirigido pelo **reitor**, com **vice-reitor** e **pró-reitorias**.
-- **Conselhos (colegiados deliberativos):** em universidades federais há um **conselho superior** (em geral chamado Conselho Universitário), conselhos acadêmicos e um conselho de fiscalização financeira. **Quais existem na UFBA, como se chamam e o que decidem: a conferir no Estatuto oficial.**
+- **Conselhos (colegiados deliberativos):** em universidades federais costumam existir um **conselho superior** (em geral chamado Conselho Universitário), conselhos acadêmicos e um conselho de fiscalização financeira. **Quais existem na UFBA, como se chamam e o que decidem: a conferir no Estatuto oficial.**
 - **Unidades universitárias:** faculdades, escolas e institutos, com departamentos e colegiados de curso (a conferir).
 - **Órgãos suplementares:** apoiam as atividades (por exemplo, bibliotecas, museus, hospital universitário; a conferir).
 

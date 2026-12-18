@@ -340,13 +340,13 @@
  {
   "q": "Um cidadão oferece um presente ao servidor para que seu processo seja analisado antes dos demais. A conduta correta do servidor é:",
   "opts": [
-   "aceitar o presente, se for de pequeno valor, e analisar o processo na ordem normal.",
+   "aceitar o presente e passar o processo a um colega, para evitar conflito de interesses.",
    "aceitar o presente e analisar o processo antes, pois a gentileza deve ser retribuída.",
    "aceitar o presente fora do horário de expediente, para que ninguém perceba.",
    "recusar o presente, pois é vedado aceitar vantagem, agrado ou \"jeitinho\"."
   ],
   "a": 3,
-  "exp": "É proibido pedir ou aceitar vantagem ou agrado no exercício do cargo, e o atendimento deve ser impessoal e igual para todos. A pegadinha é achar que \"pequeno valor\" justifica.",
+  "exp": "É proibido pedir ou aceitar vantagem ou agrado no exercício do cargo, e o atendimento deve ser impessoal e igual para todos. Passar o processo adiante não desfaz a infração de aceitar o presente.",
   "t": "3",
   "dif": 1
  },

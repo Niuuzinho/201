@@ -174,20 +174,19 @@ Um texto dialoga com outro. Formas comuns: citação, alusão (referência indir
 - Sem acento em "eem" e "oo": leem, creem, voo, enjoo.
 - Sem acento no u tônico depois de g/q e antes de e/i (averigue, argui).
 - Sem acento diferencial em para, pela, pelo, pera, polo.
-- Dias da semana, meses e estações do ano em minúscula (segunda-feira, janeiro, primavera).
+- Dias da semana, meses e estações do ano em minúscula, como já era a prática (segunda-feira, janeiro, primavera).
 - K, W e Y fazem parte do alfabeto (26 letras).
 
 #### Hífen
 
-- Mesma vogal (prefixo termina e palavra começa igual): hífen, exceto com co- e re- (micro-ondas, anti-inflamatório, arqui-inimigo, auto-observação).
+- Mesma vogal (prefixo termina e palavra começa igual): hífen (micro-ondas, anti-inflamatório, arqui-inimigo, auto-observação). Exceção: co- e re- juntam, mesmo com vogal igual (coordenar, coautor, reeleição, reescrever).
 - Vogal diferente: junta (autoescola, extraescolar, infraestrutura, autoestima).
-- Prefixo + r ou s: junta e dobra a consoante (antissocial, contrarregra, ultrassom, minissaia).
+- Prefixo terminado em vogal + palavra com r ou s: junta e dobra a consoante (antissocial, contrarregra, ultrassom, minissaia).
 - ex-, vice-, sem-, além-, aquém-, recém-: sempre com hífen (ex-diretor, vice-reitor, recém-nascido, sem-terra).
 - pré-, pós-, pró-: hífen quando tônicos (pré-escolar, pós-graduação, pró-reitor). Quando átonos, junta (preexistir, pospor, promover).
-- co- e re-: junta, mesmo com vogal (coordenar, coautor, reeleição, reescrever).
-- Prefixo terminado em consoante: hífen só se a palavra começar pela mesma consoante (inter-racial, hiper-requintado, sub-bibliotecário) ou por h (sub-hepático, super-homem). Antes de r, os prefixos sub-, ab-, ob- também levam hífen (sub-reitor, sub-região). Com outra consoante ou vogal, junta (interdisciplinar, superamigo, hipermercado).
-- Exceção do h: com des- e in-, o h cai e junta (desumano, inábil).
-- bem-: em geral com hífen (bem-estar, bem-vindo), com exceções lexicalizadas (confira no VOLP). mal-: hífen antes de vogal ou h (mal-educado, mal-humorado); antes de consoante, junta (malcriado).
+- Prefixo terminado em consoante: hífen só se a palavra começar pela mesma consoante (inter-racial, hiper-requintado, sub-bibliotecário) ou por h (sub-hepático, super-homem). Antes de r, os prefixos sub-, ab-, ob- também levam hífen (sub-reitor, sub-região). Com outra consoante ou vogal, junta (interdisciplinar, superamigo, hipermercado). Pan- e circum- + vogal, m ou n: hífen (pan-americano, circum-navegação).
+- Exceção do h: com des- e in-, se a palavra começa por h, o h cai e junta (desumano, inábil).
+- bem-: em geral com hífen (bem-estar, bem-vindo), com exceções lexicalizadas (confira no VOLP). mal-: hífen antes de vogal ou h (mal-educado, mal-humorado); antes de outras consoantes, em geral junta (malcriado, malfeito); confira no VOLP.
 
 > **Pegadinha:** "autoescola" (sem hífen, o + e), mas "auto-observação" (hífen, o + o). E "antissocial": o hífen some e o s dobra.
 
@@ -209,20 +208,9 @@ Um texto dialoga com outro. Formas comuns: citação, alusão (referência indir
 | ao encontro de / de encontro a | ao encontro de = em direção, a favor; de encontro a = contra, choque |
 | a princípio / em princípio | a princípio = no início; em princípio = em tese, de modo geral |
 
-#### Palavras parecidas, muito usadas em textos administrativos
+#### Palavras parecidas (parônimos)
 
-| Par | Diferença |
-| --- | --- |
-| ratificar / retificar | ratificar = confirmar; retificar = corrigir |
-| infringir / infligir | infringir = violar (a lei); infligir = aplicar (pena, castigo) |
-| deferir / diferir | deferir = conceder, aprovar; diferir = adiar ou ser diferente |
-| mandado / mandato | mandado = ordem judicial; mandato = período de exercício de cargo |
-| cumprimento / comprimento | cumprimento = saudação ou ato de cumprir; comprimento = extensão |
-| eminente / iminente | eminente = ilustre; iminente = prestes a acontecer |
-| emergir / imergir | emergir = vir à tona; imergir = mergulhar |
-| discriminar / descriminar | discriminar = distinguir ou tratar com preconceito; descriminar = tirar o caráter de crime |
-| tráfego / tráfico | tráfego = trânsito; tráfico = comércio ilegal |
-| despensa / dispensa | despensa = armário de comida; dispensa = ato de liberar |
+As mais cobradas em texto administrativo: ratificar (confirmar) × retificar (corrigir); infringir (violar) × infligir (aplicar pena); deferir (conceder) × diferir (adiar); mandado × mandato; eminente × iminente. A tabela completa está no tópico 8 (Semântica).
 
 #### Dicas de grafia
 
@@ -240,7 +228,7 @@ Um texto dialoga com outro. Formas comuns: citação, alusão (referência indir
 
 #### Coerência
 
-É a lógica do sentido. Depende de conhecimento de mundo, de não contradição, de relevância (o que se diz tem a ver com o tema), de continuidade do tema e de informação nova (não ficar repetindo o óbvio, como em "subir para cima"). Um texto incoerente pode ter coesão: "Chove, portanto vou à praia tomar sol" liga as frases, mas a conclusão não faz sentido.
+É a lógica do sentido. Depende de conhecimento de mundo, de não contradição, de relevância (o que se diz tem a ver com o tema), de continuidade do tema e de informação nova (não ficar repetindo o óbvio, como em "subir para cima"). Um texto incoerente pode ter coesão: "Chove; portanto, vou à praia tomar sol" liga as frases, mas a conclusão não faz sentido.
 
 #### Mecanismos de coesão
 
@@ -255,9 +243,11 @@ Um texto dialoga com outro. Formas comuns: citação, alusão (referência indir
 
 #### Pronomes demonstrativos como recurso de retomada
 
-- Este/esta/isto costumam referir ao que está próximo no tempo ou ao que vem a seguir.
-- Esse/essa/isso retomam o que acabou de ser dito.
-- Aquele/aquela/aquilo referem-se a algo distante, ou ao primeiro de dois termos citados.
+Na norma tradicional (algumas bancas são flexíveis):
+
+- Este/esta/isto: o que está próximo, o tempo presente ou o que vem a seguir; também o último de dois termos citados.
+- Esse/essa/isso: retomam o que acabou de ser dito.
+- Aquele/aquela/aquilo: algo distante, tempo passado remoto, ou o primeiro de dois termos citados.
 
 #### Conectivos e relações de sentido
 
@@ -266,7 +256,7 @@ Um texto dialoga com outro. Formas comuns: citação, alusão (referência indir
 | Adição | e, nem, além disso, também, bem como |
 | Oposição (adversativa) | mas, porém, contudo, todavia, entretanto, no entanto, não obstante |
 | Concessão | embora, ainda que, mesmo que, conquanto, apesar de, se bem que |
-| Causa | porque, visto que, já que, uma vez que, como, pois (antes do verbo) |
+| Causa | porque, visto que, já que, uma vez que, como (no início da frase) |
 | Consequência | de modo que, tanto que, tão... que |
 | Conclusão | logo, portanto, por isso, assim, então, pois (depois do verbo) |
 | Condição | se, caso, desde que, contanto que, a menos que |
@@ -276,19 +266,19 @@ Um texto dialoga com outro. Formas comuns: citação, alusão (referência indir
 | Proporção | à medida que, à proporção que, quanto mais... mais |
 | Tempo | quando, enquanto, assim que, logo que, mal |
 | Alternância | ou, ora... ora, quer... quer |
-| Explicação | isto é, ou seja, a saber, que, porque |
+| Explicação | isto é, ou seja, a saber, que, porque, pois (antes do verbo) |
 
 #### Conectivos que mudam de sentido
 
 - como: causa ("Como estava doente, faltou"), comparação ("forte como um touro") ou conformidade ("como dizia o chefe").
 - e: normalmente adição, mas pode ter valor de oposição ("Estudou muito e não passou").
-- pois: antes do verbo, explica (causa): "Não vá, pois está chovendo". Depois do verbo, conclui: "Ele é honesto; merece, pois, confiança".
+- pois: antes do verbo, explica ou justifica (valor próximo de "porque"): "Não vá, pois está chovendo". Depois do verbo, conclui: "Ele é honesto; merece, pois, confiança".
 - que: pode ser causal, consecutivo ou integrante, conforme a frase.
 
-> **Cai em prova:** **concessão não é oposição**. "Embora estivesse cansado, terminou" diz que o fato esperado (parar) não ocorreu. Equivale a "Estava cansado, mas terminou". Embora, ainda que, mesmo que e conquanto pedem **subjuntivo**. Na reescrita, confira o valor do conectivo e o modo do verbo.
+> **Cai em prova:** **concessão não é oposição**. "Embora estivesse cansado, terminou" diz que o fato esperado (parar) não ocorreu. Equivale a "Estava cansado, mas terminou". Embora, ainda que, mesmo que e conquanto pedem subjuntivo. Na reescrita, confira o valor do conectivo e o modo do verbo.
 
 > **Exemplo de questão:** "Substituindo 'Apesar de ter estudado muito, não passou' por outra construção que mantenha o sentido…". Certa: "Embora tenha estudado muito, não passou" (concessão). Errada: "Estudou muito, portanto não passou" (portanto dá valor de conclusão, que mudou o sentido).
 
 > **Pegadinha:** trocar "porque" (causa) por "portanto" (conclusão) inverte a relação. "Faltou porque estava doente" ≠ "Faltou; portanto, estava doente". Em "causa × consequência", pergunte: o que veio primeiro, o motivo ou o resultado?
 
-> **Revisão rápida:** coerência = lógica; coesão = ligação; anáfora retoma, catáfora antecipa; elipse omite; concessão ≠ oposição; embora + subjuntivo; "pois" antes do verbo é causa e depois é conclusão; "como" tem três valores.
+> **Revisão rápida:** coerência = lógica; coesão = ligação; anáfora retoma, catáfora antecipa; elipse omite; concessão ≠ oposição; embora + subjuntivo; "pois" antes do verbo explica (como "porque") e depois do verbo conclui; "como" tem três valores.

@@ -20,7 +20,7 @@ Sem classificação, o mesmo item aparece com três nomes e três códigos, e o 
 | Criticidade | XYZ | veja abaixo |
 | Dificuldade de aquisição | fácil, difícil, importado | peça de fornecedor único |
 
-Material de **consumo** perde a identidade física ou se esgota em pouco tempo (papel, toner). Material **permanente** dura mais e mantém a identidade (computador, mesa); em regra é incorporado ao patrimônio e controlado por **tombamento** (número de patrimônio). Os critérios usuais de distinção são durabilidade, fragilidade, perecibilidade, incorporabilidade e transformabilidade.
+Material de **consumo** perde a identidade física ou se esgota em pouco tempo (papel, toner). Material **permanente** dura mais (critério usual: **mais de 2 anos**) e mantém a identidade (computador, mesa); em regra é incorporado ao patrimônio e controlado por **tombamento** (número de patrimônio). Os critérios usuais de distinção são durabilidade, fragilidade, perecibilidade, incorporabilidade e transformabilidade.
 
 #### Curva ABC (por valor de consumo)
 
@@ -179,7 +179,7 @@ No **registro de preços**, o fornecedor registrado se compromete a manter o pre
 | Modalidade | Para quê |
 |---|---|
 | **Pregão** | bens e serviços **comuns** (padrão de desempenho definido no edital por especificações usuais de mercado); critério de menor preço ou maior desconto |
-| **Concorrência** | bens e serviços **especiais**, obras e serviços **especiais** de engenharia (serviços comuns de engenharia podem ir a pregão) |
+| **Concorrência** | bens e serviços **especiais**; **obras** e serviços de engenharia (art. 6º, XXXVIII; os **serviços comuns de engenharia** também podem ir a pregão) |
 | **Concurso** | trabalho técnico, científico ou artístico (prêmio ou remuneração ao vencedor) |
 | **Leilão** | **venda** (alienação) de bens |
 | **Diálogo competitivo** | contratações complexas, com inovação, em que a Administração dialoga com licitantes |
@@ -198,7 +198,7 @@ Etapa do planejamento (art. 23 da Lei 14.133). Deve usar **várias fontes** (pai
 #### Cadastro de fornecedores
 
 - Registra empresas e dados de **habilitação** (regularidade fiscal, jurídica, técnica).
-- No governo federal: **SICAF** (Sistema de Cadastramento Unificado de Fornecedores).
+- No governo federal: **SICAF** (Sistema de Cadastramento Unificado de Fornecedores). A Lei 14.133 (art. 87) prevê cadastro unificado no **PNCP** (Portal Nacional de Contratações Públicas); em prova, o cadastro federal de fornecedores citado é o SICAF (confira o enunciado).
 - Objetivos: agilizar a habilitação, manter histórico e **evitar contratar empresa impedida**.
 - **Avaliação do fornecedor:** pontualidade, qualidade, preço, atendimento e cumprimento do contrato.
 

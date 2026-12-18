@@ -60,7 +60,7 @@
 - **Anteprojeto, projeto básico e projeto executivo:** usados em obras e serviços de engenharia.
 - **Orçamento estimado:** feito por pesquisa de preços (art. 23): painel de preços, contratações similares, tabelas, sites especializados, consulta a fornecedores. Pode ser **sigiloso** até a abertura das propostas, mas os órgãos de controle sempre têm acesso (art. 24). No julgamento por maior desconto, o preço estimado consta do edital.
 - **Matriz de riscos:** reparte entre contratante e contratado os riscos do contrato. É obrigatória em contratações de grande vulto e nos regimes integrado e semi-integrado (art. 22).
-- **Parecer jurídico:** o edital e a minuta do contrato passam por controle prévio de legalidade da assessoria jurídica.
+- **Parecer jurídico (art. 53):** o edital e a minuta do contrato passam por controle prévio de legalidade da assessoria jurídica.
 - **Regimes de execução (art. 46):** na **contratação integrada**, o contratado faz projeto básico e executivo e executa a obra; na **semi-integrada**, a Administração entrega o projeto básico e o contratado faz o executivo e executa.
 
 > **Cai em prova:** o ETP vem antes do TR. O TR é de compras e serviços; o projeto básico é de obras.
@@ -70,7 +70,7 @@
 | Modalidade | Quando usar | Critério de julgamento |
 | --- | --- | --- |
 | Pregão | Bens e serviços **comuns** (inclui serviços comuns de engenharia) | Menor preço ou maior desconto |
-| Concorrência | Bens e serviços **especiais**; obras e serviços de engenharia | Menor preço, maior desconto, melhor técnica ou conteúdo artístico, técnica e preço, maior retorno econômico |
+| Concorrência | Bens e serviços **especiais**; obras e serviços de engenharia (comuns ou especiais) | Menor preço, maior desconto, melhor técnica ou conteúdo artístico, técnica e preço, maior retorno econômico |
 | Concurso | Trabalho técnico, científico ou artístico, com prêmio ou remuneração | Melhor técnica ou conteúdo artístico |
 | Leilão | **Alienação** de imóveis e de móveis inservíveis ou apreendidos | Maior lance |
 | Diálogo competitivo | Objeto inovador ou complexo, que a Administração não consegue especificar sozinha | Fase de diálogo; depois, fase competitiva |
@@ -136,7 +136,7 @@
 - **Divulgação no PNCP:** condição de **eficácia** do contrato. Prazos contados da assinatura: 20 dias úteis (após licitação) e 10 dias úteis (contratação direta), art. 94.
 - **Cláusulas necessárias (art. 92):** objeto, vinculação ao edital e à proposta, regime de execução, preço e pagamento, reajuste, prazos, garantias, matriz de riscos, penalidades, extinção e foro da sede da Administração.
 - **Prerrogativas da Administração (art. 104):** alterar e extinguir unilateralmente, fiscalizar, aplicar sanções e ocupar provisoriamente bens e serviços nos casos previstos.
-- **Garantia (arts. 96 a 102):** exigida se constar do edital. Modalidades: caução, seguro-garantia, fiança bancária e título de capitalização. Limite de **5%** do valor inicial do contrato, podendo chegar a **10%** em objetos complexos e de risco, com justificativa (art. 98). Em obras de grande vulto, a lei prevê seguro-garantia com cláusula de retomada (a seguradora conclui a obra).
+- **Garantia (arts. 96 a 102):** exigida se constar do edital. Modalidades: caução, seguro-garantia, fiança bancária e título de capitalização. Limite de **5%** do valor inicial do contrato, podendo chegar a **10%** em objetos complexos e de risco, com justificativa (art. 98). Em obras de grande vulto, a lei permite seguro-garantia com cláusula de retomada (a seguradora conclui a obra).
 - **Fiscalização:** o contratado mantém um preposto no local. Em serviços contínuos com dedicação exclusiva de mão de obra, a Administração responde solidariamente pelos encargos previdenciários e **subsidiariamente** pelos trabalhistas, **só se houver falha na fiscalização** (art. 121).
 - **Recebimento (art. 140):** em obras e serviços, o recebimento é **provisório** (pelo fiscal) e depois **definitivo** (por servidor ou comissão, após vistoria ou observação). Os prazos e métodos vêm do regulamento ou do contrato. O recebimento não elimina a responsabilidade pela solidez e segurança da obra.
 - **Pagamento (art. 141):** segue a **ordem cronológica** de exigibilidade, por fonte de recursos e por categoria (bens, locações, serviços, obras). A ordem pode ser alterada em casos justificados.
@@ -194,7 +194,7 @@
 | Recurso contra advertência, multa ou impedimento | 15 dias úteis | Art. 166 |
 | Contra inidoneidade | Pedido de reconsideração em 15 dias úteis | Art. 166 |
 
-- **Efeito suspensivo:** o recurso e o pedido de reconsideração suspendem o ato ou a decisão até a decisão final (art. 168). A autoridade superior decide em até 10 dias úteis do recebimento dos autos (confira no texto da lei).
+- **Efeito suspensivo:** em regra, o recurso e o pedido de reconsideração suspendem o ato ou a decisão até a decisão final (art. 168; confira o alcance no texto da lei). A autoridade superior decide em até 10 dias úteis do recebimento dos autos (confira no texto da lei).
 - **Controle (art. 169), três linhas de defesa:** 1ª: servidores, agentes de contratação e autoridades de governança. 2ª: assessoria jurídica e controle interno do órgão. 3ª: órgão central de controle interno e tribunal de contas.
 - **Tribunal de contas:** recebe representações e pode suspender cautelarmente a licitação.
 - **Crimes (Código Penal, arts. 337-E a 337-P):** por exemplo, contratação direta ilegal (337-E), frustração do caráter competitivo (337-F) e fraude em licitação ou contrato (337-L). Os crimes saíram da Lei 8.666 e foram para o **Código Penal**.
@@ -213,7 +213,7 @@
 | Inidoneidade | Sem prazo fixo | 3 a 6 anos |
 | Contratos contínuos | 60 meses, prorrogáveis até 72 | 5 anos, até 10 |
 | Crimes | Lei 8.666 | Código Penal |
-| Divulgação | Diário oficial e jornais | PNCP |
+| Divulgação | Diário oficial e jornais | PNCP (portal nacional) |
 
 > **Pegadinha:** a **ordem** do julgamento e da habilitação é a troca que a banca mais faz. Cuidado também com tomada de preços e convite: aparecem como "ainda existentes" em questões antigas.
 

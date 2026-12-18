@@ -27,7 +27,7 @@
 | Nomeação | Provimento inicial, por concurso (efetivo) ou livre (comissão) |
 | Promoção | Passagem a cargo de maior complexidade na carreira (na carreira dos técnico-administrativos em educação fala-se em progressão) |
 | Readaptação | Investidura em cargo compatível com a limitação física ou mental superveniente do servidor (art. 24) |
-| Reversão | Retorno do aposentado: por invalidez, se os motivos acabaram; ou no interesse da Administração (pediu, aposentadoria voluntária, era estável etc.) |
+| Reversão | Retorno do aposentado: por invalidez, se os motivos acabaram; ou no interesse da Administração (se o servidor pediu, a aposentadoria foi voluntária, ele era estável, aposentou-se nos 5 anos anteriores e há cargo vago) |
 | Aproveitamento | Retorno obrigatório do servidor em disponibilidade |
 | Reintegração | Retorno do estável demitido, quando a demissão é invalidada (por exemplo, por sentença), com ressarcimento das vantagens |
 | Recondução | Retorno ao cargo anterior (inabilitado em estágio probatório em outro cargo, ou reintegração do ocupante anterior) |
@@ -70,7 +70,7 @@
 | Mandato classista | Sem remuneração, pelo período do mandato |
 
 - Outras licenças: tratamento da própria saúde (com perícia, sem prejuízo da remuneração); gestante (**120 dias**, art. 207); paternidade (**5 dias** consecutivos, art. 208); adotante; acidente em serviço. Há prorrogação da licença-gestante e da paternidade por programa instituído em decreto (confira no texto do decreto).
-- Concessões (ausência sem perda da remuneração, art. 97): 1 dia para doação de sangue; até 2 dias para alistamento eleitoral; 8 dias consecutivos por casamento ou por falecimento de cônjuge, companheiro, pais, madrasta ou padrasto, filhos, enteados, menor sob guarda ou tutela e irmãos.
+- Concessões (ausência sem perda da remuneração, art. 97): 1 dia para doação de sangue; 2 dias para alistamento eleitoral; 8 dias consecutivos por casamento ou por falecimento de cônjuge, companheiro, pais, madrasta ou padrasto, filhos, enteados, menor sob guarda ou tutela e irmãos.
 - Afastamentos: servir a outro órgão (cessão); exercício de mandato eletivo; estudo ou missão no exterior; pós-graduação stricto sensu no País.
 
 #### Direito de petição e prazos para recorrer
@@ -200,7 +200,7 @@ Art. 127: advertência, suspensão, demissão, cassação de aposentadoria ou di
 - Não é crime. É ilícito apurado em ação própria (rito comum do CPC), sem prejuízo da ação penal. A CF (art. 37, §4º) prevê as sanções.
 - Dolo: vontade livre e consciente de alcançar o resultado ilícito, **não bastando a voluntariedade** do agente (art. 1º, §2º). Erro, culpa, simples ilegalidade ou má gestão não são improbidade. Divergência de interpretação baseada em jurisprudência, mesmo não pacificada, também não é.
 - Tipificação: o art. 11 passou a ter **rol taxativo** (lista fechada). Nos arts. 9 e 10 as listas seguem com a palavra "notadamente" (exemplificativas), mas toda conduta precisa ser dolosa.
-- Sujeito ativo: agente público (conceito amplo) e o particular que induza ou concorra dolosamente para o ato. Sócios, cotistas e diretores de empresa só respondem se concorrerem para o ato, na medida da sua culpabilidade. Sujeito passivo: administração direta e indireta, fundacional, e entidades privadas que recebem verbas públicas.
+- Sujeito ativo: agente público (conceito amplo) e o particular que induza ou concorra dolosamente para o ato. Sócios, cotistas, diretores e colaboradores de pessoa jurídica não respondem pelo ato imputado à empresa, salvo se houver participação e benefícios diretos, nos limites da sua participação (art. 3º, §1º; confira no texto da lei). Sujeito passivo: administração direta e indireta, fundacional, e entidades privadas que recebem verbas públicas.
 - Sucessores: respondem só pelo ressarcimento, até o limite da herança.
 - Se o ato também for sancionado como ato lesivo na Lei Anticorrupção (Lei 12.846/2013), a pessoa jurídica não sofre as sanções da improbidade.
 
